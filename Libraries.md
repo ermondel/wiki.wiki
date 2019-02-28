@@ -4,6 +4,6 @@
 **Carlo** [Github](https://github.com/GoogleChromeLabs/carlo)  
 Carlo, фреймворк из Google Chrome Labs для создания гибридных приложений на веб-технологиях с использованием возможностей Node.js и локально установленного Chrome (в отличие от Electron и NW.js) для удобного обновления отдельных частей.  
 
-**BasicScroll** [Demo](https://basicscroll.electerious.com/) | [Github](https://github.com/electerious/basicScroll)
+**BasicScroll** [Demo](https://basicscroll.electerious.com/) | [Github](https://github.com/electerious/basicScroll)  
 Библиотека добавляет на страницу красивую параллакс анимацию при скролле. Вы можете задавать параметры для анимации в CSS или использовать JS для еще лучшей анимации. Плавная анимация отлично работает на мобильных устройствах и ПК.  
 
