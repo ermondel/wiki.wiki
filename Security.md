@@ -4,4 +4,6 @@
 
 [Расширение Laboratory для Firefox поможет сгенерировать заголовки CSP (Content Security Policy) для вашего сайта. CSP ограничивает подключение ресурсов в браузере для лучшей безопасности пользователя.](https://addons.mozilla.org/en-US/firefox/addon/laboratory-by-mozilla/)  
 
+[Azure Защита данных в облаке: гайд для разработчиков](https://habr.com/ru/company/microsoft/blog/428447/)  
+
 
