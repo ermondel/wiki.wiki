@@ -1,4 +1,4 @@
-Highcharts [Demo](https://www.highcharts.com/demo) | [Github](https://github.com/highcharts/highcharts)  
+**Highcharts** [Demo](https://www.highcharts.com/demo) | [Github](https://github.com/highcharts/highcharts)  
 Весьма популярная библиотека для построения графиков. Комплектуется большим количеством анимации разнообразного типа, способной привлечь множество внимания к вашему сайту. Одно из самых больших преимуществ применения Highcharts – совместимость со старыми браузерами, такими как IE 6. Стандартные браузеры используют SVG для рендеринга графиков. В устаревшем IE графики строятся через VML.  
  
 test
