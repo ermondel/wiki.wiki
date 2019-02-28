@@ -1,1 +1,1 @@
-**Легкое плавание с Kubernetes** (комикс) [Habr](https://habr.com/ru/company/southbridge/blog/428708/)
+[Легкое плавание с Kubernetes](https://habr.com/ru/company/southbridge/blog/428708/) (комикс)
