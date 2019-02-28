@@ -7,3 +7,7 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 **BasicScroll** [Demo](https://basicscroll.electerious.com/) | [Github](https://github.com/electerious/basicScroll)  
 Библиотека добавляет на страницу красивую параллакс анимацию при скролле. Вы можете задавать параметры для анимации в CSS или использовать JS для еще лучшей анимации. Плавная анимация отлично работает на мобильных устройствах и ПК.  
 
+**Spectre**  [Demo](https://picturepan2.github.io/spectre/index.html) | [Github](https://github.com/picturepan2/spectre)    
+Современная, отзывчивая CSS библиотека. Она предлагает набор классных элементов, разметку сделанную на flexbox'ах и CSS компоненты, которые можно легко модифицировать с помощью Sass.  
+
+
