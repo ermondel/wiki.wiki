@@ -10,5 +10,9 @@
 
 [Руководство по кастомным элементам для React-разработчиков. Обзор основных преимуществ кастомных элементов и пример разработки небольшого приложения для вывода информации о GitHub-репозиториях](https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/)
 
+[The how and why on React’s usage of linked list in Fiber to walk the component’s tree. The main algorithm of the work loop in React’s reconciler](https://medium.com/react-in-depth/the-how-and-why-on-reacts-usage-of-linked-list-in-fiber-67f1014d0eb7)  
+
+
+
 
 
