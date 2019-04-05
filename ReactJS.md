@@ -16,6 +16,10 @@
 
 [Небольшая статья по изучению React.js на примере создания простого Чата.](https://medium.freecodecamp.org/want-to-learn-react-js-heres-my-free-course-which-teaches-it-through-building-a-chat-app-c86333e5b88c)  
 
+[Курс по React.js от знаменитой команды learnjavascriptru.](https://coursehunters.net/course/learn-javascript-ru-reactjs)  
+
+
+
 
 
 
