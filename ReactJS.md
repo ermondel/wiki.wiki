@@ -4,5 +4,7 @@
 
 [Авторизация react приложения через Google Sign In](https://www.youtube.com/watch?v=XWz7YaI1Px0)  
 
+[Rawact, экспериментальный плагин для Babel, который компилирует React-компоненты в нативные DOM-инструкции, освобождая рантайм от React. Минимальный бандл занимает всего 4,3 КБ против 115 КБ у React с ReactDOM](https://github.com/sokra/rawact)  
+
 
 
