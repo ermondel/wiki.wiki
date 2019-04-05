@@ -12,6 +12,9 @@
 
 [The how and why on React’s usage of linked list in Fiber to walk the component’s tree. The main algorithm of the work loop in React’s reconciler](https://medium.com/react-in-depth/the-how-and-why-on-reacts-usage-of-linked-list-in-fiber-67f1014d0eb7)  
 
+[Приручить зверя, или С чем можно столкнуться при разработке приложения для ведения личного дне вника на React Native. Рассказ об опыте работы с фреймворком, способах расширения функционала, «подводных камнях» (куда ж без них!) и способах их обхода](https://habr.com/ru/post/430120/)  
+
+
 
 
 
