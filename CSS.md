@@ -32,6 +32,10 @@
 
 [Чем currentColor отличается от кастомных свойств? Майк Райтмюллер о неочевидной разнице в их поведении](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/)
 
+[Два поля для ввода адреса останавливают в раздумьях 30% пользователей. Чтобы не смущать их, используйте для адреса textarea](http://uxmovement.com/forms/why-you-should-use-a-text-area-for-address-form-fields/)  
+
+
+
 
 
 
