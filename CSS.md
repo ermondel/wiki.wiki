@@ -28,7 +28,7 @@
 
 [Link](https://nolanlawson.com/2018/11/18/scrolling-the-main-document-is-better-for-performance-accessibility-and-usability/) Прокрутка основного документа лучше для быстродействия, доступности и UX, или почему не стоит помещать содержимое страницы в отдельный прокручиваемый контейнер: подробное объяснение Нолана Лоусона на примере его сайд-проекта Pinafore    
 
-[Интерфейсы будущего с кастомными свойствами. Хейдон Пикеринг объясняет синтаксис и принципы работы CSS-переменных в коротком видео](https://youtu.be/k-v7lmmF7kc) [Есть и текстовая расшифровка](https://gist.github.com/Heydon/57fcd41652dc5bf45b48a92e6976717f)
+[Link](https://youtu.be/k-v7lmmF7kc) Интерфейсы будущего с кастомными свойствами. Хейдон Пикеринг объясняет синтаксис и принципы работы CSS-переменных в коротком видео. Есть и текстовая расшифровка [link](https://gist.github.com/Heydon/57fcd41652dc5bf45b48a92e6976717f)  
 
 [Link](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/) Чем currentColor отличается от кастомных свойств? Майк Райтмюллер о неочевидной разнице в их поведении    
 
