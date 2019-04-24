@@ -24,6 +24,10 @@
 
 [Inside Fiber: in-depth overview of the new reconciliation algorithm in React](https://medium.com/react-in-depth/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react-e1c04700ef6e)  
 
+[Рассказываем о реализации хуков в React и о том, как понимать правила, введённые командой разработчиков](https://nuancesprog.ru/p/2553/)  
+
+
+
 
 
 
