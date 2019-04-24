@@ -22,6 +22,10 @@
 
 [Руководство Красимира Цонева по разработке простой JavaScript-песочницы с поддержкой модулей и автоматической транспиляцией кода](http://krasimirtsonev.com/blog/article/build-your-own-interactive-javascript-playground)  
 
+[Inside Fiber: in-depth overview of the new reconciliation algorithm in React](https://medium.com/react-in-depth/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react-e1c04700ef6e)  
+
+
+
 
 
 
