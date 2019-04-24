@@ -20,6 +20,10 @@
 
 [React в Яндекс Поиске. Новая архитектура фронтенда СЕРПа, Антон Виноградов на Я.Субботнике в Москве](https://youtu.be/5T7mP-FpHN4)  
 
+[Руководство Красимира Цонева по разработке простой JavaScript-песочницы с поддержкой модулей и автоматической транспиляцией кода](http://krasimirtsonev.com/blog/article/build-your-own-interactive-javascript-playground)  
+
+
+
 
 
 
