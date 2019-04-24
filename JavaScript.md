@@ -8,6 +8,10 @@
 
 [JSX — это синтаксический сахар. Стефан Баумгертнер напоминает, что JSX это не язык шаблонов, не HTML или XML, не смесь HTML с JS, а просто удобный способ для вызова функций.](https://fettblog.eu/jsx-syntactic-sugar/)  
 
+Инъекция зависимостей и инверсия контроля во фронтенде, серия видеоуроков от Ильи Климова [Теория](https://youtu.be/ETyltCwtQHs) [Илья vs DI](https://youtu.be/RwLWYB9C2Tc) [DI и фронтенд](https://youtu.be/0IqU_13tMcc) [InversifyJS](https://youtu.be/icbryEgQPxk)  
+
+
+
 
 
 
