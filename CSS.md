@@ -30,7 +30,11 @@
 
 [Интерфейсы будущего с кастомными свойствами. Хейдон Пикеринг объясняет синтаксис и принципы работы CSS-переменных в коротком видео](https://youtu.be/k-v7lmmF7kc) [Есть и текстовая расшифровка](https://gist.github.com/Heydon/57fcd41652dc5bf45b48a92e6976717f)
 
-[Чем currentColor отличается от кастомных свойств? Майк Райтмюллер о неочевидной разнице в их поведении](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/)
+[Чем currentColor отличается от кастомных свойств? Майк Райтмюллер о неочевидной разнице в их поведении](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/)  
+
+[Полное руководство по элементам HTML-формы. Создание HTML-формы – неотъемлемая часть сайта и важный навык веб-разработчиков. Используйте это руководство для изучения элементов HTML-форм.](https://proglib.io/p/study_html_forms/)  
+
+
 
 
 
