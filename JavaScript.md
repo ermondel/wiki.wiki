@@ -1,4 +1,4 @@
-[Таблица поддержки всех существующих и будущих возможностей ECMAScript в основных JS-движках: V8, ChakraCore, SpiderMonkey и JavaScriptCore](https://test262.report/)  
+[Link](https://test262.report/) Таблица поддержки всех существующих и будущих возможностей ECMAScript в основных JS-движках: V8, ChakraCore, SpiderMonkey и JavaScriptCore  
 
 [Какие возможности перед разработчиком открывают абстрактные синтаксические деревья и как ими воспользоваться в JavaScript, расшифровка и запись доклада Кирилла Черкашина из Google](https://habr.com/p/428628/)  
 
