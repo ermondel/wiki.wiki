@@ -18,6 +18,10 @@
 
 [Курс по React.js от знаменитой команды learnjavascriptru.](https://coursehunters.net/course/learn-javascript-ru-reactjs)  
 
+[React в Яндекс Поиске. Новая архитектура фронтенда СЕРПа, Антон Виноградов на Я.Субботнике в Москве](https://youtu.be/5T7mP-FpHN4)  
+
+
+
 
 
 
