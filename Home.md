@@ -1,1 +1,1 @@
-Welcome to the tsttmp wiki!
+Welcome to the Wiki.
