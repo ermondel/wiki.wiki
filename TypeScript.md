@@ -1,1 +1,1 @@
-[TypeScript: The Definitive Guide, бесплатная цифровая книга по Тайпскрипту на русском языке](hhttps://nauchikus.github.io/typescript-definitive-guide/)  
+[TypeScript: The Definitive Guide, бесплатная цифровая книга по Тайпскрипту на русском языке](https://nauchikus.github.io/typescript-definitive-guide/)  
