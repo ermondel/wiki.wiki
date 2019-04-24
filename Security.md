@@ -16,6 +16,10 @@
 
 [Никогда такого не было, и вот опять: популярный npm-пакет event-stream скомпрометирован, предположительные цели атаки — криптопроекты, использующие copay](https://github.com/dominictarr/event-stream/issues/116)  
 
+[CSS для хакеров: как прочитать практически любую строку из HTML атакуемого сайта с помощью CSS-селекторов и JavaScript](https://blog.sheddow.xyz/css-timing-attack/)  
+
+
+
 
 
 
