@@ -4,16 +4,16 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/krakenjs/jsx-pragmatic) jsx-pragmatic, библиотека от инженеров PayPal для использования JSX-шаблонов без Реакта с возможностью рендеринга в строку, DOM или что угодно другое с помощью кастомных рендереров  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://snipcart.com/blog/what-are-webhooks-explained-example) Что такое вебхуки, для чего они применяются, как их использовать и какие инструменты могут в этом помочь  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://snipcart.com/blog/what-are-webhooks-explained-example) Что такое вебхуки, для чего они применяются, как их использовать и какие инструменты могут в этом помочь  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://fettblog.eu/jsx-syntactic-sugar/) JSX — это синтаксический сахар. Стефан Баумгертнер напоминает, что JSX это не язык шаблонов, не HTML или XML, не смесь HTML с JS, а просто удобный способ для вызова функций.    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://fettblog.eu/jsx-syntactic-sugar/) JSX — это синтаксический сахар. Стефан Баумгертнер напоминает, что JSX это не язык шаблонов, не HTML или XML, не смесь HTML с JS, а просто удобный способ для вызова функций.    
 
 Инъекция зависимостей и инверсия контроля во фронтенде, серия видеоуроков от Ильи Климова [Теория](https://youtu.be/ETyltCwtQHs) [Илья vs DI](https://youtu.be/RwLWYB9C2Tc) [DI и фронтенд](https://youtu.be/0IqU_13tMcc) [InversifyJS](https://youtu.be/icbryEgQPxk)  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://egghead.io/courses/data-structures-and-algorithms-in-javascript) Структуры данных и алгоритмы в JavaScript, новый курс Кайла Шевлина на Egghead  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://egghead.io/courses/data-structures-and-algorithms-in-javascript) Структуры данных и алгоритмы в JavaScript, новый курс Кайла Шевлина на Egghead  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://habr.com/ru/post/429446/) Собственный VPN-клиент на JavaScript. Часть одиннадцатая. Сборка приложения под Windows. «В этот раз собирать приложение я буду npm-модулем electron-builder, отдельное спасибо разработчикам за удобную документацию к модулю и множество примеров настройки конфига (нет)»  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429446/) Собственный VPN-клиент на JavaScript. Часть одиннадцатая. Сборка приложения под Windows. «В этот раз собирать приложение я буду npm-модулем electron-builder, отдельное спасибо разработчикам за удобную документацию к модулю и множество примеров настройки конфига (нет)»  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://habr.com/ru/company/ruvds/blog/431878/) JavaScript — это по-настоящему старый и по-настоящему гибкий язык. Он полон таинственных синтаксических конструкций и устаревших возможностей, всё ещё им поддерживаемых. Говорим о малоизвестных возможностях JavaScript и вариантах их применения  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/431878/) JavaScript — это по-настоящему старый и по-настоящему гибкий язык. Он полон таинственных синтаксических конструкций и устаревших возможностей, всё ещё им поддерживаемых. Говорим о малоизвестных возможностях JavaScript и вариантах их применения  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://habr.com/ru/company/ruvds/blog/431872/) Руководство по JavaScript. Часть девятая. В девятой части руководства по JavaScript будет сделан обзор возможностей, которые появились в языке благодаря стандартам ES7, ES8 и ES9  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/431872/) Руководство по JavaScript. Часть девятая. В девятой части руководства по JavaScript будет сделан обзор возможностей, которые появились в языке благодаря стандартам ES7, ES8 и ES9  
