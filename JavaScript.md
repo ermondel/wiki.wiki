@@ -12,6 +12,8 @@
 
 [Link](https://egghead.io/courses/data-structures-and-algorithms-in-javascript) Структуры данных и алгоритмы в JavaScript, новый курс Кайла Шевлина на Egghead  
 
+[Link](https://habr.com/ru/post/429446/) Собственный VPN-клиент на JavaScript. Часть одиннадцатая. Сборка приложения под Windows. «В этот раз собирать приложение я буду npm-модулем electron-builder, отдельное спасибо разработчикам за удобную документацию к модулю и множество примеров настройки конфига (нет)»  
+
 
 
 
