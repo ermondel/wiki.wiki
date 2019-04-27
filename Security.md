@@ -24,12 +24,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431398/) Опыт взлома хостинг-провайдера. «С недавних пор мне стали приходить предложение проверить работу различных сервисов на предмет наличия ошибок и уязвимостей. И в таких предложениях я стараюсь работать на результат и получать максимальное удовольствие от процесса. Но результат последнего «проекта» меня, мягко сказать, шокировал»  
 
-
-
-
-
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Detektirovanie-prostejshih-atak-na-Wi-Fi-seti-pri-pomoshchi-Wireshark-11-30?tg_rhash=6f689bcee5d75f) Детектирование простейших атак на Wi-Fi сети при помощи Wireshark.  
 
 
 
