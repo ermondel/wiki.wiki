@@ -29,9 +29,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/k-v7lmmF7kc) Интерфейсы будущего с кастомными свойствами. Хейдон Пикеринг объясняет синтаксис и принципы работы CSS-переменных в коротком видео. Есть и текстовая расшифровка [link](https://gist.github.com/Heydon/57fcd41652dc5bf45b48a92e6976717f)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/) Чем currentColor отличается от кастомных свойств? Майк Райтмюллер о неочевидной разнице в их поведении    
+
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы. Создание HTML-формы – неотъемлемая часть сайта и важный навык веб-разработчиков. Используйте это руководство для изучения элементов HTML-форм.      
 
-[Link](https://habr.com/ru/post/431046/) Наверное, почти каждый из нас хоть раз в жизни использовал свойство z-index. При этом каждый разработчик уверен, что знает, как оно работает. Но всё ли так просто, как кажется на первый взгляд? О том, как на самом деле работают z-index.    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431046/) Наверное, почти каждый из нас хоть раз в жизни использовал свойство z-index. При этом каждый разработчик уверен, что знает, как оно работает. Но всё ли так просто, как кажется на первый взгляд? О том, как на самом деле работают z-index.    
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://bitsofco.de/why-and-how-to-use-webp-images-today/) Зачем и как использовать WebP-изображения в вебе, объяснение Ире Адеринокун    
 
