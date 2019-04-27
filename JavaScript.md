@@ -17,3 +17,5 @@
 [Link](https://habr.com/ru/company/ruvds/blog/431878/) JavaScript — это по-настоящему старый и по-настоящему гибкий язык. Он полон таинственных синтаксических конструкций и устаревших возможностей, всё ещё им поддерживаемых. Говорим о малоизвестных возможностях JavaScript и вариантах их применения  
 
 [Link](https://habr.com/ru/company/ruvds/blog/431872/) Руководство по JavaScript. Часть девятая. В девятой части руководства по JavaScript будет сделан обзор возможностей, которые появились в языке благодаря стандартам ES7, ES8 и ES9  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](http://google.com.au/)
