@@ -1,26 +1,26 @@
-[Почему не стоит использовать сторонний CSS на своем сайте](https://proglib.io/p/css-not-safe/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/css-not-safe/) Почему не стоит использовать сторонний CSS на своем сайте  
 
-[Курс MIT «Безопасность компьютерных систем». Лекция 15: «Медицинское программное обеспечение», часть 1](https://habr.com/ru/company/ua-hosting/blog/428652/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ua-hosting/blog/428652/) Курс MIT «Безопасность компьютерных систем». Лекция 15: «Медицинское программное обеспечение», часть 1   
 
-[Расширение Laboratory для Firefox поможет сгенерировать заголовки CSP (Content Security Policy) для вашего сайта. CSP ограничивает подключение ресурсов в браузере для лучшей безопасности пользователя.](https://addons.mozilla.org/en-US/firefox/addon/laboratory-by-mozilla/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://addons.mozilla.org/en-US/firefox/addon/laboratory-by-mozilla/) Расширение Laboratory для Firefox поможет сгенерировать заголовки CSP (Content Security Policy) для вашего сайта. CSP ограничивает подключение ресурсов в браузере для лучшей безопасности пользователя.  
 
-[Azure Защита данных в облаке: гайд для разработчиков](https://habr.com/ru/company/microsoft/blog/428447/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/microsoft/blog/428447/) Azure Защита данных в облаке: гайд для разработчиков  
 
-[«Данный алгоритм весьма неплохо зарекомендовал себя на ресурсах с весьма высокой нагрузкой. Были, в том числе, попытки DoS на сам алгоритм, но и тут он показал себя достойно». Дружелюбная защита WEB-ресурса от атак перебором](https://habr.com/ru/post/429804/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429804/) «Данный алгоритм весьма неплохо зарекомендовал себя на ресурсах с весьма высокой нагрузкой. Были, в том числе, попытки DoS на сам алгоритм, но и тут он показал себя достойно». Дружелюбная защита WEB-ресурса от атак перебором   
 
-[«Решил в очередной профиль добавить адрес своего резюме. Резюме лежит на GitHub Pages. По привычке кликнул, чтобы проверить, всё ли работает… И внезапно обнаружил там странное». Атака на GitHub Pages с перехватом сайта на вашем домене](https://habr.com/ru/post/429972/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429972/) «Решил в очередной профиль добавить адрес своего резюме. Резюме лежит на GitHub Pages. По привычке кликнул, чтобы проверить, всё ли работает… И внезапно обнаружил там странное». Атака на GitHub Pages с перехватом сайта на вашем домене  
 
-[«Если вы не мониторите свой DNS-трафик и не понимаете, что там происходит, когда всё в порядке, то вы наверняка не обратите внимания, когда с ним начнут происходить плохие вещи». DEFCON 21. «DNS может быть опасен для вашего здоровья». Часть первая.](https://habr.com/ru/company/ua-hosting/blog/430724/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ua-hosting/blog/430724/) «Если вы не мониторите свой DNS-трафик и не понимаете, что там происходит, когда всё в порядке, то вы наверняка не обратите внимания, когда с ним начнут происходить плохие вещи». DEFCON 21. «DNS может быть опасен для вашего здоровья». Часть первая.  
 
-[Точки подключения в общественных местах не шифруют открытый текст. Его легко прочитать и так же легко в большинстве случаев внедрить в него вредоносный контент». DEFCON 16. «Как я могу завладеть вами? Позвольте мне перечислить способы». Часть первая.](https://habr.com/ru/company/ua-hosting/blog/430982/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ua-hosting/blog/430982/) Точки подключения в общественных местах не шифруют открытый текст. Его легко прочитать и так же легко в большинстве случаев внедрить в него вредоносный контент». DEFCON 16. «Как я могу завладеть вами? Позвольте мне перечислить способы». Часть первая.  
 
-[Никогда такого не было, и вот опять: популярный npm-пакет event-stream скомпрометирован, предположительные цели атаки — криптопроекты, использующие copay](https://github.com/dominictarr/event-stream/issues/116)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/dominictarr/event-stream/issues/116) Никогда такого не было, и вот опять: популярный npm-пакет event-stream скомпрометирован, предположительные цели атаки — криптопроекты, использующие copay.
 
-[CSS для хакеров: как прочитать практически любую строку из HTML атакуемого сайта с помощью CSS-селекторов и JavaScript](https://blog.sheddow.xyz/css-timing-attack/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.sheddow.xyz/css-timing-attack/) CSS для хакеров: как прочитать практически любую строку из HTML атакуемого сайта с помощью CSS-селекторов и JavaScript  
 
-[О фишинге данных iCloud в Бразилии, России и странах СНГ занимательно читать ровно до того момента, как сам становишься участником подобных происшествий. Действующая схема практически не изменилась.](https://habr.com/ru/post/431504/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431504/) О фишинге данных iCloud в Бразилии, России и странах СНГ занимательно читать ровно до того момента, как сам становишься участником подобных происшествий. Действующая схема практически не изменилась.   
 
-[Link](https://habr.com/ru/post/431656/) CraSSh: ломаем все современные браузеры вычислениями в CSS. CraSSh — это кроссбраузерная чисто декларативная DoS-атака, основанная на плохой обработке вложенных CSS-функций var() и calc() в современных браузерах. CraSSh действует во всех основных браузерах на десктопах и мобильных устройствах  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431656/) CraSSh: ломаем все современные браузеры вычислениями в CSS. CraSSh — это кроссбраузерная чисто декларативная DoS-атака, основанная на плохой обработке вложенных CSS-функций var() и calc() в современных браузерах. CraSSh действует во всех основных браузерах на десктопах и мобильных устройствах  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431398/) Опыт взлома хостинг-провайдера. «С недавних пор мне стали приходить предложение проверить работу различных сервисов на предмет наличия ошибок и уязвимостей. И в таких предложениях я стараюсь работать на результат и получать максимальное удовольствие от процесса. Но результат последнего «проекта» меня, мягко сказать, шокировал»  
 
