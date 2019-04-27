@@ -18,3 +18,4 @@
 
 [Link](https://habr.com/ru/company/ruvds/blog/431872/) Руководство по JavaScript. Часть девятая. В девятой части руководства по JavaScript будет сделан обзор возможностей, которые появились в языке благодаря стандартам ES7, ES8 и ES9  
 
+<a class="github-button" href="https://google.com.ua/" data-icon="octicon-eye" aria-label="Watch ntkme/github-buttons on GitHub">Link</a>
