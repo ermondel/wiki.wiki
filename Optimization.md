@@ -1,34 +1,22 @@
-[Оптимизация быстродействия основного лендинга Netflix, подробный рассказ Эдди Османи: время загрузки и TTI уменьшились на 50%, предзагрузка ресурсов сократила TTI после переходов между страницами на 30%, JS-бандл лендинга уменьшился на 200 КБ](https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9) Оптимизация быстродействия основного лендинга Netflix, подробный рассказ Эдди Османи: время загрузки и TTI уменьшились на 50%, предзагрузка ресурсов сократила TTI после переходов между страницами на 30%, JS-бандл лендинга уменьшился на 200 КБ  
 
-[От сервера к клиенту: как браузер загружает страницы/ресурсы и как на загрузку влияют сервис-воркеры, механизмы кеширования и origin model? Подробное объяснение Али Алабаса](https://alistapart.com/article/server-to-client)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://alistapart.com/article/server-to-client) От сервера к клиенту: как браузер загружает страницы/ресурсы и как на загрузку влияют сервис-воркеры, механизмы кеширования и origin model? Подробное объяснение Али Алабаса   
 
-[От текстовой разметки к DOM. Как браузер парсит загруженную разметку, как строит из неё DOM и какие API для работы с ней предоставляет разработчикам, подробный обзор Тревиса Лейтхеда](https://alistapart.com/article/tags-to-dom)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://alistapart.com/article/tags-to-dom) От текстовой разметки к DOM. Как браузер парсит загруженную разметку, как строит из неё DOM и какие API для работы с ней предоставляет разработчикам, подробный обзор Тревиса Лейтхеда  
 
-[12 ноября Google по-тихому обновил PageSpeed Insights, изменив в нём практически всё. Это сулит большие перемены для всей индустрии сайтостроения. Анализируем изменения и выясняем, что они нам принесут](https://habr.com/ru/post/429668/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429668/) 12 ноября Google по-тихому обновил PageSpeed Insights, изменив в нём практически всё. Это сулит большие перемены для всей индустрии сайтостроения. Анализируем изменения и выясняем, что они нам принесут    
 
-[Squoosh, веб-приложение для оптимизации растровой графики с помощью OptiPNG, MozJPEG, WebP и других оптимизаторов, работающих прямо в браузере (даже в мобильном) на Web Assembly: приложение squoosh.app и демо](https://youtu.be/4jPwanaGnfQ)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/4jPwanaGnfQ)  Squoosh, веб-приложение для оптимизации растровой графики с помощью OptiPNG, MozJPEG, WebP и других оптимизаторов, работающих прямо в браузере (даже в мобильном) на Web Assembly: приложение squoosh.app и демо
 
-[Инлайнить или кэшировать? Скот Йель проверил что будет, если заинлайнить стили при первой загрузке в <style>, а потом сразу же положить их в кэш с помощью Caching API сервис-воркеров. Сработало!](https://www.filamentgroup.com/lab/inlining-cache.html)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/inlining-cache.html) Инлайнить или кэшировать? Скот Йель проверил что будет, если заинлайнить стили при первой загрузке в <style>, а потом сразу же положить их в кэш с помощью Caching API сервис-воркеров.  
 
-[Заглядываем под капот нового Gmail. Борис Сердюк профилирует код, которому даже Lighthouse даёт оценку 2 из 100, и делает выводы](https://habr.com/p/429506/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/429506/) Заглядываем под капот нового Gmail. Борис Сердюк профилирует код, которому даже Lighthouse даёт оценку 2 из 100, и делает выводы  
 
-[React → Phoenix = Profit. Как инженеры thoughtbot минимизировали количество клиентского кода, упростили тестирование и привлекли больше контрибьюторов в проект, отказавшись от Реакта в пользу классического подхода к рендерингу шаблонов на сервере](https://robots.thoughtbot.com/how-we-replaced-react-with-phoenix)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://robots.thoughtbot.com/how-we-replaced-react-with-phoenix) React → Phoenix = Profit. Как инженеры thoughtbot минимизировали количество клиентского кода, упростили тестирование и привлекли больше контрибьюторов в проект, отказавшись от Реакта в пользу классического подхода к рендерингу шаблонов на сервере  
 
-[Оптимизация загрузки шрифтов с Google Fonts с помощью воркеров Cloudflare: объяснение причин негативного влияния Google Fonts на перформанс, руководство по оптимизации и готовый к использованию код воркера от Патрика Минэна](https://blog.cloudflare.com/fast-google-fonts-with-cloudflare-workers/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.cloudflare.com/fast-google-fonts-with-cloudflare-workers/) Оптимизация загрузки шрифтов с Google Fonts с помощью воркеров Cloudflare: объяснение причин негативного влияния Google Fonts на перформанс, руководство по оптимизации и готовый к использованию код воркера от Патрика Минэна  
 
-[Медленный софт. Если вы используете компьютер для выполнения важной работы, то заслуживаете быстрого ПО. Слишком часто современный софт не удовлетворяет этим требованиям. В лаборатории Ink & Switch изучили причины такой ситуации, и ПО в итоге стало лучше](https://habr.com/ru/post/431282/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431282/) Медленный софт. Если вы используете компьютер для выполнения важной работы, то заслуживаете быстрого ПО. Слишком часто современный софт не удовлетворяет этим требованиям. В лаборатории Ink & Switch изучили причины такой ситуации, и ПО в итоге стало лучше  
 
-[Лучшее бесплатное программное обеспечение для отслеживания пропускной способности и инструменты для анализа использования сетевого трафика.](https://tgraph.io/Luchshee-besplatnoe-programmnoe-obespechenie-dlya-otslezhivaniya-propusknoj-sposobnosti-i-instrumenty-dlya-analiza-ispolzovaniya-11-24?tg_rhash=6f689bcee5d75f)  
-
-
-
-
-
-
-
-
-
-
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Luchshee-besplatnoe-programmnoe-obespechenie-dlya-otslezhivaniya-propusknoj-sposobnosti-i-instrumenty-dlya-analiza-ispolzovaniya-11-24?tg_rhash=6f689bcee5d75f) Лучшее бесплатное программное обеспечение для отслеживания пропускной способности и инструменты для анализа использования сетевого трафика.  
 
