@@ -20,3 +20,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Luchshee-besplatnoe-programmnoe-obespechenie-dlya-otslezhivaniya-propusknoj-sposobnosti-i-instrumenty-dlya-analiza-ispolzovaniya-11-24?tg_rhash=6f689bcee5d75f) Лучшее бесплатное программное обеспечение для отслеживания пропускной способности и инструменты для анализа использования сетевого трафика.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431310/) Настройка Firefox/Chrome для очень медленного и лимитированного интернета. Попробуем сделать из Firefox браузер, который будет полезен, когда у вас очень дорогой трафик или очень низкая скорость интернета, а вам срочно нужно перелопатить кучу текстовой информации в минимально читаемом виде, конечно же, без JavaScript  
+
