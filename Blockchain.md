@@ -1,0 +1,1 @@
+https://tgraph.io/Tehnologiya-blokchejn-na-palcah-11-30?tg_rhash=6f689bcee5d75f Технология блокчейн на пальцах. Blockchain - английское название, которое может быть расшифровано как Chain of Blocks. Блок состоит из строго заданного количества данных.
