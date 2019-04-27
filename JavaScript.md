@@ -10,6 +10,8 @@
 
 Инъекция зависимостей и инверсия контроля во фронтенде, серия видеоуроков от Ильи Климова [Теория](https://youtu.be/ETyltCwtQHs) [Илья vs DI](https://youtu.be/RwLWYB9C2Tc) [DI и фронтенд](https://youtu.be/0IqU_13tMcc) [InversifyJS](https://youtu.be/icbryEgQPxk)  
 
+[Link](https://egghead.io/courses/data-structures-and-algorithms-in-javascript) Структуры данных и алгоритмы в JavaScript, новый курс Кайла Шевлина на Egghead  
+
 
 
 
