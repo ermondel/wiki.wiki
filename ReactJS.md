@@ -1,30 +1,30 @@
-[Компоненты высшего порядка в React](https://habr.com/ru/company/ruvds/blog/428572/)  
+[Link](https://habr.com/ru/company/ruvds/blog/428572/)Компоненты высшего порядка в React  
 
-[Как развернуть окружение для разработки приложений на React Native на Windows](https://habr.com/ru/company/neoflex/blog/428912/)  
+[Link](https://habr.com/ru/company/neoflex/blog/428912/)Как развернуть окружение для разработки приложений на React Native на Windows  
 
-[Авторизация react приложения через Google Sign In](https://www.youtube.com/watch?v=XWz7YaI1Px0)  
+[Link](https://www.youtube.com/watch?v=XWz7YaI1Px0) Авторизация react приложения через Google Sign In  
 
-[Rawact, экспериментальный плагин для Babel, который компилирует React-компоненты в нативные DOM-инструкции, освобождая рантайм от React. Минимальный бандл занимает всего 4,3 КБ против 115 КБ у React с ReactDOM](https://github.com/sokra/rawact)  
+[Link](https://github.com/sokra/rawact) Rawact, экспериментальный плагин для Babel, который компилирует React-компоненты в нативные DOM-инструкции, освобождая рантайм от React. Минимальный бандл занимает всего 4,3 КБ против 115 КБ у React с ReactDOM  
 
-[Введение в React Hooks. Одна из ключевых идей для понимания заключается в том, что Hooks позволяют использовать state и другие возможности React без написания классов. Вот несколько примеров использования](https://habr.com/ru/post/429712/)
+[Link](https://habr.com/ru/post/429712/) Введение в React Hooks. Одна из ключевых идей для понимания заключается в том, что Hooks позволяют использовать state и другие возможности React без написания классов. Вот несколько примеров использования  
 
-[Руководство по кастомным элементам для React-разработчиков. Обзор основных преимуществ кастомных элементов и пример разработки небольшого приложения для вывода информации о GitHub-репозиториях](https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/)
+[Link](https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/) Руководство по кастомным элементам для React-разработчиков. Обзор основных преимуществ кастомных элементов и пример разработки небольшого приложения для вывода информации о GitHub-репозиториях  
 
-[The how and why on React’s usage of linked list in Fiber to walk the component’s tree. The main algorithm of the work loop in React’s reconciler](https://medium.com/react-in-depth/the-how-and-why-on-reacts-usage-of-linked-list-in-fiber-67f1014d0eb7)  
+[Link](https://medium.com/react-in-depth/the-how-and-why-on-reacts-usage-of-linked-list-in-fiber-67f1014d0eb7) The how and why on React’s usage of linked list in Fiber to walk the component’s tree. The main algorithm of the work loop in React’s reconciler  
 
-[Приручить зверя, или С чем можно столкнуться при разработке приложения для ведения личного дне вника на React Native. Рассказ об опыте работы с фреймворком, способах расширения функционала, «подводных камнях» (куда ж без них!) и способах их обхода](https://habr.com/ru/post/430120/)  
+[Link](https://habr.com/ru/post/430120/) Приручить зверя, или С чем можно столкнуться при разработке приложения для ведения личного дне вника на React Native. Рассказ об опыте работы с фреймворком, способах расширения функционала, «подводных камнях» (куда ж без них!) и способах их обхода  
 
-[Небольшая статья по изучению React.js на примере создания простого Чата.](https://medium.freecodecamp.org/want-to-learn-react-js-heres-my-free-course-which-teaches-it-through-building-a-chat-app-c86333e5b88c)  
+[Link](https://medium.freecodecamp.org/want-to-learn-react-js-heres-my-free-course-which-teaches-it-through-building-a-chat-app-c86333e5b88c) Небольшая статья по изучению React.js на примере создания простого Чата.  
 
-[Курс по React.js от знаменитой команды learnjavascriptru.](https://coursehunters.net/course/learn-javascript-ru-reactjs)  
+[Link](https://coursehunters.net/course/learn-javascript-ru-reactjs) Курс по React.js от знаменитой команды learnjavascriptru.  
 
-[React в Яндекс Поиске. Новая архитектура фронтенда СЕРПа, Антон Виноградов на Я.Субботнике в Москве](https://youtu.be/5T7mP-FpHN4)  
+[Link](https://youtu.be/5T7mP-FpHN4) React в Яндекс Поиске. Новая архитектура фронтенда СЕРПа, Антон Виноградов на Я.Субботнике в Москве  
 
-[Руководство Красимира Цонева по разработке простой JavaScript-песочницы с поддержкой модулей и автоматической транспиляцией кода](http://krasimirtsonev.com/blog/article/build-your-own-interactive-javascript-playground)  
+[Link](http://krasimirtsonev.com/blog/article/build-your-own-interactive-javascript-playground) Руководство Красимира Цонева по разработке простой JavaScript-песочницы с поддержкой модулей и автоматической транспиляцией кода  
 
-[Inside Fiber: in-depth overview of the new reconciliation algorithm in React](https://medium.com/react-in-depth/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react-e1c04700ef6e)  
+[Link](https://medium.com/react-in-depth/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react-e1c04700ef6e) Inside Fiber: in-depth overview of the new reconciliation algorithm in React  
 
-[Рассказываем о реализации хуков в React и о том, как понимать правила, введённые командой разработчиков](https://nuancesprog.ru/p/2553/)  
+[Link](https://nuancesprog.ru/p/2553/) Рассказываем о реализации хуков в React и о том, как понимать правила, введённые командой разработчиков  
 
 [Link](https://habr.com/ru/post/430238/) «Ещё один DSL на Kotlin, или Как я печатал PDF из React». Нельзя просто взять и распечатать страницу, написанную на React: есть разделители страниц, поля для ввода. Кроме того, хочется один раз написать рендеринг, чтобы он генерил как ReactDom, так и обычный HTML, который можно сконвертить в PDF.  
 
