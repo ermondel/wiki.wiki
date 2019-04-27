@@ -1,4 +1,5 @@
-[GitHub Actions: что это и как использовать](https://proglib.io/p/github-actions/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/github-actions/) GitHub Actions: что это и как использовать  
 
-[Git subtree в деталях](https://habr.com/ru/post/429014/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429014/) Git subtree в деталях  
+
 
