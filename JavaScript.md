@@ -1,8 +1,8 @@
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://test262.report/) Таблица поддержки всех существующих и будущих возможностей ECMAScript в основных JS-движках: V8, ChakraCore, SpiderMonkey и JavaScriptCore  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://test262.report/) Таблица поддержки всех существующих и будущих возможностей ECMAScript в основных JS-движках: V8, ChakraCore, SpiderMonkey и JavaScriptCore  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://habr.com/p/428628/) Какие возможности перед разработчиком открывают абстрактные синтаксические деревья и как ими воспользоваться в JavaScript, расшифровка и запись доклада Кирилла Черкашина из Google  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/428628/) Какие возможности перед разработчиком открывают абстрактные синтаксические деревья и как ими воспользоваться в JavaScript, расшифровка и запись доклада Кирилла Черкашина из Google  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://github.com/krakenjs/jsx-pragmatic) jsx-pragmatic, библиотека от инженеров PayPal для использования JSX-шаблонов без Реакта с возможностью рендеринга в строку, DOM или что угодно другое с помощью кастомных рендереров  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/krakenjs/jsx-pragmatic) jsx-pragmatic, библиотека от инженеров PayPal для использования JSX-шаблонов без Реакта с возможностью рендеринга в строку, DOM или что угодно другое с помощью кастомных рендереров  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link.png)](https://snipcart.com/blog/what-are-webhooks-explained-example) Что такое вебхуки, для чего они применяются, как их использовать и какие инструменты могут в этом помочь  
 
