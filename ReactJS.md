@@ -1,6 +1,6 @@
-[Link](https://habr.com/ru/company/ruvds/blog/428572/)Компоненты высшего порядка в React  
+[Link](https://habr.com/ru/company/ruvds/blog/428572/) Компоненты высшего порядка в React  
 
-[Link](https://habr.com/ru/company/neoflex/blog/428912/)Как развернуть окружение для разработки приложений на React Native на Windows  
+[Link](https://habr.com/ru/company/neoflex/blog/428912/) Как развернуть окружение для разработки приложений на React Native на Windows  
 
 [Link](https://www.youtube.com/watch?v=XWz7YaI1Px0) Авторизация react приложения через Google Sign In  
 
