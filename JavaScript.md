@@ -20,6 +20,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/432196/) О композиции функций в JavaScript. Давайте пофантазируем на тему функциональной композиции, а также проясним смысл оператора композиции/пайплайна.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2583/) Рассказываем об (https://t.me/iv?url=https%3A%2F%2Fnuancesprog.ru%2Fp%2F2583%2F&rhash=31f985290bceda) асинхронных методах разработки. Эти знания помогут вам создавать современный приложения на JavaScript.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2583/) Рассказываем об асинхронных методах разработки. Эти знания помогут вам создавать современный приложения на JavaScript.  
 
 
