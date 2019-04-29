@@ -44,3 +44,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/432008/) В погоне за веб-стандартами. Мы уже говорили о том, с какими проблемами сталкиваются фронтенд-разработчики в 2018 году. Теперь посмотрим, как далеко они уходят от стандартов, когда пишут код, и как можно решить эту проблему  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://blog.csssr.ru/2018/12/05/lint-your-css) Безболезненный линтинг CSS с помощью stylelint, prettier, husky и lint-staged: руководство Артёма Глуханько.  
