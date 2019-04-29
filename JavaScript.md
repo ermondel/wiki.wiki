@@ -22,4 +22,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2583/) Рассказываем об асинхронных методах разработки. Эти знания помогут вам создавать современный приложения на JavaScript.  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-simplest-way-to-add-google-maps) Хотите установить на свой сайт гугл-карты? В этой статье подробно объясняется, как это сделать.  
