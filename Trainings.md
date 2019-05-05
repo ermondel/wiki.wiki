@@ -2,3 +2,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/azat-io/you-dont-know-js-ru) You don't know JS ru  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://scotch.io/) Top Shelf Web Development Training ― Scotch.io  
+  
+
