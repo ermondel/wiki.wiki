@@ -8,5 +8,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.codewars.com/?language=javascript) Train with Programming Challenges/Kata | Codewars  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434686/) Курс лекций по JavaScript и Node.js в КПИ  
+
+
   
 
