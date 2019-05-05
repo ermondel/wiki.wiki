@@ -6,8 +6,8 @@
 
 [Open MCT, опенсорсный веб-фреймворк, разработанный и используемый в NASA для визуализации и анализа данных космических миссий](https://github.com/nasa/openmct)  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb. 
-Rethumb is an image management service for professional web developers and webmasters.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb is an image management service for professional web developers and webmasters. [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jpg)  
+ 
 
 
 
