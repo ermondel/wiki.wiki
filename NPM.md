@@ -1,0 +1,2 @@
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://artsy.github.io/blog/2018/11/26/keeping-dependencies-updated/) Как автоматизировать обновление зависимостей: опыт инженеров Artsy  
+    
