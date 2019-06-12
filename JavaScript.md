@@ -24,6 +24,3 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-simplest-way-to-add-google-maps) Хотите установить на свой сайт гугл-карты? В этой статье подробно объясняется, как это сделать.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/apexcharts/apexcharts.js) Apex Charts — это современная JavaScript библиотека с открытым исходным кодом для создания красивых SVG чартов. Богатый выбор чартов. Чарты адаптивные и их легко кастомизировать под свои нужны. [Demo](https://apexcharts.com/)  
-
-
