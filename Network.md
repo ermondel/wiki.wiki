@@ -4,6 +4,9 @@
 
 [Зачем браузеры загружают таблицы стилей с недействительными медиавыражениями? Объяснение Томаса Штайнера](https://blog.tomayac.com/2018/11/08/why-browsers-download-stylesheets-with-non-matching-media-queries-180513)  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/edison/blog/433288/) Web Security: введение в HTTP. Понимание того, как работает HTTP, как мы можем защитить связь между клиентами и серверами и какие функции, связанные с безопасностью, предлагает протокол, является первым шагом на пути к улучшению нашей безопасности.  
+
+
 
 
 
