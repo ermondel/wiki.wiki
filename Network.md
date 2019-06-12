@@ -1,4 +1,4 @@
-[Основы работы web и сетей передачи данных: вводный видеокурс](https://proglib.io/p/networks-youtube-course/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/networks-youtube-course/) Основы работы web и сетей передачи данных: вводный видеокурс.  
 
 [По пути к QUIC: что лежит в основе HTTP/3? Подробный обзор преимуществ и проблем поддержки нового протокола, который заменит HTTP/2, в переводе на Хабре](https://habr.com/ru/company/Voximplant/blog/430436/)  
 
