@@ -37,6 +37,9 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2623/) Если вы недавно занимались разработкой с применением библиотеки React, то вы должно быть сталкивались с такими терминами как HOC и Render Props. В статье мы углубимся в оба паттерна, чтобы понять, для чего они нужны и как правильно их использовать для создания более качественных React приложений.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431942/) Иерархическое внедрение зависимостей в React и MobX State Tree в качестве доменной модели.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/432636/) Учебный курс по React, часть 1 в переводе на Хабре: обзор курса, причины популярности React, ReactDOM и JSX.  
+
  
 
 
