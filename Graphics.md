@@ -2,4 +2,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/432114/) Использование SVG-путей в canvas для движения объектов. Если для анимации объекта в canvas нужно перемещать его по некоторому желаемому пути или нескольким, которые выбираются случайно или последовательно, то это можно сделать с помощью SVG-путей.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.checkbot.io/article/web-page-screenshots-with-svg/) Лёгкие и масштабируемые скриншоты страниц в SVG: инженеры Checkbot о своём опыте оптимизации графики для лендинга.  
+
+
 
