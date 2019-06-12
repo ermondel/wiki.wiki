@@ -12,5 +12,8 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/apexcharts/apexcharts.js) Apex Charts — это современная JavaScript библиотека с открытым исходным кодом для создания красивых SVG чартов. Богатый выбор чартов. Чарты адаптивные и их легко кастомизировать под свои нужны. [Demo](https://apexcharts.com/)  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/mciastek/sal) Sal — это небольшая JavaScript библиотека для создания скролл-анимаций. Она построена на Observer API, что позволяет ей быть производительной и работать без каких-либо дополнительных зависимостей. Библиотека весит всего 2.8kb, её легко использовать и она поддерживает разные типы анимаций. [Demo](https://mciastek.github.io/sal/)  
+
+
 
 
