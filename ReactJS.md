@@ -34,4 +34,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/432636/) Учебный курс по React. Часть первая. Обзор курса, причины популярности React, ReactDOM и JSX.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2623/) Если вы недавно занимались разработкой с применением библиотеки React, то вы должно быть сталкивались с такими терминами как HOC и Render Props. В статье мы углубимся в оба паттерна, чтобы понять, для чего они нужны и как правильно их использовать для создания более качественных React приложений.  
+
 
