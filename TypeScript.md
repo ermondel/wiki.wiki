@@ -2,4 +2,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://coursehunters.net/course/ispolzuem-typescript-dlya-razrabotki-react-prilozheniy) Пишем на TypeScript для приложения на React.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/433348/) Типизированный DSL в TypeScript из JSX. У TypeScript есть встроенная поддержка JSX-синтаксиса, и компилятор TypeScript предоставляет годные инструменты по настройке процесса компиляции JSX. Это создаёт возможность писать типизированный DSL используя JSX.  
+
+
 
