@@ -1,10 +1,11 @@
-[Как написать простой REST API на Node.js без фреймворков и библиотек](https://adityasridhar.com/posts/how-to-use-nodejs-without-frameworks-and-external-libraries)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adityasridhar.com/posts/how-to-use-nodejs-without-frameworks-and-external-libraries) Как написать простой REST API на Node.js без фреймворков и библиотек  
 
-[Let’s build Express, серия статей по реализации фреймворка Express с нуля для лучшего понимания его внутреннего устройства](https://github.com/antsmartian/lets-build-express)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/antsmartian/lets-build-express) Let’s build Express, серия статей по реализации фреймворка Express с нуля для лучшего понимания его внутреннего устройства  
 
-[Генерируем красивые SVG-плейсхолдеры на Node.js. Создадим handlebars-шаблоны из SVG-картинок и будем их заполнять разными способами, начиная от простой заливки цветом или градиентом и заканчивая триангуляцией, мозаикой Вороного и использованием фильтров](https://habr.com/ru/post/431232/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431232/) Генерируем красивые SVG-плейсхолдеры на Node.js. Создадим handlebars-шаблоны из SVG-картинок и будем их заполнять разными способами, начиная от простой заливки цветом или градиентом и заканчивая триангуляцией, мозаикой Вороного и использованием фильтров  
 
-[Пишем приложения на основе самых модных штук: Node.js, MongoDB и GraphQL API.](https://coursehunters.net/course/fm-api-nodev2)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://coursehunters.net/course/fm-api-nodev2) Пишем приложения на основе самых модных штук: Node.js, MongoDB и GraphQL API  
+
 
 
 
