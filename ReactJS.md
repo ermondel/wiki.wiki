@@ -32,3 +32,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/432350/) Почему у React-элементов есть свойство $$typeof? Говорим о механизме React по предотвращению возможности инъекции JSON для XSS и об избегании типовых уязвимостей.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/432636/) Учебный курс по React. Часть первая. Обзор курса, причины популярности React, ReactDOM и JSX.  
+
+
