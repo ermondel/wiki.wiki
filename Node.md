@@ -7,6 +7,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://coursehunters.net/course/fm-api-nodev2) Пишем приложения на основе самых модных штук: Node.js, MongoDB и GraphQL API  
 
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nginxconfig.io/) Сборщик конфигураций nginx с пресетами для популярных задач вроде SPA или сервера на Node.js  
+
+
+
 
 
 
