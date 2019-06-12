@@ -29,3 +29,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/430238/) «Ещё один DSL на Kotlin, или Как я печатал PDF из React». Нельзя просто взять и распечатать страницу, написанную на React: есть разделители страниц, поля для ввода. Кроме того, хочется один раз написать рендеринг, чтобы он генерил как ReactDom, так и обычный HTML, который можно сконвертить в PDF.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLillGF-RfqbaxgxkKgKk1XlJAVCX31xRI) Пишем приложение для поиска музыки на React.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/432350/) Почему у React-элементов есть свойство $$typeof? Говорим о механизме React по предотвращению возможности инъекции JSON для XSS и об избегании типовых уязвимостей.  
+
