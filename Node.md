@@ -9,12 +9,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nginxconfig.io/) Сборщик конфигураций nginx с пресетами для популярных задач вроде SPA или сервера на Node.js  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/piter/blog/432984/) Машинное обучение с Node.js при помощи TensorFlow.js. Благодаря предобученным моделям теперь можно с лёгкостью решать такие задачи, как распознавание образов, генерация музыки или определение человеческих поз всего в нескольких строках JavaScript.  
-  
 
-
-
-
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/pyM6u3aVT1s) Почему Node.js такая быстрая, если тред всего один? Разбор от Андрея Мелихова.  
 
 
