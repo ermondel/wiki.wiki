@@ -40,6 +40,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/432636/) Учебный курс по React, часть 1 в переводе на Хабре: обзор курса, причины популярности React, ReactDOM и JSX.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/433400/) Учебный курс по React. Часть вторая. Одной из причин популярности React является поддержка этой библиотекой компонентов, подходящих для повторного использования. Сегодня мы поговорим о том, как создавать функциональные компоненты React.
+
  
 
 
