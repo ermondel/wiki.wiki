@@ -24,4 +24,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/4JS70KB9GS0) Как вставить двадцать видео с Ютуба и не скачать слона. Вадим Макеев прогрессивно улучшает картинку со ссылкой до плеера, чтобы не грузить лишний трафик, пока видео не нужно.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://calendar.perfplanet.com/2018/performance-anti-patterns-base64-encoding/) Инлайн ресурсов в Base64, несмотря на свою популярность, плохо влияет на быстродействие, объясняет Даг Силларс.  
+
+
 
