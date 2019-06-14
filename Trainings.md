@@ -10,6 +10,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434686/) Курс лекций по JavaScript и Node.js в КПИ  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/getting-started-with-ubuntu/) Ultimate Guide: Getting Started With Ubuntu - It's FOSS. If you are new to Ubuntu, you should bookmark this page and start learning how to use Ubuntu.  
+
+
 
   
 
