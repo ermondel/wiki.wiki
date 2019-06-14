@@ -1,2 +1,4 @@
-[20 video tutorials to help you learn how to build JavaScript apps with React.js and Redux.](https://learnredux.com/)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learnredux.com/) 20 video tutorials to help you learn how to build JavaScript apps with React.js and Redux.  
 
+
+  
