@@ -4,4 +4,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxjourney.com/) Learn the ways of Linux-fu, for free.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/getting-started-with-ubuntu/) Ultimate Guide: Getting Started With Ubuntu - It's FOSS. If you are new to Ubuntu, you should bookmark this page and start learning how to use Ubuntu.  
+
 
