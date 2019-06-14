@@ -50,4 +50,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми. Крик души Криса Фердинанди в переводе на Веб-стандартах.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/keep-math-in-the-css/) Оставьте расчёты в CSS! Крис Койер призывает не бояться применять calc() и CSS-переменные, чтобы избавиться от магических чисел и сделать стили понятнее. 
+
 
