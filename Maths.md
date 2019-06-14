@@ -8,6 +8,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=k7RM-ot2NWY) Linear combinations, span, and basis vectors  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/memorise-math/) Метод изучения математики, который применяют в Оксфорде. Что общего у математики и сторителлинга? Объясняет Оксфордский преподаватель.  
+
+
 
 
 
