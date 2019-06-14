@@ -24,8 +24,10 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-simplest-way-to-add-google-maps) Хотите установить на свой сайт гугл-карты? В этой статье подробно объясняется, как это сделать.  
 
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/getify/Functional-Light-JS) Functional-Light JavaScript. This book is a balanced, pragmatic look at FP in JavaScript. The first edition is now complete.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/airbnb/javascript) Airbnb JavaScript Style Guide  
+
 
  
 
