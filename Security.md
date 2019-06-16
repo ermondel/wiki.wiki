@@ -33,3 +33,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431912/) ФБР в сотрудничестве с Google и White Ops заблокировало два крупнейших русско-украинских ботнета, которые с 2015 года нанесли рекламодателям всего мира ущерб свыше 35 млн долларов. Один из ведущих российских антибот-сервисов рассказывает о том, что на самом деле произошло в Нью-Йорке.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-on-their-payment-pages/) British Airways, Spotify и другие сайты используют потенциально вредоносные сторонние скрипты на страницах оплаты. Теренс Иден напоминает о существовании SubResource Integrity и призывает не повторять ошибок, приводящих к воровству данных кредитных карт.  
+
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jakearchibald.com/2018/when-packages-go-bad/) Какие хакерские атаки возможны через NPM-пакеты, как восстановить работоспособность взломанного сайта и как предотвратить потенциальные атаки: размышления Джейка Арчибальда. 
