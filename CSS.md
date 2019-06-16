@@ -52,6 +52,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/keep-math-in-the-css/) Оставьте расчёты в CSS! Крис Койер призывает не бояться применять calc() и CSS-переменные, чтобы избавиться от магических чисел и сделать стили понятнее. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Скот Йель разобрался, можно ли в 2019 году кроссбраузерно стилизовать select с постепенной деградацией для старых браузеров.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Скот Йель разобрался, можно ли в 2019 году кроссбраузерно стилизовать select с постепенной деградацией для старых браузеров.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sarbbottam.github.io/blog/2016/09/29/keyboard-accessibility-and-lost-focus) Доступность с клавиатуры и потерянный фокус. Сарботтам Бандиопадхьяй сравнивает :focus { outline: none } с * { cursor: none } в очень убедительных демо.  
+
 
 
