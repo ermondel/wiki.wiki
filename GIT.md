@@ -4,5 +4,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://trunkbaseddevelopment.com/) Trunk based development  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2641/) Readme-файл вашего проекта с открытым исходным кодом — это его резюме. Не нужно изобретать велосипед — существует очень удобный шаблон, с помощью которого можно написать отличный readme, который привлечет внимание сообщества.  
+  
+
 
 
