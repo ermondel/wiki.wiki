@@ -45,4 +45,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLGVvrE3FiqBNsOgksGI1nzSaF6KBQfA6M) Практика для тех, кто использует популярный JavaScript фреймворк React.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://reactjs.org/community/examples.html) Если у вас закончилась фантазия на новые проекты с помощью React, на сайте самой библиотеке есть список готовых приложений, которые можно создаь для опыта.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/433404/) Учебный курс по React. Часть третья. В третьей части говорим об оформлении кода компонентов в виде отдельных файлов, об экспорте и импорте кода средствами ES6 и о структуре React-проектов.  
+
+
+
+
  
