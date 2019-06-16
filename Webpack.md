@@ -1,1 +1,3 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2017/04/learn-webpack-in-15-minutes) Webpack — это JavaScript модуль, позволяющий собрать все файлы JavaScript вместе. Очень полезная технология, и если вы ещё с ней незнакомы, бегом читать.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/company/constanta/blog/430950/) Современная сборка на ES-модулях: новым браузерам только нужное и отдельно старым с полифилами. Андрей Аникин в блоге Constanta на Хабре про нюансы сборки, которые позволили сэкономить 11%.  
