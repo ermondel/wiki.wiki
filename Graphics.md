@@ -4,5 +4,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.checkbot.io/article/web-page-screenshots-with-svg/) Лёгкие и масштабируемые скриншоты страниц в SVG: инженеры Checkbot о своём опыте оптимизации графики для лендинга.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/accessible-svg-icons-4d8d80b52f92) Доступные SVG-иконки с инлайновыми спрайтами. Марко Хенгстенберг демонстрирует все способы вставки SVG-иконок в переводе на Веб-стандартах.  
+
+
 
 
