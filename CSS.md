@@ -56,5 +56,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sarbbottam.github.io/blog/2016/09/29/keyboard-accessibility-and-lost-focus) Доступность с клавиатуры и потерянный фокус. Сарботтам Бандиопадхьяй сравнивает :focus { outline: none } с * { cursor: none } в очень убедительных демо.  
 
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Объектная модель CSS или CSSOM: введение и руководство Луиса Лазариса на CSS-Tricks: от style до getPropertyPriority.  
