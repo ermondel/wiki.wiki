@@ -14,5 +14,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/node-handbook/) Node.js Handbook: полезные ссылки и туториалы. Node.js Handbook – волшебная памятка, изучив которую, вы получите основные знания о серверной веб-части.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/433408/) Эффективная работа с памятью в Node.js. Говорим об эффективной работе с памятью в среде Node.js. Будут рассмотрены такие концепции, как потоки, буферы и метод потоков pipe(). В экспериментах будет использован Node.js v8.12.0.  
 
 
