@@ -12,4 +12,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/pyM6u3aVT1s) Почему Node.js такая быстрая, если тред всего один? Разбор от Андрея Мелихова.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/node-handbook/) Node.js Handbook: полезные ссылки и туториалы. Node.js Handbook – волшебная памятка, изучив которую, вы получите основные знания о серверной веб-части.  
+
+
 
