@@ -34,5 +34,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-on-their-payment-pages/) British Airways, Spotify и другие сайты используют потенциально вредоносные сторонние скрипты на страницах оплаты. Теренс Иден напоминает о существовании SubResource Integrity и призывает не повторять ошибок, приводящих к воровству данных кредитных карт.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jakearchibald.com/2018/when-packages-go-bad/) Какие хакерские атаки возможны через NPM-пакеты, как восстановить работоспособность взломанного сайта и как предотвратить потенциальные атаки: размышления Джейка Арчибальда.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jakearchibald.com/2018/when-packages-go-bad/) Какие хакерские атаки возможны через NPM-пакеты, как восстановить работоспособность взломанного сайта и как предотвратить потенциальные атаки: размышления Джейка Арчибальда. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Kak-proverit-shifrovanie-VPN-12-14?tg_rhash=6f689bcee5d75f) Перевод команды Life-Hack: Как проверить VPN-шифрование?  
+
