@@ -10,12 +10,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS.  
  
- 
-
-
-
-
-
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.base64decode.org/) Decode from Base64 format.  
 
