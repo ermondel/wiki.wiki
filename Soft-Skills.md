@@ -14,5 +14,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/crossover/blog/432138/) Давайте поговорим о метриках как способе оценки труда программиста. Метрики — они как фломастеры, каждому по вкусу свои. Без метрик существование прибыльного бизнеса как такового невозможно, они окружают нас постоянно, это неприятная, но аксиома.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ain.ua/2019/03/29/4-sekreta-marketinga/) 4 секрета маркетинга, которым можно научиться у стриптизерш, гадалок, аферистов и уличных артистов.  
+
+
 
 
