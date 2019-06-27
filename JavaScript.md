@@ -37,4 +37,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/полное-понимание-синхронного-и-асинхронного-javascript-с-async-await-ba5f47f4436) Полное понимание синхронного и асинхронного JavaScript с Async/Await  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://exploringjs.com/impatient-js/) Book. JavaScript for impatient programmers.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://karmazzin.gitbooks.io/eloquentjavascript_ru/content/?q=) Book. Выразительный Javascript. 2-е издание.  
   
