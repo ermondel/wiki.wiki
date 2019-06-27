@@ -40,3 +40,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://karmazzin.gitbooks.io/eloquentjavascript_ru/content/?q=) Book. Выразительный Javascript. 2-е издание.  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@frontman/приведение-типов-в-js-9d6f1845ea96) Приведение типов в JS. Магия или простые правила?  
+
