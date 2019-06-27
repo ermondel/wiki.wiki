@@ -4,4 +4,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429986/) Продвижение на Reddit. Как получить трафик? Reddit — это американская социальная сеть, которая может стать отличным источником трафика из США. Для того чтобы понять, каким образом это можно осуществить, стоит разобраться в особенностях платформы.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/446500/) Кейс: слезаем с иглы контекстной рекламы на бесплатный SEO-трафик.  
+
 
