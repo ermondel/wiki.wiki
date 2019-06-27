@@ -32,4 +32,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/iliakan/javascript-tutorial-ru) iliakan/javascript-tutorial-ru  
   
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/) Полное понимание синхронного и асинхронного JavaScript с Async/Await  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/полное-понимание-синхронного-и-асинхронного-javascript-с-async-await-ba5f47f4436) Полное понимание синхронного и асинхронного JavaScript с Async/Await  
