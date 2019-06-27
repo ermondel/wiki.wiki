@@ -10,6 +10,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/memorise-math/) Метод изучения математики, который применяют в Оксфорде. Что общего у математики и сторителлинга? Объясняет Оксфордский преподаватель.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tproger.ru/problems/endless-train/) Задача про бесконечный поезд.  
 
 
 
