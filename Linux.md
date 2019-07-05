@@ -32,3 +32,5 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://git-scm.com/download/linux) Download for Linux and Unix  
  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=LeOG1HozBr8) Как создать полную резервную копию диска с помощью Clonezilla  
+  
