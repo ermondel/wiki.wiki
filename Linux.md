@@ -7,6 +7,9 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/getting-started-with-ubuntu/) Ultimate Guide: Getting Started With Ubuntu - It's FOSS. If you are new to Ubuntu, you should bookmark this page and start learning how to use Ubuntu.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/150930/) Unix как IDE: Введение.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gatsbyjs/gatsby/issues/11406) Error: ENOSPC: System limit for number of file watchers reached, watch '/home/foldername/abcrypto/static' #11406  
+  
   
 
 
