@@ -18,5 +18,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=ZbTRFSiNoUE) 7 лучших LINUX программ, которыми я пользуюсь!  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=BwBjjkBM_L4) How to add custom program to Favorites in Ubuntu 18.04.  
+  
 
