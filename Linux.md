@@ -40,3 +40,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.mongodb.com/download-center/community) MongoDB Download Center  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.dedoimedo.com/computers/ubuntu-beaver-slow-boot.html) Upgraded Ubuntu 18.04 suddenly boots slowly? Read this.  
+
+
+  
