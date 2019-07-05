@@ -36,3 +36,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://losst.ru/kak-polzovatsya-curl) Как пользоваться curl  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/923306/connecting-to-a-windows-network-with-ubuntu-16-04-lts) Connecting to a Windows network with ubuntu 16.04 LTS  
+  
