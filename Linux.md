@@ -47,5 +47,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.omgubuntu.co.uk/2016/02/how-to-disable-automatic-update-ubuntu) How to Disable Automatic Updates On Ubuntu  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/766973/16-04-how-to-uninstall-plymouth) 16.04 - How to uninstall plymouth?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/260810/how-can-i-read-and-remove-meta-exif-data-from-my-photos-using-the-command-line) How can I read and remove meta (exif) data from my photos using the command line?  
   
 
