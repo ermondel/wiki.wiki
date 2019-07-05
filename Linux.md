@@ -25,3 +25,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/8467424/echo-newline-in-bash-prints-literal-n) Echo newline in Bash prints literal \n.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxthebest.net/kak-ustanovit-portman-v-ubuntu-16-04-18-04/) Как установить Postman в Ubuntu 16.04/18.04.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/) How to install Node.js and npm on Ubuntu 18.04  
+  
