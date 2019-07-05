@@ -22,3 +22,4 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) How to Set Up Command Aliases in Linux/Ubuntu/Debian.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/8467424/echo-newline-in-bash-prints-literal-n) Echo newline in Bash prints literal \n.  
