@@ -43,4 +43,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.dedoimedo.com/computers/ubuntu-beaver-slow-boot.html) Upgraded Ubuntu 18.04 suddenly boots slowly? Read this.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://forum.ubuntu.ru/index.php?topic=299778.0) Медленная загрузка ОС  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.omgubuntu.co.uk/2016/02/how-to-disable-automatic-update-ubuntu) How to Disable Automatic Updates On Ubuntu  
+
   
