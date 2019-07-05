@@ -29,4 +29,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/) How to install Node.js and npm on Ubuntu 18.04  
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://geekkies.in.ua/linux/how-to-install-deb-package-on-debian-and-deb-based-distributions.html) Как установить DEB пакет в Debian и производных  
-
+  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://git-scm.com/download/linux) Download for Linux and Unix  
+ 
