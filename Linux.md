@@ -20,4 +20,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=BwBjjkBM_L4) How to add custom program to Favorites in Ubuntu 18.04.  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) How to Set Up Command Aliases in Linux/Ubuntu/Debian.  
 
