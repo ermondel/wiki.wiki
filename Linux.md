@@ -10,6 +10,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gatsbyjs/gatsby/issues/11406) Error: ENOSPC: System limit for number of file watchers reached, watch '/home/foldername/abcrypto/static' #11406  
   
-  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details) Increasing the amount of inotify watchers (max_user_watches error)  
+
+
 
 
