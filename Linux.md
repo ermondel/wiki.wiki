@@ -16,6 +16,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://mpv.io/) mpv - a free, open source, and cross-platform media player.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=ZbTRFSiNoUE) 7 лучших LINUX программ, которыми я пользуюсь!  
 
 
 
