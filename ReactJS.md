@@ -57,3 +57,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gothinkster/react-redux-realworld-example-app) React + Redux codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the RealWorld spec and API.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.robinwieruch.de/react-eslint-webpack-babel/) How to use ESLint in React.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/38757885/setting-up-airbnb-eslint-with-react-and-webpack) Setting up Airbnb ESLint with React and Webpack.  
