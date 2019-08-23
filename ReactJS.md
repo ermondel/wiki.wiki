@@ -53,3 +53,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/kirjs/react-highcharts#readme) react-highcharts  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.reactjs.org/docs/hooks-effect.html) Использование хука эффекта (ru.reactjs.org)  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gothinkster/react-redux-realworld-example-app) React + Redux codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the RealWorld spec and API.  
+
