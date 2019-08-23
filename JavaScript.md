@@ -73,3 +73,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/front-end-in-regions-grodno/тесты-которые-должен-писать-разработчик-a04cab35f45b) Тесты, которые должен писать разработчик.    
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/getify/Functional-Light-JS) Functional-Light JavaScript.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/webpack-contrib/eslint-loader) eslint-loader  
+  
