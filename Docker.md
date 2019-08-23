@@ -6,6 +6,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.by/news/10-besplatnykh-kursov-dlya-izucheniya-docker/) 10 бесплатных курсов. Docker-контейнеризация — это инновационный способ разработки и развёртывания приложений и ИТ-инфраструктуры.  
 
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/docker/) Что такое Docker, и как его использовать? Подробно рассказываем. Разберем по косточкам, ведь Docker – это мощный инструмент, и огромное количество информации по работе с ним вряд ли уместится в брошюрку.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/428708/) Легкое плавание с Kubernetes.  
