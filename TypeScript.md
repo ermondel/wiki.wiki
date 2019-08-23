@@ -8,4 +8,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/javascript-in-plain-english/typescript-with-node-and-express-js-why-when-and-how-eb6bc73edd5d) How (and why) you should use Typescript with Node and Express.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@rossbulat/how-to-use-typescript-with-react-and-redux-a118b1e02b76) How to Use Typescript with React and Redux.  
 
