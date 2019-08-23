@@ -51,3 +51,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.hack-it-up.ru/article/pochemu-stoyt-yspolzovat-eslint) Почему стоит использовать ESLint.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@catwithapple/eslint-%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE-69ffc19edbf8) ESLint. Знакомство.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://javascriptplayground.com/css-modules-webpack-react/) Setting up CSS Modules with React and Webpack.  
+
