@@ -21,4 +21,7 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/users/patientzero/posts/) Публикации Профиль PatientZero Хабр  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/users/nmivan/posts/) Публикации Профиль Иван Белокаменцев Хабр  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/users/nmivan/posts/) Публикации Профиль Иван Белокаменцев Хабр.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429600/) Блеск и нищета 1С для интернет-магазина. Блеск золота для франчайзи и нищета функционала для пользователя.  
+
