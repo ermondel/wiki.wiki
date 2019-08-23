@@ -18,3 +18,7 @@
 HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Status Codes with their definitions and helpful code references all in one place. Visit an individual status code via httpstatuses.com/code or browse the list below.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/google/robotstxt) Google Robots.txt Parser and Matcher Library.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/users/patientzero/posts/) Публикации Профиль PatientZero Хабр  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/users/nmivan/posts/) Публикации Профиль Иван Белокаменцев Хабр  
