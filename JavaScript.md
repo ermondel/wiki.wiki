@@ -45,3 +45,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/prototypes) Прототипы, наследование (learn.javascript.ru)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/azat-io/you-dont-know-js-ru/tree/master/this%20%26%20object%20prototypes) Вы не знаете JS: this и Прототипы Объектов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/431072/) Руководство по JavaScript, часть 7: строгий режим, ключевое слово this, события, модули, математические вычисления.  
+
