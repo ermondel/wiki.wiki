@@ -1,1 +1,0 @@
-[Легкое плавание с Kubernetes](https://habr.com/ru/company/southbridge/blog/428708/) (комикс)
