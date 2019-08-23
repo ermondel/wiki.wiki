@@ -29,3 +29,6 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS.  
  
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.base64decode.org/) Decode from Base64 format.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://mailtrap.io/) Mailtrap - Safe Email Testing. Mailtrap is a fake SMTP server for development teams to test, view and share emails sent from the development and staging environments without spamming real customers.  
+
