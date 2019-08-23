@@ -42,3 +42,4 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@frontman/приведение-типов-в-js-9d6f1845ea96) Приведение типов в JS. Магия или простые правила?  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/prototypes) Прототипы, наследование (learn.javascript.ru)  
