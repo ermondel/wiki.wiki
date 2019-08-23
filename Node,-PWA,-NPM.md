@@ -21,3 +21,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/429836/) До свидания, Electron. Здравствуйте, настольные PWA.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/dailyjs/goodbye-electron-hello-desktop-pwas-f316b8f39882) Наверняка вы слышали про Electron, фреймворк, разработанный GitHub и позволяющий разрабатывать нативные графические приложения для настольных операционных систем с помощью веб-технологий. Теперь этот фреймворк почти в прошлом, на его место пришёл другой — PWAs.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://artsy.github.io/blog/2018/11/26/keeping-dependencies-updated/) Как автоматизировать обновление зависимостей: опыт инженеров Artsy.  
