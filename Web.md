@@ -25,3 +25,4 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429600/) Блеск и нищета 1С для интернет-магазина. Блеск золота для франчайзи и нищета функционала для пользователя.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sendgrid.com/blog/video-tutorial-combining-email-and-sms-notifications/?mc=email&mcd=JulyScoop19&utm_medium=email&utm_source=nurture&cvosrc=email.nurture.JulyScoop19&utm_campaign=JulyScoop19) Video Tutorial: Combining Email and SMS Notifications.  
