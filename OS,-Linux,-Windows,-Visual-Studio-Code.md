@@ -58,4 +58,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://code.visualstudio.com/docs/editor/userdefinedsnippets) Snippets in Visual Studio Code.  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/6911301/rename-multiple-files-in-shell) Rename multiple files in shell.   
+ 
