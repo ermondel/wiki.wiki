@@ -51,3 +51,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2710/) Рассказываем о современных практиках стилизации компонентов React.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/kirjs/react-highcharts#readme) react-highcharts  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.reactjs.org/docs/hooks-effect.html) Использование хука эффекта (ru.reactjs.org)  
