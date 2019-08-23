@@ -12,6 +12,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tproger.ru/problems/endless-train/) Задача про бесконечный поезд.  
 
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.khanacademy.org/computing/computer-science/algorithms) Algorithms | Computer science | Computing | Khan Academy.  
 
