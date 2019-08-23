@@ -48,3 +48,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/431072/) Руководство по JavaScript, часть 7: строгий режим, ключевое слово this, события, модули, математические вычисления.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.hack-it-up.ru/article/pochemu-stoyt-yspolzovat-eslint) Почему стоит использовать ESLint.  
+
