@@ -62,3 +62,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/reactjs/react-modal#app-element) react-modal  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/webpack-contrib/mini-css-extract-plugin) mini-css-extract-plugin  
+  
+
