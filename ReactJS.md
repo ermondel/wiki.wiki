@@ -59,3 +59,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.robinwieruch.de/react-eslint-webpack-babel/) How to use ESLint in React.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/38757885/setting-up-airbnb-eslint-with-react-and-webpack) Setting up Airbnb ESLint with React and Webpack.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/reactjs/react-modal#app-element) react-modal  
+
