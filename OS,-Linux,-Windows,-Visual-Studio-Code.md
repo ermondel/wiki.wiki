@@ -56,3 +56,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://remontka.pro/inaccessible_boot_device-windows-10/) Ошибка INACCESSIBLE_BOOT_DEVICE в Windows 10.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://code.visualstudio.com/docs/editor/userdefinedsnippets) Snippets in Visual Studio Code.  
+
+
