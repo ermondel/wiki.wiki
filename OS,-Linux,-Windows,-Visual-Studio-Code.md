@@ -61,3 +61,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/6911301/rename-multiple-files-in-shell) Rename multiple files in shell.  
  
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://losst.ru/kak-sdelat-zagruzochnuyu-fleshku-ubuntu) Как сделать загрузочную флешку Ubuntu.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://help.ubuntu.ru/wiki/unetbootin) UNetbootin — создание загрузочной флешки.  
+
