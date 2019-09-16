@@ -9,4 +9,6 @@ name | value
 ------------ | -------------
 *format on save* | true
 *single quote* | true
+*tab size* | 2
+
 
