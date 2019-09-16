@@ -1,3 +1,9 @@
+### global 
+
+```
+$ npm install -g typescript ts-node
+$ npm install -g parcel-bundler
+```
 ```
 npm ls -g --depth 0
 ```
@@ -5,14 +11,9 @@ npm ls -g --depth 0
 ├── npm  
 ├── parcel-bundler  
 ├── ts-node  
-└── typescript  
+└── typescript 
 
-global  
-
-```
-$ npm install -g typescript ts-node
-$ npm install -g parcel-bundler
-```
+### vs code
 
 name | value
 ------------ | -------------
