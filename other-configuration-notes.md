@@ -5,7 +5,7 @@ $ npm install -g typescript ts-node
 $ npm install -g parcel-bundler
 ```
 ```
-npm ls -g --depth 0
+$ npm ls -g --depth 0
 ```
 /usr/lib  
 ├── npm  
