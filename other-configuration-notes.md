@@ -21,6 +21,8 @@ name | value
 *single quote* | true
 *tab size* | 2
 
+### ssh
+
 ```
 $ ls -al ~/.ssh
 $ ssh-keygen -t rsa -b 4096 -C "user@mail.com”
@@ -29,6 +31,9 @@ $ ssh-add -k ~/.ssh/id_rsa
 $ cat ~/.ssh/id_rsa.pub
 $ ssh -T git@github.com
 ```
+
+### git
+
 ```
 $ git config --global user.name "username"
 $ git config --global user.email user@mail.com
