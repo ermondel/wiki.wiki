@@ -22,3 +22,8 @@ $ ssh-add -k ~/.ssh/id_rsa
 $ cat ~/.ssh/id_rsa.pub
 $ ssh -T git@github.com
 ```
+```
+$ git config --global user.name "username"
+$ git config --global user.email user@mail.com
+$ git config --global core.editor "subl -w"
+```
