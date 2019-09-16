@@ -1,11 +1,11 @@
 ```
 npm ls -g --depth 0
 ```
-/usr/lib
-├── npm
-├── parcel-bundler
-├── ts-node
-└── typescript
+/usr/lib  
+├── npm  
+├── parcel-bundler  
+├── ts-node  
+└── typescript  
 
 ```
 npm install -g typescript ts-node
