@@ -7,11 +7,11 @@ npm ls -g --depth 0
 ├── ts-node  
 └── typescript  
 
+global  
+
 ```
-npm install -g typescript ts-node
-```
-```
-npm install -g parcel-bundler
+$ npm install -g typescript ts-node
+$ npm install -g parcel-bundler
 ```
 
 name | value
