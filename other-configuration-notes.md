@@ -7,5 +7,5 @@ npm install -g typescript ts-node
 
 name | value
 ------------ | -------------
-Content from cell 1 | Content from cell 2
+*format on save* | ✔
 Content in the first column | Content in the second column
