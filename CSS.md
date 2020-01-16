@@ -52,8 +52,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Объектная модель CSS или CSSOM: введение и руководство Луиса Лазариса на CSS-Tricks: от style до getPropertyPriority.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)  A Complete Guide to Flexbox.  
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/cssref/pr_text_white-space.asp) w3schools CSS white-space Property  
 
  
