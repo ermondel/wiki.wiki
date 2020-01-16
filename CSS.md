@@ -58,4 +58,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/the-shapes-of-css/) The Shapes of CSS  
 
- 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/layout/structural-pseudo-classes/nth-last-child) :nth-last-child() и :nth-last-of-type()  
