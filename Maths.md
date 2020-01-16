@@ -20,3 +20,5 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://younglinux.info/python/task/triangle) Определить существование треугольника по трем сторонам.  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://exercism.io/tracks/javascript/exercises/triangle/solutions/4629e141473a5ebc4886d773) Triangle on the JavaScript  
+  
