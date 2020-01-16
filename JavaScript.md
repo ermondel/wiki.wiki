@@ -75,4 +75,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/getify/Functional-Light-JS) Functional-Light JavaScript.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/webpack-contrib/eslint-loader) eslint-loader  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/18935889/difference-between-date-parse-and-gettime) Difference between Date.parse() and .getTime()  
+ 
   
