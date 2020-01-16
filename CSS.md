@@ -1,8 +1,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://vimeo.com/299215505) Выравнивание блоков: от инлайнов до гридов     
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/poiskvps/blog/429110/) Советы по CSS, которые вы вряд ли найдете в самоучителях    
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/poiskvps/blog/429116/) Создание адаптивных изображений    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/poiskvps/blog/429110/) Советы по CSS, которые вы вряд ли найдете в самоучителях       
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tbranyen.com/post/web-components-v2-wish-list) Веб-компоненты v2  
 
@@ -26,13 +24,11 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы        
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431046/) О том, как на самом деле работают z-index     
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://bitsofco.de/why-and-how-to-use-webp-images-today/) Зачем и как использовать WebP-изображения в вебе     
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431046/) О том, как на самом деле работают z-index       
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/431616/) Введение в пользовательские CSS-свойства  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hacks.mozilla.org/2018/11/the-power-of-web-components/) История развития веб-компонентов и обзор новых нативных API, появившихся благодаря им: <template>, кастомные элементы и Shadow DOM  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hacks.mozilla.org/2018/11/the-power-of-web-components/) История развития веб-компонентов и обзор новых нативных API
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/431790/) Как создать сайт или приложение, учитывая пользователей с особенными потребностями  
 
@@ -65,8 +61,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview) Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B8%CC%86-%D1%81%D0%B1%D1%80%D0%BE%D1%81-css-f5816963c82b) Современный сброс стилей CSS  
- 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/sticky-bc7ff7088693) Как на самом деле работает position: sticky в CSS    
 
@@ -79,3 +73,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/object-fit) MDN object-fit  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_image_responsive.asp) How TO - Responsive Images  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/poiskvps/blog/429116/) Создание адаптивных изображений  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://bitsofco.de/why-and-how-to-use-webp-images-today/) Зачем и как использовать WebP-изображения в вебе  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
+
