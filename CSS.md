@@ -68,7 +68,9 @@
  
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
   
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/sticky-bc7ff7088693) Как на самом деле работает position: sticky в CSS  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/sticky-bc7ff7088693) Как на самом деле работает position: sticky в CSS    
+
+## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
 
@@ -77,6 +79,3 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/object-fit) MDN object-fit  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_image_responsive.asp) How TO - Responsive Images  
- 
-  
-
