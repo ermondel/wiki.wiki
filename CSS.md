@@ -54,4 +54,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/cssref/pr_text_white-space.asp) w3schools CSS white-space Property  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://designshack.net/articles/css/code-a-simple-folded-corner-effect-with-css/) Code a Simple Folded Corner Effect With CSS (уголок)  
+
+
  
