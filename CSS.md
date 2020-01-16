@@ -22,8 +22,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.madebymike.com.au/writing/currentcolor-and-custom-properties/) Чем currentColor отличается от кастомных свойств?   
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы        
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/431046/) О том, как на самом деле работают z-index       
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/431616/) Введение в пользовательские CSS-свойства  
@@ -36,15 +34,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://blog.csssr.ru/2018/12/05/lint-your-css) Безболезненный линтинг CSS с помощью stylelint, prettier, husky и lint-staged  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-easiest-way-to-add-input-masks) Простой способ добавить маски ввода в поля input.  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/keep-math-in-the-css/) Оставьте расчёты в CSS! Крис Койер призывает не бояться применять calc() и CSS-переменные, чтобы избавиться от магических чисел и сделать стили понятнее. 
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Скот Йель разобрался, можно ли в 2019 году кроссбраузерно стилизовать select с постепенной деградацией для старых браузеров.  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sarbbottam.github.io/blog/2016/09/29/keyboard-accessibility-and-lost-focus) Доступность с клавиатуры и потерянный фокус  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/keep-math-in-the-css/) Оставьте расчёты в CSS! Крис Койер призывает не бояться применять calc() и CSS-переменные, чтобы избавиться от магических чисел и сделать стили понятнее.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Объектная модель CSS или CSSOM  
 
@@ -80,3 +70,14 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
 
+## Forms
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sarbbottam.github.io/blog/2016/09/29/keyboard-accessibility-and-lost-focus) Доступность с клавиатуры и потерянный фокус  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Скот Йель разобрался, можно ли в 2019 году кроссбраузерно стилизовать select с постепенной деградацией для старых браузеров  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-easiest-way-to-add-input-masks) Простой способ добавить маски ввода в поля input  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
