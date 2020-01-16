@@ -15,3 +15,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.khanacademy.org/computing/computer-science/algorithms) Algorithms | Computer science | Computing | Khan Academy.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://publ.lib.ru/ARCHIVES/F/FELLER_Uil'yam/_Feller_U..html) Уильям Феллер.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.onlinemschool.com/math/assistance/equation/quadratic/) Онлайн калькулятор. Решение квадратных уравнений.  
+  
+
