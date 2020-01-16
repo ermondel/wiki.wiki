@@ -18,4 +18,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.onlinemschool.com/math/assistance/equation/quadratic/) Онлайн калькулятор. Решение квадратных уравнений.  
   
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://younglinux.info/python/task/triangle) Определить существование треугольника по трем сторонам.  
+  
