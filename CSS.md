@@ -74,3 +74,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://html5book.ru/svoystvo-background-blend-mode/) Свойство background-blend-mode  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/object-fit) MDN object-fit  
+  
+
