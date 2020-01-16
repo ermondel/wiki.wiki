@@ -72,3 +72,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://html5book.ru/svoystvo-background-blend-mode/) Свойство background-blend-mode  
+
