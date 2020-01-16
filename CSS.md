@@ -56,5 +56,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://designshack.net/articles/css/code-a-simple-folded-corner-effect-with-css/) Code a Simple Folded Corner Effect With CSS (уголок)  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/the-shapes-of-css/) The Shapes of CSS  
 
  
