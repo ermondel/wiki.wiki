@@ -62,3 +62,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.sitepoint.com/css-printer-friendly-pages/) How to Create Printer-friendly Pages with CSS  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developers.google.com/web/tools/chrome-devtools/css/print-preview) Force Chrome DevTools Into Print Preview Mode (CSS Print Media Type)  
