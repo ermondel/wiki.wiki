@@ -1,7 +1,3 @@
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/-fDqBEjfzGo) CSS Grid: Новый взгляд на адаптивную верстку сайтов. Руководство    
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/grid-f81f2dd422bc) Как быстро спроектировать сайт с помощью CSS Grid    
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://vimeo.com/299215505) Выравнивание блоков: от инлайнов до гридов. Хуэй Дзинь Чэнь погружается в особенности работы Box Alignment в разных контекстах в докладе на Btconf в Берлине    
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/poiskvps/blog/429110/) Советы по CSS, которые вы вряд ли найдете в самоучителях    
