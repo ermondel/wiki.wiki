@@ -14,9 +14,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/QAEQ6CG-xBQ) Девятый выпуск видеоблога Вадима Макеева с ответами на вопросы: какой тег использовать для меню, гриды или бутстрап, целесообразно ли делать удобные сайты    
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://htmlacademy.ru/blog/371-flexbox-use-cases) Когда стоит использовать флексбокс, если есть более мощные гриды? Рейчел Эндрю с обзором применений флексбокса и гридов в переводе Екатерины Турапиной      
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.kizu.ru/grid-projection-naming/) Именование сетки через проекцию. Роман Комаров придумал систему раскладки на гридах, которая использует строковые шаблоны grid-template-areas вместо синтаксически сложных именованных линий. Продвинутые гриды для продолжающих    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://htmlacademy.ru/blog/371-flexbox-use-cases) Когда стоит использовать флексбокс, если есть более мощные гриды? Рейчел Эндрю с обзором применений флексбокса и гридов в переводе Екатерины Турапиной     
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linaria.now.sh/) linaria, библиотека для CSS-in-JS без рантайма (для сравнения, styled-components добавляет в бандл ~20 КБ): компилируется в отдельные CSS-файлы, поддерживает динамическую стилизацию, работает со stylelint    
 
