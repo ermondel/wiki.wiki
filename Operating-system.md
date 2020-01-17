@@ -62,6 +62,10 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1030418/how-to-change-text-entry-in-ubuntu-18-04/1030433#1030433) How to add and select a language in Ubuntu 18.04 LTS  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://losst.ru/uskorenie-zagruzki-linux) Ускорение загрузки Linux  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/ppa-guide/) Using PPA in Ubuntu Linux [Complete Guide]  
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
