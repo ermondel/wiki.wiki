@@ -5,4 +5,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.sqltabs.com/) SQL Tabs. Rich SQL client  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sqlectron.github.io/) A simple and lightweight SQL client desktop/terminal  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.valentina-db.com/ru/valentina-studio-overview) Valentina Studio  
+
   
