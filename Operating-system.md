@@ -1,14 +1,14 @@
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://curl.haxx.se/) Curl — это инструмент командной строки для HTTP(s) запросов, FTP и десятка других протоколов, о которых вы, возможно, не слышали. Он может загружать файлы, проверять заголовки ответов и свободно обращаться к данным. В веб-разработке curl часто используется для тестирования соединений и работы с RESTful API.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://curl.haxx.se/) Curl 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/pentestit/blog/432014/) Kali Linux для начинающих. Kali Linux является очень мощным дистрибутивом для пентеста. Рассмотрим пару простых из примерно 600 доступных инструментов, которые найдут своё применение у любого — от начинающего до профессионала.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/pentestit/blog/432014/) Kali Linux для начинающих  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxjourney.com/) Learn the ways of Linux-fu, for free.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxjourney.com/) Learn the ways of Linux-fu, for free   
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/getting-started-with-ubuntu/) Ultimate Guide: Getting Started With Ubuntu - It's FOSS. If you are new to Ubuntu, you should bookmark this page and start learning how to use Ubuntu.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/getting-started-with-ubuntu/) Ultimate Guide: Getting Started With Ubuntu - It's FOSS  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/150930/) Unix как IDE: Введение.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gatsbyjs/gatsby/issues/11406) Error: ENOSPC: System limit for number of file watchers reached, watch '/home/foldername/abcrypto/static' #11406  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/gatsbyjs/gatsby/issues/11406) Error: ENOSPC: System limit for number of file watchers reached  
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details) Increasing the amount of inotify watchers (max_user_watches error)  
 
@@ -22,7 +22,7 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.hostingadvice.com/how-to/set-command-aliases-linuxubuntudebian/) How to Set Up Command Aliases in Linux/Ubuntu/Debian.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/8467424/echo-newline-in-bash-prints-literal-n) Echo newline in Bash prints literal \n.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/8467424/echo-newline-in-bash-prints-literal-n) Echo newline in Bash prints literal `\n`  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxthebest.net/kak-ustanovit-portman-v-ubuntu-16-04-18-04/) Как установить Postman в Ubuntu 16.04/18.04.  
 
@@ -52,7 +52,7 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Bootable-Windows-USB-Stick-with-UEFI-support-11-21?tg_rhash=6f689bcee5d75f) Bootable Windows USB Stick with UEFI support  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений. Курс об управлении развертыванием приложений – для тех, кому нужно установить и настроить продукты Microsoft на устройства организации.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений    
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://remontka.pro/inaccessible_boot_device-windows-10/) Ошибка INACCESSIBLE_BOOT_DEVICE в Windows 10.  
 
@@ -68,7 +68,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://securelist.ru/ugroza-iz-bios/19169/) Угроза из BIOS  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/482870/)  Как я купил заблокированный ноутбук на eBay и попробовал сделать свой AntiTheft на базе IntelAMT  
   
-  
-
-
