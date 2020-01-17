@@ -6,3 +6,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.kizu.ru/grid-projection-naming/) Именование сетки через проекцию  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://scrimba.com/g/gR8PTE?utm_source=dev.to&utm_medium=referral&utm_campaign=gR8PTE_single_line_responsive) Learn CSS Grid for free  
+  
+
+
