@@ -67,3 +67,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://alligator.io/react/react-infinite-scroll/) Implementing Infinite Scroll Into a React Component  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://react.semantic-ui.com/usage/) React Semantic UI, Get Started  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.reactjs.org/docs/react-component.html#static-getderivedstatefromprops) Doc static getDerivedStateFromProps  
