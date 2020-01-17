@@ -69,3 +69,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://react.semantic-ui.com/usage/) React Semantic UI, Get Started  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ru.reactjs.org/docs/react-component.html#static-getderivedstatefromprops) Doc static getDerivedStateFromProps  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@RossWhitehouse/setting-up-eslint-in-react-c20015ef35f7) Setting up ESLint in React  
+  
