@@ -4,5 +4,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://getinstance.info/articles/css/sass-maps-to-ui-components/) Использование Sass Maps для компонентов пользовательского интерфейса  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/oklai/koala/wiki/Unable-to-run-Koala-in-Linux) Unable to run Koala in Linux  
+  
+
 
    
