@@ -78,4 +78,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://google.github.io/styleguide/jsguide.html) Google JavaScript Style Guide  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.jstips.co/en/javascript/flattening-multidimensional-arrays-in-javascript/) Flattening multidimensional Arrays in JavaScript  
+  
   
