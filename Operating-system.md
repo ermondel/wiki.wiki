@@ -66,7 +66,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/ppa-guide/) Using PPA in Ubuntu Linux [Complete Guide]  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.digitalocean.com/community/tutorials/postgresql-ubuntu-16-04-ru) Как установить и начать использовать PostgreSQL в Ubuntu 16.04    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.digitalocean.com/community/tutorials/postgresql-ubuntu-16-04-ru) Как установить и начать использовать PostgreSQL в Ubuntu 16.04  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://losst.ru/ustanovka-xfce-v-ubuntu-18-04) Установка XFCE в Ubuntu 18.04    
 
 ## Windows
 
