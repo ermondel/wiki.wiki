@@ -16,6 +16,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ain.ua/2019/03/29/4-sekreta-marketinga/) 4 секрета маркетинга, которым можно научиться у стриптизерш, гадалок, аферистов и уличных артистов.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/456862/) Чему я научился на своём горьком опыте (за 30 лет в разработке ПО)  
 
 
 
