@@ -72,7 +72,10 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/install-xfce-desktop-xubuntu/) Install Xfce Desktop on Ubuntu and Turn it Into Xubuntu  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/311558/ssh-permission-denied-publickey) SSH Permission denied (publickey)
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/311558/ssh-permission-denied-publickey) SSH Permission denied (publickey)  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://help.github.com/en/github/authenticating-to-github/error-permission-denied-publickey) Error: Permission denied (publickey)  
+
 
 ## Windows
 
