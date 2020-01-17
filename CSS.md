@@ -52,7 +52,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B8%CC%86-%D1%81%D0%B1%D1%80%D0%BE%D1%81-css-f5816963c82b) Современный сброс стилей CSS  
   
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/sticky-bc7ff7088693) Как на самом деле работает position: sticky в CSS    
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/sticky-bc7ff7088693) Как на самом деле работает position: sticky в CSS  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/477144/) Как сделать ваш HTML отзывчивым, добавив одну строку кода на CSS  
 
 ## Images
 
@@ -81,6 +83,4 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-easiest-way-to-add-input-masks) Простой способ добавить маски ввода в поля input  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/477144/) Как сделать ваш HTML отзывчивым, добавив одну строку кода на CSS  
   
