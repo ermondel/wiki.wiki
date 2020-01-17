@@ -3,3 +3,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.guru99.com/sql.html) SQL Tutorial for Beginners  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.sqltabs.com/) SQL Tabs. Rich SQL client  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sqlectron.github.io/) A simple and lightweight SQL client desktop/terminal  
+  
