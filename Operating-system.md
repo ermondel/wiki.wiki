@@ -62,10 +62,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1030418/how-to-change-text-entry-in-ubuntu-18-04/1030433#1030433) How to add and select a language in Ubuntu 18.04 LTS  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://securelist.ru/ugroza-iz-bios/19169/) Угроза из BIOS  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/482870/)  Как я купил заблокированный ноутбук на eBay и попробовал сделать свой AntiTheft на базе IntelAMT  
-
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
@@ -73,5 +69,14 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Bootable-Windows-USB-Stick-with-UEFI-support-11-21?tg_rhash=6f689bcee5d75f) Bootable Windows USB Stick with UEFI support  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://remontka.pro/inaccessible_boot_device-windows-10/) Ошибка INACCESSIBLE_BOOT_DEVICE в Windows 10.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/483330/)  О работе ПК на примере Windows 10 и клавиатуры ч. 1  
+
+### other
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://securelist.ru/ugroza-iz-bios/19169/) Угроза из BIOS  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/482870/)  Как я купил заблокированный ноутбук на eBay и попробовал сделать свой AntiTheft на базе IntelAMT  
+
 
   
