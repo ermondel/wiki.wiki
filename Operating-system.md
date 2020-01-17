@@ -65,6 +65,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://help.ubuntu.ru/wiki/unetbootin) UNetbootin — создание загрузочной флешки.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1030418/how-to-change-text-entry-in-ubuntu-18-04/1030433#1030433) How to add and select a language in Ubuntu 18.04 LTS  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://securelist.ru/ugroza-iz-bios/19169/) Угроза из BIOS  
+
+  
   
 
 
