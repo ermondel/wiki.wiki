@@ -38,3 +38,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tgraph.io/Kak-proverit-shifrovanie-VPN-12-14?tg_rhash=6f689bcee5d75f) Перевод команды Life-Hack: Как проверить VPN-шифрование?  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/346442/) Рассказ о том, как я ворую номера кредиток и пароли у посетителей ваших сайтов  
+
