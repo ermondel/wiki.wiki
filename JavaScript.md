@@ -6,9 +6,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://snipcart.com/blog/what-are-webhooks-explained-example) Что такое вебхуки  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://fettblog.eu/jsx-syntactic-sugar/) JSX синтаксический сахар   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://fettblog.eu/jsx-syntactic-sugar/) JSX синтаксический сахар  
 
-Инъекция зависимостей и инверсия контроля во фронтенде, серия видеоуроков от Ильи Климова [Теория](https://youtu.be/ETyltCwtQHs) | [Илья vs DI](https://youtu.be/RwLWYB9C2Tc) | [DI и фронтенд](https://youtu.be/0IqU_13tMcc) [InversifyJS](https://youtu.be/icbryEgQPxk)  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/ETyltCwtQHs) Инъекция зависимостей и инверсия контроля во фронтенде, серия видеоуроков от Ильи Климова | [Илья vs DI](https://youtu.be/RwLWYB9C2Tc) | [DI и фронтенд](https://youtu.be/0IqU_13tMcc) [InversifyJS](https://youtu.be/icbryEgQPxk)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://egghead.io/courses/data-structures-and-algorithms-in-javascript) Структуры данных и алгоритмы в JavaScript  
 
