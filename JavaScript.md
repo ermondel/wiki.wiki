@@ -83,3 +83,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449368/)  Нужно ли чистить строки в JavaScript?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://eloquentjavascript.net/00_intro.html) Eloquent javascript. Introduction  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dorey.github.io/JavaScript-Equality-Table/) JS Comparison Table  
+  
