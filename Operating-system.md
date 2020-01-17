@@ -66,6 +66,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/ppa-guide/) Using PPA in Ubuntu Linux [Complete Guide]  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.digitalocean.com/community/tutorials/postgresql-ubuntu-16-04-ru) Как установить и начать использовать PostgreSQL в Ubuntu 16.04    
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
