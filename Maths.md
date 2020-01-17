@@ -23,4 +23,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://exercism.io/tracks/javascript/exercises/triangle/solutions/4629e141473a5ebc4886d773) Triangle on the JavaScript  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teachyourselfcs.com/) Teach Yourself Computer Science  
- 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/what-you-should-know-about-algorithms/) Разбираемся в алгоритмах и структурах данных. Доступно и понятно  
+  
