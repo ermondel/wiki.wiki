@@ -81,4 +81,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/mars/create-react-app-buildpack) Heroku Buildpack for create-react-app  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://pomb.us/build-your-own-react/) Build your own React  
-  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@trekinbami/using-environment-variables-in-react-6b0a99d83cf5) Using environment variables in React  
+
