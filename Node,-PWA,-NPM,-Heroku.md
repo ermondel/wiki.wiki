@@ -37,4 +37,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/puppeteer-crawl-to-markdown-7752dff36b68) Puppeteer для краулинга страниц сайта и сохранения их в Markdown  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/how-to-avoid-memory-leaks-node-js/) «Полювання» на пам’ять. Практичні рекомендації щодо уникнення memory leaks на прикладі Node.js  
-  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/439976/) Всегда ли Node.js будет медленнее, чем Golang?  
+
