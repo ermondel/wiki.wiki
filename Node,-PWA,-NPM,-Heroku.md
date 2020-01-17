@@ -34,4 +34,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/puppeteer/puppeteer) Puppeteer. Headless Chrome Node.js API  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/web-standards/puppeteer-crawl-to-markdown-7752dff36b68) Puppeteer для краулинга страниц сайта и сохранения их в Markdown  
 
