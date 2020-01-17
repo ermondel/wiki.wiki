@@ -70,6 +70,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://losst.ru/ustanovka-xfce-v-ubuntu-18-04) Установка XFCE в Ubuntu 18.04    
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itsfoss.com/install-xfce-desktop-xubuntu/) Install Xfce Desktop on Ubuntu and Turn it Into Xubuntu  
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
