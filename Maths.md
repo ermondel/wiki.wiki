@@ -25,4 +25,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teachyourselfcs.com/) Teach Yourself Computer Science  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/what-you-should-know-about-algorithms/) Разбираемся в алгоритмах и структурах данных. Доступно и понятно  
-  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=fNk_zzaMoSs) Vectors, what even are they? | Essence of linear algebra, chapter 1  
