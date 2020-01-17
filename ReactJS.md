@@ -72,3 +72,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@RossWhitehouse/setting-up-eslint-in-react-c20015ef35f7) Setting up ESLint in React  
   
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://redq.io/blog/react-redux-admin-dashboard/?fbclid=IwAR254Arb2aJQKS9dPV4urPjRBnaYp6_kEUarUKyA6TwPayfbFzKFytb5-2I) 10 Best React Redux Admin Dashboard 2020  
