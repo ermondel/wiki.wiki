@@ -32,3 +32,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/10381827/handlerbars-js-check-if-list-is-empty) handlerbars.js check if list is empty  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/puppeteer/puppeteer) Puppeteer. Headless Chrome Node.js API  
+
+
