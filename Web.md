@@ -30,4 +30,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sendgrid.com/blog/delivered-bounced-blocked-and-deferred-emails-what-does-it-all-mean/) Delivered, Bounced, Blocked, and Deferred Emails: What Does It All Mean?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440050/) Пишем собственный DNS-прокси.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://evilmartians.com/chronicles/better-web-video-with-av1-codec) Ещё более лёгкие видео в вебе с AV1. 
   
