@@ -88,5 +88,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sdras.github.io/object-explorer/) JavaScript Object Explorer  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/free-code-camp/pipe-and-compose-in-javascript-5b04004ac937) A quick introduction to pipe() and compose() in JavaScript  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/free-code-camp/pipe-and-compose-in-javascript-5b04004ac937) A quick introduction to pipe() and compose() in JavaScript 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433318/) garbage.collect()  
+
 
