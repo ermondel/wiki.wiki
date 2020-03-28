@@ -32,4 +32,7 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440050/) Пишем собственный DNS-прокси.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://evilmartians.com/chronicles/better-web-video-with-av1-codec) Ещё более лёгкие видео в вебе с AV1. 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441854/) REST? Возьмите тупой JSON-RPC.  
+
   
