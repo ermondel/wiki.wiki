@@ -40,3 +40,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/346442/) Рассказ о том, как я ворую номера кредиток и пароли у посетителей ваших сайтов  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/intems/blog/433872/) Доступ по смартфону — новая эра в системах контроля доступа  
