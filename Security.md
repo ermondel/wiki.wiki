@@ -52,3 +52,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/435476/) Mkcert: валидные HTTPS-сертификаты для localhost  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/trendmicro/blog/437366/) Trend Micro выпустил исследование, в котором рассмотрел уязвимости системы дистанционного радиоуправления промышленного оборудования 
+
