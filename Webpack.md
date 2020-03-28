@@ -4,4 +4,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2752/) Введение в Webpack для новичков.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436886/) Использование Babel и Webpack для настройки React-проекта с нуля. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436886/) Использование Babel и Webpack для настройки React-проекта с нуля.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/yandex/blog/438022/) Как размер кода зависит от минификатора, сборщика и языка. 
