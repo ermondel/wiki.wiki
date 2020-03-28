@@ -110,4 +110,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.javascriptjanuary.com/blog/defensive-javascript) Защитный JavaScript: обзор подходов к написанию безопасного кода от Майка Сэмюэла из Google. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436426/) Приостанавливаем выполнение приложения, если пропало соединение с сетью. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436426/) Приостанавливаем выполнение приложения, если пропало соединение с сетью.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436454/) JavaScript: вопросы и ответы 
