@@ -27,3 +27,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://undraw.co/) unDraw  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://overreacted.io/the-elements-of-ui-engineering/) Основные проблемы разработки интерфейсов  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://facebook.github.io/fbt/) FBT, фреймворк для интернационализации интерфейсов, разрабатываемый и используемый в Фейсбуке  
+
