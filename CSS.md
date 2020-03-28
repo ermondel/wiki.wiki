@@ -76,7 +76,11 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/eeeps/pen/qLKwEZ) Новый атрибут intrinsicsize="WxH" для <img> (в Chrome 71 за флагом) позволит избежать перерисовки во время загрузки страницы.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeburst.io/keeping-aspect-ratio-with-html-and-no-padding-tricks-40705656808b) Постоянное соотношение сторон блока на гридах с SVG-распоркой вместа padding-хака. Ноам Розенталь сочетает плюсы SVG и гридов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeburst.io/keeping-aspect-ratio-with-html-and-no-padding-tricks-40705656808b) Постоянное соотношение сторон блока на гридах с SVG-распоркой вместа padding-хака. Ноам Розенталь сочетает плюсы SVG и гридов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/431616/) Кастомные CSS-свойства: введение.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/435654/) Кастомные CSS-свойства: подводные камни.  
 
 ## Images
 
