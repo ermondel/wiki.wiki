@@ -34,3 +34,6 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 **ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out) замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
+
+Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
+
