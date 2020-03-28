@@ -74,4 +74,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://freshman.tech/url-shortener/) Руководство по разработке и деплою сокращалки ссылок на Node.js и MongoDB.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nodesecroadmap.fyi/) A Roadmap for Node.js Security: подробный обзор угроз безопасности и способов защиты проектов на Node.js.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nodesecroadmap.fyi/) A Roadmap for Node.js Security: подробный обзор угроз безопасности и способов защиты проектов на Node.js.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3102/) Веб-скрапинг с помощью Node.js — Часть 1.
