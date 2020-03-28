@@ -32,3 +32,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://refactoringui.com/book/) Refactoring UI, книга и видеоуроки по дизайну интерфейсов для разработчиков  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/tap-to-dismiss/tap-to-dismiss-fbc66bdf500a) Обзор лучших практик дизайна кнопки закрытия модального окна: иконка, цвет и расположение
+
