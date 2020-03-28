@@ -60,7 +60,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Оформляем <select> как в 2019-м. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Введение в CSSOM, объектную модель CSS 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Введение в CSSOM, объектную модель CSS  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.brucelawson.co.uk/2018/the-practical-value-of-semantic-html/) Практическая польза семантичной разметки  
 
 ## Images
 
