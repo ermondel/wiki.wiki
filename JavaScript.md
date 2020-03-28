@@ -116,4 +116,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436482/) Продвинутый Three.js: шейдерные материалы и постобработка  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436884/) Осваиваем async/await на реальном примере.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436884/) Осваиваем async/await на реальном примере.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/devschacht/how-to-handle-monetary-values-in-javascript-bb0706840f0e) Как работать с денежными значениями в JavaScript.  
