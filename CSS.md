@@ -76,6 +76,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Введение в CSSOM, объектную модель CSS  
+
 ## Forms
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы  
