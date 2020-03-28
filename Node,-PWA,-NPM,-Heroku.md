@@ -52,6 +52,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/js-da655318e937) Нет, вам не нужен Express в вашем REST API на Node.js  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436132/) 12 странных вещей, которые могут произойти после установки npm пакета
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436132/) 12 странных вещей, которые могут произойти после установки npm пакета  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434686/) Открытый курс лекций по JavaScript и Node.js от Тимура Шемсединова в Киевском политехническом институте  
