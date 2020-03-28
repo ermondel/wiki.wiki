@@ -26,3 +26,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://undraw.co/) unDraw  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://overreacted.io/the-elements-of-ui-engineering/) Основные проблемы разработки интерфейсов  
