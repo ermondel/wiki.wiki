@@ -60,6 +60,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.filamentgroup.com/lab/select-css.html) Оформляем <select> как в 2019-м. 
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Введение в CSSOM, объектную модель CSS 
+
 ## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
@@ -74,9 +76,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://bitsofco.de/why-and-how-to-use-webp-images-today/) Зачем и как использовать WebP-изображения в вебе  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/an-introduction-and-guide-to-the-css-object-model-cssom/) Введение в CSSOM, объектную модель CSS  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image   
 
 ## Forms
 
