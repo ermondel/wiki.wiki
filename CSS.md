@@ -82,6 +82,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/435654/) Кастомные CSS-свойства: подводные камни.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sfe_ru/blog/437304/) Как правильно купить картошку, если ты дальтоник.
+
 ## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
