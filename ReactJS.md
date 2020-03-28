@@ -92,5 +92,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/438598/) React и БЭМ, официальная коллаборация: Антон Виноградов о предпосылках и сложностях перехода поиска Яндекса на React.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3023/) 12 UI Grid-систем и библиотек для React актуальных в 2019 году. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3023/) 12 UI Grid-систем и библиотек для React актуальных в 2019 году.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@dmitrynozhenko/5-ways-to-animate-a-reactjs-app-in-2019-56eb9af6e3bf) 5 способ анимации в приложениях на ReactJs.  
