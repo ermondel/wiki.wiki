@@ -22,7 +22,7 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/nasa/openmct) ТОП-30 наиболее интересных GitHub-проектов для обучения. Представляем вашему вниманию подборку интересных и красиво оформленных GitHub-проектов, а также полезных туториалов и инструментов.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png](https://github.com/nasa/openmct) Open MCT, опенсорсный веб-фреймворк, разработанный и используемый в NASA для визуализации и анализа данных космических миссий.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/nasa/openmct) Open MCT, опенсорсный веб-фреймворк, разработанный и используемый в NASA для визуализации и анализа данных космических миссий.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb is an image management service for professional web developers and webmasters. [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jpg)  
 
