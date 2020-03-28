@@ -36,7 +36,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/01/table-design-patterns-web/) Паттерны дизайна таблиц в вебе: от адаптивности до пагинации, сортировки и поиска  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439460/)  Как маркетологи Максидома теряют миллионы заигрываясь в гроуз-маркетинг: независимый юзабилити-аудит  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439460/) Как маркетологи Максидома теряют миллионы заигрываясь в гроуз-маркетинг: независимый юзабилити-аудит  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440948/) Не умничайте с формами для входа.
  
 
 
