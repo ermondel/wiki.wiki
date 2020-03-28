@@ -102,6 +102,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/terser-js/terser) Terser, современная альтернатива UglifyJS с поддержкой ES2015+ (уже используется в webpack по умолчанию)  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/button/codelab-async-js) Асинхронный JavaScript: как работает, как применять, что изучать и многое другое в этой статье.  
-
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/button/codelab-async-js) Асинхронный JavaScript: как работает, как применять, что изучать и многое другое в этой статье.
