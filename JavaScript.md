@@ -124,7 +124,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/jugru/blog/426727/) EME? CDM? DRM? CENC? IDK! Что нужно, чтобы сделать собственный видеоплеер в браузере  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/jugru/blog/426727/) Инкапсуляция состояния в JavaScript без использования классов в 2019 году (с приватными полями!)  
-
-  
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3058) Инкапсуляция состояния в JavaScript без использования классов в 2019 году (с приватными полями!)  
