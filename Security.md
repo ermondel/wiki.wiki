@@ -58,4 +58,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/binarydistrict/blog/440176/) Семь трендов кибербезопасности на 2019 год.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441028/) Как исследователи обнаруживают открытые базы данных MongoDB и Elasticsearch.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441028/) Как исследователи обнаруживают открытые базы данных MongoDB и Elasticsearch.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/semrush/blog/441966/) Web Security Testing Starter Kit.
