@@ -85,3 +85,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@trekinbami/using-environment-variables-in-react-6b0a99d83cf5) Using environment variables in React  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/434118/) Учебный курс по React, часть 4: родительские и дочерние компоненты  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434830/) Конечные React Компоненты  
