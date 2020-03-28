@@ -72,4 +72,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439952/) Хостинг Node.js https сервера с автообновляемым SSL в облаке и опыт настройки цикла разработки.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://freshman.tech/url-shortener/) Руководство по разработке и деплою сокращалки ссылок на Node.js и MongoDB.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://freshman.tech/url-shortener/) Руководство по разработке и деплою сокращалки ссылок на Node.js и MongoDB.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nodesecroadmap.fyi/) A Roadmap for Node.js Security: подробный обзор угроз безопасности и способов защиты проектов на Node.js.
