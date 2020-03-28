@@ -95,4 +95,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/antogarand/why-facebooks-api-starts-with-a-for-loop-1eob) Почему ответы API Фейсбука начинаются с бесконечного цикла?    
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/433876/) Трехмерные презентации товаров на Three.js для самых маленьких  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/js-b324d2ba191a) Явные возможности JavaScript
   
