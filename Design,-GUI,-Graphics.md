@@ -30,3 +30,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://facebook.github.io/fbt/) FBT, фреймворк для интернационализации интерфейсов, разрабатываемый и используемый в Фейсбуке  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://refactoringui.com/book/) Refactoring UI, книга и видеоуроки по дизайну интерфейсов для разработчиков  
+
