@@ -119,3 +119,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/436884/) Осваиваем async/await на реальном примере.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/devschacht/how-to-handle-monetary-values-in-javascript-bb0706840f0e) Как работать с денежными значениями в JavaScript.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/438286/) Работа с часовыми поясами в JavaScript  
+
