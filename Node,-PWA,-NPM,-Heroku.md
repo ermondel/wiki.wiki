@@ -65,6 +65,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/437984/) Многопоточность в Node.js: модуль worker_threads.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/438952/) Что можно узнать при разработке аудио плеера для разных браузеров  
-  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/2da8cdf6e786) Зачем нужны переменные окружения в Node.js и как их использовать с удобством
