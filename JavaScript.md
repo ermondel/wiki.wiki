@@ -130,3 +130,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439402/) JavaScript: большое целое «Ну почему».  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440844/) Google Drive как хранилище для веб-приложения.
+
