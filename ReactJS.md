@@ -96,4 +96,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@dmitrynozhenko/5-ways-to-animate-a-reactjs-app-in-2019-56eb9af6e3bf) 5 способ анимации в приложениях на ReactJs.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef) Загружаем файлы с помощью React и Node.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/ecmastack/uploading-files-with-react-js-and-node-js-e7e6b707f4ef) Загружаем файлы с помощью React и Node.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440874/) Реализация свободного перемещения частиц на ReactJS.  
+
