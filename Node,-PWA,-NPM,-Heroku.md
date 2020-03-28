@@ -55,3 +55,8 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436132/) 12 странных вещей, которые могут произойти после установки npm пакета  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434686/) Открытый курс лекций по JavaScript и Node.js от Тимура Шемсединова в Киевском политехническом институте  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/435462/) Тестирование Node.js-проектов. Часть 1. Анатомия тестов и типы тестов  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/435464/) Тестирование Node.js-проектов. Часть 2. Оценка эффективности тестов, непрерывная интеграция и анализ качества кода  
+
