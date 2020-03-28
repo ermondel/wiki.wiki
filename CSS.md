@@ -113,3 +113,5 @@
 ## Grid
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433320/) Grid Layout как основа современной раскладки  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-irl.info/solving-a-tricky-layout-problem/) Решение непростых задач раскладки на гридах. Мишель Баркер разбирает рабочую задачу
