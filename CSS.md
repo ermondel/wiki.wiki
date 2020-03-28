@@ -120,6 +120,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/E6kLaaQFctU) Как правильно сверстать кастомные чекбоксы? Показывает Вадим Макеев в 14 выпуске видеоблога  
+
+
 ## Sass
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2768/) Преимущества использования препроцессора (Sass) при написании CSS  
