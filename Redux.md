@@ -6,4 +6,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://redux.js.org/recipes/reducing-boilerplate/#actioncreatorsjs-2) Doc redux actionCreators.js  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/438856/) Sagи из жизни  
+
+
 
