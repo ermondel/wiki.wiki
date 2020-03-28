@@ -76,4 +76,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nodesecroadmap.fyi/) A Roadmap for Node.js Security: подробный обзор угроз безопасности и способов защиты проектов на Node.js.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3102/) Веб-скрапинг с помощью Node.js — Часть 1.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3102/) Веб-скрапинг с помощью Node.js — Часть 1.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/badoo/blog/441898/) Sketch + Node.js: генерируем иконки для множества платформ и брендов.
