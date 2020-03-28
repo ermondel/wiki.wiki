@@ -44,5 +44,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.integralist.co.uk/posts/security-basics/) Основы шифрования данных с GPG, OpenSSH, OpenSSL и Keybase  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/cookie-e71e387f2626) Нужны ли cookie-баннеры в эпоху GDPR
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/cookie-e71e387f2626) Нужны ли cookie-баннеры в эпоху GDPR  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/edison/blog/434228/) Как усилить защищенность веб-приложений при помощи HTTP заголовков
 
