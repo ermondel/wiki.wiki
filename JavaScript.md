@@ -91,5 +91,3 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/free-code-camp/pipe-and-compose-in-javascript-5b04004ac937) A quick introduction to pipe() and compose() in JavaScript 
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433318/) garbage.collect()  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://coursehunter.net/course/react-native-design-delaem-front-end-10-ti-mobilnym-prilozheniyam) React Native Design - Делаем front end 10-ти мобильных приложений  
