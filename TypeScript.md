@@ -10,3 +10,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@rossbulat/how-to-use-typescript-with-react-and-redux-a118b1e02b76) How to Use Typescript with React and Redux.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/437464/) Цена TypeScript.  
+
