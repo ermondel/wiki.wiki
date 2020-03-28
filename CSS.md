@@ -56,6 +56,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/477144/) Как сделать ваш HTML отзывчивым, добавив одну строку кода на CSS  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2017/05/5-beautiful-image-effects-with-css) 5 красивых эффектов изображений на чистом CSS для начинающих фронтендщиков.  
+
 ## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
@@ -83,7 +85,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2018/05/the-easiest-way-to-add-input-masks) Простой способ добавить маски ввода в поля input  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2017/05/5-beautiful-image-effects-with-css) 5 красивых эффектов изображений на чистом CSS для начинающих фронтендщиков.  
 
   
