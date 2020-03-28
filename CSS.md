@@ -70,7 +70,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/dry-switching-with-css-variables-the-difference-of-one-declaration/) Переключение состояний интерфейса с помощью CSS-переменных. Серия статей Аны Тюдор. Примеры использования техники.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/dry-state-switching-with-css-variables-fallbacks-and-invalid-values/) Переключение состояний интерфейса с помощью CSS-переменных. Серия статей Аны Тюдор. Фолбэки и неверные значения.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/dry-state-switching-with-css-variables-fallbacks-and-invalid-values/) Переключение состояний интерфейса с помощью CSS-переменных. Серия статей Аны Тюдор. Фолбэки и неверные значения.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2018/11/29/an-introduction-to-css-shapes/) Введение в CSS-фигуры.
 
 ## Images
 
