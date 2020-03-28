@@ -109,3 +109,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://levelup.gitconnected.com/the-definite-guide-to-handling-errors-gracefully-in-javascript-58424d9c60e6?gi=8391816c289f) Обширное руководство по обработке ошибок в JavaScript.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.javascriptjanuary.com/blog/defensive-javascript) Защитный JavaScript: обзор подходов к написанию безопасного кода от Майка Сэмюэла из Google. 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/436426/) Приостанавливаем выполнение приложения, если пропало соединение с сетью. 
