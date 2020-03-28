@@ -4,4 +4,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-easily-build-desktop-apps-with-html-css-and-javascript-d3e3f03f95a5/) How to Easily Build Desktop Apps with HTML, CSS and Javascript  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/doyensec/electronegativity) Electronegativity, инструмент для поиска антипаттернов безопасности и конфигурации в приложениях на Electron  
+
+
   
