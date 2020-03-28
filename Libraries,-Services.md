@@ -39,3 +39,5 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
 
+**Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons) это замечательный open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок.
+
