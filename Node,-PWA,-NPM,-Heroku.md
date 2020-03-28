@@ -70,4 +70,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/439976/) Всегда ли Node.js будет медленнее, чем Golang?  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439952/) Хостинг Node.js https сервера с автообновляемым SSL в облаке и опыт настройки цикла разработки.
