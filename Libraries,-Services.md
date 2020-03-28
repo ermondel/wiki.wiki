@@ -27,6 +27,8 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb is an image management service for professional web developers and webmasters. [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jpg)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS.  
-  
+
+**Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
+это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
 
 
