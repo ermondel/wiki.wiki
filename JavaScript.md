@@ -105,3 +105,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/button/codelab-async-js) Асинхронный JavaScript: как работает, как применять, что изучать и многое другое в этой статье.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tutorialzine.com/2017/04/handle-mouse-and-touch-input-with-the-pointer-events-api) Обрабатываем движение мыши с помощью Pointer Events API.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://levelup.gitconnected.com/the-definite-guide-to-handling-errors-gracefully-in-javascript-58424d9c60e6?gi=8391816c289f) Обширное руководство по обработке ошибок в JavaScript.  
