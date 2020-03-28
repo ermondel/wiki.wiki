@@ -68,6 +68,10 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/gradient-borders-in-css/) Градиентная рамка на CSS: обзор способов реализации от Криса Койера  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/dry-switching-with-css-variables-the-difference-of-one-declaration/) Переключение состояний интерфейса с помощью CSS-переменных. Серия статей Аны Тюдор. Примеры использования техники.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/dry-state-switching-with-css-variables-fallbacks-and-invalid-values/) Переключение состояний интерфейса с помощью CSS-переменных. Серия статей Аны Тюдор. Фолбэки и неверные значения.
+
 ## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
