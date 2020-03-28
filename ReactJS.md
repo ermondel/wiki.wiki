@@ -87,3 +87,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/434118/) Учебный курс по React, часть 4: родительские и дочерние компоненты  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/434830/) Конечные React Компоненты  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2827/) Обзор современных генераторов статических сайтов и фреймворков для React.  
