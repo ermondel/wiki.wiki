@@ -82,7 +82,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/435654/) Кастомные CSS-свойства: подводные камни.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sfe_ru/blog/437304/) Как правильно купить картошку, если ты дальтоник.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sfe_ru/blog/437304/) Как правильно купить картошку, если ты дальтоник.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/437310/) О градиентных границах в CSS.
 
 ## Images
 
