@@ -50,4 +50,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/zerotech/blog/339900/) Потоки (Stream) в NodeJS — реки, в которые войдешь дважды  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/js-da655318e937) Нет, вам не нужен Express в вашем REST API на Node.js
+
 
