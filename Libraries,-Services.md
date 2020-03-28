@@ -31,4 +31,6 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 **Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
 это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
 
+**ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out) замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
+
 
