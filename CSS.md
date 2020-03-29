@@ -90,7 +90,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nolanlawson.com/2019/02/10/building-a-modern-carousel-with-css-scroll-snap-smooth-scrolling-and-pinch-zoom/) Современная карусель изображений на основе CSS scroll snap с плавной прокруткой и поддержкой pinch-zoom.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/alfa/blog/441674/) Тестировать верстку? Легко.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/alfa/blog/441674/) Тестировать верстку? Легко.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/skillbox/blog/442658/) Восемь приёмов работы с CSS: параллакс, «липкий» футер и другие.
 
 ## Images
 
