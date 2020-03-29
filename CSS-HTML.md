@@ -177,7 +177,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/html) Справочник HTML  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440336/) HTML, который мы потеряли  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/html) Справочник HTML 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/why-isnt-it-style-src/) Почему есть <script src="">, но вместо <style src=""> мы пишем <link href="">  
 
 ## Animation
 
