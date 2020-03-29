@@ -34,6 +34,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/440656/) Профессиональная контейнеризация Node.js-приложений с помощью Docker.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/440658/) Изучаем Docker. Часть четвёртая.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/440658/) Изучаем Docker. Часть четвёртая.  
 
-  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/monorepo/) Монорепозиторий: 7 фактов, которые должен знать каждый.
