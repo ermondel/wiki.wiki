@@ -66,4 +66,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/438434/) Лаборатория хакера: часть первая. LibSSH auth bypass  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ivideon/blog/443462/) Взлом камер: векторы атак, инструменты поиска уязвимостей и защита от слежки.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ivideon/blog/443462/) Взлом камер: векторы атак, инструменты поиска уязвимостей и защита от слежки.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/443694/) Каждый скачанный файл с помощью любого Chromium-совместимого браузера записывает в расширенные атрибуты файлы, укромно спрятанные в файловую систему.
