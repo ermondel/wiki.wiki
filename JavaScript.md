@@ -134,5 +134,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/dev-channel/javascript-loading-priorities-in-chrome-57c54cfa6672) Приоритет загрузки JavaScript скриптов в браузере Chrome.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/442770/) Обзор JavaScript-сканеров штрихкодов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/442770/) Обзор JavaScript-сканеров штрихкодов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/443488/) Функциональные компоненты с React Hooks. Чем они лучше?
 
