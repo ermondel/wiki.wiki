@@ -28,6 +28,9 @@ open-source JavaScript библиотека для распознавания л
 **Rethumb** [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jp) | [Github](https://rethumb.com/)  
 Image management service for professional web developers and webmasters.
 
+**Leaflet** [Demo](https://leafletjs.com/index.html) | [Github](https://github.com/Leaflet/Leaflet)  
+open-source JavaScript библиотека для создания интерактивных карт. Весит всего 38kb и имеет богаты функционал.
+
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
