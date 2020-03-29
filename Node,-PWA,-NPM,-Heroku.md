@@ -78,4 +78,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3102/) Веб-скрапинг с помощью Node.js — Часть 1.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/badoo/blog/441898/) Sketch + Node.js: генерируем иконки для множества платформ и брендов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/badoo/blog/441898/) Sketch + Node.js: генерируем иконки для множества платформ и брендов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=YHPWG23cS4c&feature=youtu.be) Пишем простой сервер с кластеризацией на Node.js.
