@@ -1,5 +1,5 @@
 **Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons)  
-это замечательный open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок. 
+open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок. 
 
 **Highcharts** [Demo](https://www.highcharts.com/demo) | [Github](https://github.com/highcharts/highcharts)  
 Весьма популярная библиотека для построения графиков. Комплектуется большим количеством анимации разнообразного типа, способной привлечь множество внимания к вашему сайту. Одно из самых больших преимуществ применения Highcharts – совместимость со старыми браузерами, такими как IE 6. Стандартные браузеры используют SVG для рендеринга графиков. В устаревшем IE графики строятся через VML.  
@@ -14,7 +14,7 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 Современная, отзывчивая CSS библиотека. Она предлагает набор классных элементов, разметку сделанную на flexbox'ах и CSS компоненты, которые можно легко модифицировать с помощью Sass.   
 
 **Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
-это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
+open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
 
 **ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out)  
 замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
@@ -24,6 +24,9 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 
 **Sal** [Demo](https://mciastek.github.io/sal/) | [Github](https://github.com/mciastek/sal)  
 небольшая JavaScript библиотека для создания скролл-анимаций. Она построена на Observer API, что позволяет ей быть производительной и работать без каких-либо дополнительных зависимостей. Библиотека весит всего 2.8kb, её легко использовать и она поддерживает разные типы анимаций.
+
+**Rethumb** [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jp) | [Github](https://rethumb.com/) 
+image management service for professional web developers and webmasters. [Demo](g)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
@@ -40,8 +43,6 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/nasa/openmct) ТОП-30 наиболее интересных GitHub-проектов для обучения. Представляем вашему вниманию подборку интересных и красиво оформленных GitHub-проектов, а также полезных туториалов и инструментов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/nasa/openmct) Open MCT, опенсорсный веб-фреймворк, разработанный и используемый в NASA для визуализации и анализа данных космических миссий.
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb is an image management service for professional web developers and webmasters. [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jpg)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS. 
 
