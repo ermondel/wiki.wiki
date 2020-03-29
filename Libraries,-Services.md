@@ -29,7 +29,10 @@ open-source JavaScript библиотека для распознавания л
 Image management service for professional web developers and webmasters.
 
 **Leaflet** [Demo](https://leafletjs.com/index.html) | [Github](https://github.com/Leaflet/Leaflet)  
-open-source JavaScript библиотека для создания интерактивных карт. Весит всего 38kb и имеет богаты функционал.
+open-source JavaScript библиотека для создания интерактивных карт. Весит всего 38kb и имеет богаты функционал.  
+
+**Grid Garden** [Demo](http://cssgridgarden.com/) | [Github](https://github.com/thomaspark/gridgarden/)  
+место, где вы напишете CSS-код, чтобы вырастить морковный сад. Игра для изучения CSS Grid на интересных примерах.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
