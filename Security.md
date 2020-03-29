@@ -62,4 +62,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/semrush/blog/441966/) Web Security Testing Starter Kit.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440240/) Google Safe Browsing — пришла беда откуда не ждали
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440240/) Google Safe Browsing — пришла беда откуда не ждали  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/438434/) Лаборатория хакера: часть первая. LibSSH auth bypass
