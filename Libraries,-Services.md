@@ -1,4 +1,4 @@
-**Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons) 
+**Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons)  
 это замечательный open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок. 
 
 **Highcharts** [Demo](https://www.highcharts.com/demo) | [Github](https://github.com/highcharts/highcharts)  
@@ -16,12 +16,13 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 **Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
 это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
 
-**ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out) замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
+**ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out)  
+замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
 
-**Apex Charts** [Demo](https://apexcharts.com/) | [Github](https://github.com/apexcharts/apexcharts.js) 
+**Apex Charts** [Demo](https://apexcharts.com/) | [Github](https://github.com/apexcharts/apexcharts.js)  
 современная JavaScript библиотека с открытым исходным кодом для создания красивых SVG чартов. Богатый выбор чартов. Чарты адаптивные и их легко кастомизировать под свои нужны.
 
-**Sal** [Demo](https://mciastek.github.io/sal/) | [Github](https://github.com/mciastek/sal) 
+**Sal** [Demo](https://mciastek.github.io/sal/) | [Github](https://github.com/mciastek/sal)  
 небольшая JavaScript библиотека для создания скролл-анимаций. Она построена на Observer API, что позволяет ей быть производительной и работать без каких-либо дополнительных зависимостей. Библиотека весит всего 2.8kb, её легко использовать и она поддерживает разные типы анимаций.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
