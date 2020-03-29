@@ -61,3 +61,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441028/) Как исследователи обнаруживают открытые базы данных MongoDB и Elasticsearch.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/semrush/blog/441966/) Web Security Testing Starter Kit.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440240/) Google Safe Browsing — пришла беда откуда не ждали
