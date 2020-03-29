@@ -25,8 +25,8 @@ open-source JavaScript библиотека для распознавания л
 **Sal** [Demo](https://mciastek.github.io/sal/) | [Github](https://github.com/mciastek/sal)  
 небольшая JavaScript библиотека для создания скролл-анимаций. Она построена на Observer API, что позволяет ей быть производительной и работать без каких-либо дополнительных зависимостей. Библиотека весит всего 2.8kb, её легко использовать и она поддерживает разные типы анимаций.
 
-**Rethumb** [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jp) | [Github](https://rethumb.com/) 
-image management service for professional web developers and webmasters. [Demo](g)  
+**Rethumb** [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jp) | [Github](https://rethumb.com/)  
+Image management service for professional web developers and webmasters.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
