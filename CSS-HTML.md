@@ -131,6 +131,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2768/) Преимущества использования препроцессора (Sass) при написании CSS  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/the-complete-guide-to-scss-sass-30053c266b23/) Большой туториал по Sass и SCSS препроцессорам.  
+
 ## Grid
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433320/) Grid Layout как основа современной раскладки  
