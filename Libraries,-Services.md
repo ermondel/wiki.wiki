@@ -1,3 +1,5 @@
+**Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons) это замечательный open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок. 
+
 **Highcharts** [Demo](https://www.highcharts.com/demo) | [Github](https://github.com/highcharts/highcharts)  
 Весьма популярная библиотека для построения графиков. Комплектуется большим количеством анимации разнообразного типа, способной привлечь множество внимания к вашему сайту. Одно из самых больших преимуществ применения Highcharts – совместимость со старыми браузерами, такими как IE 6. Стандартные браузеры используют SVG для рендеринга графиков. В устаревшем IE графики строятся через VML.  
  
@@ -8,7 +10,18 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 Библиотека добавляет на страницу красивую параллакс анимацию при скролле. Вы можете задавать параметры для анимации в CSS или использовать JS для еще лучшей анимации. Плавная анимация отлично работает на мобильных устройствах и ПК.  
 
 **Spectre**  [Demo](https://picturepan2.github.io/spectre/index.html) | [Github](https://github.com/picturepan2/spectre)    
-Современная, отзывчивая CSS библиотека. Она предлагает набор классных элементов, разметку сделанную на flexbox'ах и CSS компоненты, которые можно легко модифицировать с помощью Sass.  
+Современная, отзывчивая CSS библиотека. Она предлагает набор классных элементов, разметку сделанную на flexbox'ах и CSS компоненты, которые можно легко модифицировать с помощью Sass.   
+
+**Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
+это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
+
+**ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out) замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/MrRio/jsPDF) Очень удобная библлиотека-генератор PDF-файлов на JavaScript.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/apexcharts/apexcharts.js) Apex Charts — это современная JavaScript библиотека с открытым исходным кодом для создания красивых SVG чартов. Богатый выбор чартов. Чарты адаптивные и их легко кастомизировать под свои нужны. [Demo](https://apexcharts.com/)  
 
@@ -26,21 +39,8 @@ Carlo, фреймворк из Google Chrome Labs для создания гиб
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rethumb.com/) Rethumb is an image management service for professional web developers and webmasters. [Demo](https://api.rethumb.com/v1/square/100/https://2ch.hk/pr/thumb/1342878/15516914455320s.jpg)  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS.  
-
-**Pico.js** [Demo](https://tkv.io/posts/picojs-intro/demo/) | [Github](https://github.com/tehnokv/picojs)  
-это open-source JavaScript библиотека для распознавания лиц. Она весит всего 2kb и может очень быстро распознать лицо человека. Вы можете посмотреть демо, где используется веб-камера вашего компьютера или смартфона для распознания лиц.  
-
-**ScrollOut** [Demo](https://scroll-out.github.io/guide.html) | [Github](https://github.com/scroll-out/scroll-out) замечательная библиотека, которая отслеживает изменения при сколле и воспроизводит красивые CSS анимации элементов.
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS. 
 
 Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
-
-**Eva Icons** [Demo](https://akveo.github.io/eva-icons/#/) | [Github](https://github.com/akveo/eva-icons) это замечательный open source проект, который включает в себя более 400 иконок. Эти иконки отлично сделаны, можно выбрать тип: только контур, либо заполненная. Так же можно выбрать различные анимации для иконок.  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/MrRio/jsPDF) Очень удобная библлиотека-генератор PDF-файлов на JavaScript.  
 
 
