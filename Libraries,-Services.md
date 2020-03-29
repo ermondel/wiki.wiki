@@ -32,7 +32,10 @@ Image management service for professional web developers and webmasters.
 open-source JavaScript библиотека для создания интерактивных карт. Весит всего 38kb и имеет богаты функционал.  
 
 **Grid Garden** [Demo](http://cssgridgarden.com/) | [Github](https://github.com/thomaspark/gridgarden/)  
-место, где вы напишете CSS-код, чтобы вырастить морковный сад. Игра для изучения CSS Grid на интересных примерах.
+место, где вы напишете CSS-код, чтобы вырастить морковный сад. Игра для изучения CSS Grid на интересных примерах.  
+
+**Lists** [Demo](https://listsdesign.herokuapp.com/) | [Github](https://github.com/jperriere/Lists)  
+галерея фейковых данных, которые можно использовать в своих проектах. Это полезный инструмент для дизайнеров и разработчиков. Вам больше не придется наполнять сайты бесконечными lorem ipsum'ами.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
