@@ -96,7 +96,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/8-css-tricks/) 8 простых, но полезных CSS-эффектов для вашего сайта.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@PavelLaptev/lesser-known-css-properties-in-gifs-966a143497ba) Обзор малоизвестных возможностей CSS в гифках.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@PavelLaptev/lesser-known-css-properties-in-gifs-966a143497ba) Обзор малоизвестных возможностей CSS в гифках.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/html-css-tricks/) ТОП-6 рецептов на чистом HTML и CSS без использования JS.
 
 ## Images
 
