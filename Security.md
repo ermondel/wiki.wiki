@@ -70,4 +70,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/443694/) Каждый скачанный файл с помощью любого Chromium-совместимого браузера записывает в расширенные атрибуты файлы, укромно спрятанные в файловую систему.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/secure-router/) Почему безопасность роутера важнее наличия антивируса.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/secure-router/) Почему безопасность роутера важнее наличия антивируса.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/443694/) Как браузер помогает товарищу майору.
