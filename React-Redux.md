@@ -120,4 +120,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/javascript-scene/unit-testing-react-components-aeda9a44aae2) Юнит-тестирование React компонентов.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/442650/) Анализ и оптимизация React-приложений.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/442650/) Анализ и оптимизация React-приложений.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/444446/) Делаем современное веб-приложение с нуля.
