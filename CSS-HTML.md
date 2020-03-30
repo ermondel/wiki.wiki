@@ -98,7 +98,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@PavelLaptev/lesser-known-css-properties-in-gifs-966a143497ba) Обзор малоизвестных возможностей CSS в гифках.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/html-css-tricks/) ТОП-6 рецептов на чистом HTML и CSS без использования JS.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/html-css-tricks/) ТОП-6 рецептов на чистом HTML и CSS без использования JS.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/hacking-custom-checkboxes-and-radios-5d48230440d) Интересные приемы работы с чекбоксами на CSS.
 
 ## Images
 
