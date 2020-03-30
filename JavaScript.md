@@ -138,5 +138,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/443488/) Функциональные компоненты с React Hooks. Чем они лучше?  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/434112/) Принципы функционального программирования в JavaScript
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/434112/) Принципы функционального программирования в JavaScript  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/444340/) Особенности использования типа данных Symbol в JavaScript.
