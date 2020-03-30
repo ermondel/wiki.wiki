@@ -122,4 +122,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/442650/) Анализ и оптимизация React-приложений.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/444446/) Делаем современное веб-приложение с нуля.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/444446/) Делаем современное веб-приложение с нуля.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Тестирование на примере ReactJS: насколько глубока кроличья нора.
