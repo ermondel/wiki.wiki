@@ -118,4 +118,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/438856/) Sagи из жизни  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/javascript-scene/unit-testing-react-components-aeda9a44aae2) Юнит-тестирование React компонентов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/javascript-scene/unit-testing-react-components-aeda9a44aae2) Юнит-тестирование React компонентов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/442650/) Анализ и оптимизация React-приложений.
