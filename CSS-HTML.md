@@ -102,7 +102,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/hacking-custom-checkboxes-and-radios-5d48230440d) Интересные приемы работы с чекбоксами на CSS.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@mezoistvan/finally-a-css-only-solution-to-hover-on-touchscreens-c498af39c31c) Работа с hover эффектами для создания красивых тачскринов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@mezoistvan/finally-a-css-only-solution-to-hover-on-touchscreens-c498af39c31c) Работа с hover эффектами для создания красивых тачскринов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/445292/) Чего мне никогда не говорили о CSS .
 
 ## Images
 
