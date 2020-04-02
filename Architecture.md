@@ -1,1 +1,1 @@
-Architecture
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.pcmaffey.com/roll-your-own-analytics/) Руководство по разработке собственной бесплатной и приватной альтернативы Google-аналитике.  
