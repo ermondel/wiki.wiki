@@ -55,7 +55,9 @@ open-source JavaScript библиотека для создания интера
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/post/430172/) Бессерверный статический сайт с помощью IPFS.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.photopea.com/) Photopea — это продвинутый, бесплатный онлайн редактор изображений.  С его помощью можно открывать файлы PSD/Sketch/XCF и редактировать прямо в браузере. Поддерживает практически все форматы изображений.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.photopea.com/) Photopea — это продвинутый, бесплатный онлайн редактор изображений.  С его помощью можно открывать файлы PSD/Sketch/XCF и редактировать прямо в браузере. Поддерживает практически все форматы изображений.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/jsdf/little-virtual-computer) Little Virtual Computer: изучите основы работы компьютеров на примере симуляции крошечного компьютера на JavaScript.
 
 Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
 
