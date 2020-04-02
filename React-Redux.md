@@ -126,5 +126,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Тестирование на примере ReactJS: насколько глубока кроличья нора.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Чем функциональные компоненты React отличаются от компонентов, основанных на классах?  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/444348/) Чем функциональные компоненты React отличаются от компонентов, основанных на классах?  
 
