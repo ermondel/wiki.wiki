@@ -37,6 +37,9 @@ open-source JavaScript библиотека для создания интера
 **Lists** [Demo](https://listsdesign.herokuapp.com/) | [Github](https://github.com/jperriere/Lists)  
 галерея фейковых данных, которые можно использовать в своих проектах. Это полезный инструмент для дизайнеров и разработчиков. Вам больше не придется наполнять сайты бесконечными lorem ipsum'ами.  
 
+**Iro** [Demo](https://iro.js.org/) | [Github](https://github.com/jaames/iro.js)  
+color picker с отличным дизайном и простым API. Работает во всех современных браузерах и на мобильных устройствах.  
+
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
