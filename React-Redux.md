@@ -124,4 +124,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/444446/) Делаем современное веб-приложение с нуля.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Тестирование на примере ReactJS: насколько глубока кроличья нора.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Тестирование на примере ReactJS: насколько глубока кроличья нора.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/sberbank/blog/443316/) Чем функциональные компоненты React отличаются от компонентов, основанных на классах?  
+
