@@ -128,3 +128,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/444348/) Чем функциональные компоненты React отличаются от компонентов, основанных на классах?  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/445276/) Полное руководство по useEffect. 
+
