@@ -136,6 +136,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/E6kLaaQFctU) Как правильно сверстать кастомные чекбоксы? Показывает Вадим Макеев в 14 выпуске видеоблога  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=WFw-MLKNhRU) CSS фичи #7 Выезжающее меню | Moving Burger menu CSS3
 
 ## Sass
 
