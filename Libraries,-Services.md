@@ -40,6 +40,9 @@ open-source JavaScript библиотека для создания интера
 **Iro** [Demo](https://iro.js.org/) | [Github](https://github.com/jaames/iro.js)  
 color picker с отличным дизайном и простым API. Работает во всех современных браузерах и на мобильных устройствах.  
 
+**QuickChart** [Demo](https://quickchart.io/) | [Github](https://github.com/typpo/quickchart)  
+бесплатный сервис, который принимает данные в качестве параметров URL и использует их для создания диаграмм в PNG и SVG. Этот сервис создан как прямая замена API Google Image Charts, которое скоро будет отключено.
+
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://www.petercollingridge.co.uk/tools/interactivesvgjs/) InteractiveSVG.js. A lightweight Javascript library for generating interactive SVGs inline.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/matreshka/blog/436778/) defi.js — реактивная библиотека, основанная на Object.defineProperty.
