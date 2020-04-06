@@ -62,9 +62,7 @@ color picker с отличным дизайном и простым API. Раб�
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/jsdf/little-virtual-computer) Little Virtual Computer: изучите основы работы компьютеров на примере симуляции крошечного компьютера на JavaScript.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codex.so/editor) Editor.js, опенсорсный расширяемый WYSIWYG-редактор c чистым JSON на выходе, используемый в VC, DTF и tjournal.  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/446572/) Editor.js прекрасный редактор сохраняющий исходный код в JSON формате.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codex.so/editor) Editor.js, опенсорсный расширяемый WYSIWYG-редактор c чистым JSON на выходе, используемый в VC, DTF и tjournal. 
 
 Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
 
