@@ -104,7 +104,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@mezoistvan/finally-a-css-only-solution-to-hover-on-touchscreens-c498af39c31c) Работа с hover эффектами для создания красивых тачскринов.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/445292/) Чего мне никогда не говорили о CSS .
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/445292/) Чего мне никогда не говорили о CSS.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=WFw-MLKNhRU) CSS фичи #7 Выезжающее меню | Moving Burger menu CSS3  
 
 ## Images
 
@@ -135,8 +137,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/p/799c577a8479) Просто используйте стили для :focus, чёрт возьми  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/E6kLaaQFctU) Как правильно сверстать кастомные чекбоксы? Показывает Вадим Макеев в 14 выпуске видеоблога  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=WFw-MLKNhRU) CSS фичи #7 Выезжающее меню | Moving Burger menu CSS3
 
 ## Sass
 
