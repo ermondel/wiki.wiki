@@ -1,1 +1,3 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.pcmaffey.com/roll-your-own-analytics/) Руководство по разработке собственной бесплатной и приватной альтернативы Google-аналитике.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/walmartlabs/infinite-scrolling-the-right-way-11b098a08815) Правильная реализация бесконечной прокрутки: инженеры Walmart Labs подробно разбирают важные нюансы и предлагают производительную реализацию на основе IntersectionObserver. 
