@@ -45,7 +45,7 @@ $ id_rsa.pub
 ```
 8. `eval "$(ssh-agent -s)"`
 ```
-Agent pid 9999
+$ Agent pid 999999
 ```
 9. `ssh-add ~/.ssh/id_rsa`
 ```
@@ -54,11 +54,11 @@ $ Identity added: /home/%username%/.ssh/id_rsa (your@email.com)
 10. `cat ~/.ssh/id_rsa.pub`
 11. [copy key to clipboard]
 12. github -> settings -> SSH and GPG keys -> New SSH key  
-Title: any name  
-Key: put your key  
+form title: any name  
+form key: put your key  
 13. `ssh -T git@github.com`
 14. [yes]
 ```
-...
-Hi username! You've successfully authenticated, but GitHub does not provide shell access.
+$ ...
+$ i username! You've successfully authenticated, but GitHub does not provide shell access.
 ```
