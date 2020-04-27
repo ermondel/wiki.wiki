@@ -13,6 +13,8 @@ $ npm ls -g --depth 0
 ├── npm  
 ├── parcel-bundler  
 ├── ts-node  
+├── create-react-app  
+├── serve  
 └── typescript 
 
 ### vs code
