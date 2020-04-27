@@ -2,7 +2,9 @@
 
 ```
 $ npm install -g typescript ts-node
-$ npm install -g parcel-bundler
+$ npm install -g parcel-bundler  
+$ npm install -g create-react-app  
+$ npm install -g serve  
 ```
 ```
 $ npm ls -g --depth 0
