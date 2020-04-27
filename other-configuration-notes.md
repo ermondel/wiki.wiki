@@ -19,6 +19,8 @@ $ npm ls -g --depth 0
 
 ### vs code
 
+_Extension:_ Prettier - Code formatter (Esben Petersen)  
+
 name | value
 ------------ | -------------
 *format on save* | true
