@@ -60,5 +60,6 @@ form key: put your key
 14. [yes]
 ```
 $ ...
-$ i username! You've successfully authenticated, but GitHub does not provide shell access.
+$ Hi username! You've successfully authenticated,   
+$ but GitHub does not provide shell access.
 ```
