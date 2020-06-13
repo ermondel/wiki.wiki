@@ -82,6 +82,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/446614/)  Виртуальные файловые системы в Linux: зачем они нужны и как они работают? Часть 1  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-windows#1-overview) Create a bootable USB stick on Windows | Ubuntu
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
