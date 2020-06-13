@@ -86,6 +86,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://goodigy.ru/razmetka_diska_ubuntu_14.04) Разметка диска для Ubuntu 16.04/17.10 и Ubuntu 18.04  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://info-comp.ru/drugieopersistemi/579-create-disk-partitions-in-ubuntu.html) Разметка жесткого диска в Linux Ubuntu во время установки  
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
