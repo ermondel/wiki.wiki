@@ -82,7 +82,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/446614/)  Виртуальные файловые системы в Linux: зачем они нужны и как они работают? Часть 1  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-windows#1-overview) Create a bootable USB stick on Windows | Ubuntu
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-windows#1-overview) Create a bootable USB stick on Windows | Ubuntu  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://goodigy.ru/razmetka_diska_ubuntu_14.04) Разметка диска для Ubuntu 16.04/17.10 и Ubuntu 18.04  
 
 ## Windows
 
