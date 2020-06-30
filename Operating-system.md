@@ -88,6 +88,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://info-comp.ru/drugieopersistemi/579-create-disk-partitions-in-ubuntu.html) Разметка жесткого диска в Linux Ubuntu во время установки  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://softhelp.org.ua/?p=4606) Утилита ncdu  
+
 ## Windows
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/microsoft-app-deployment/) Как управлять развертыванием Windows-приложений  
