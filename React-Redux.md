@@ -132,3 +132,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3316) Как развернуть React-приложение в Netlify.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tomchentw.github.io/react-google-maps/#introduction) React Google Maps Style Guide  
