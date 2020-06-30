@@ -1,1 +1,2 @@
-Browsers
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tips.tutorialhorizon.com/2016/08/18/deny-disable-localstorage-in-chrome/) Deny / Disable localstorage in Chrome  
+  
