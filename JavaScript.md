@@ -153,3 +153,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API) Using the Web Storage API  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://idiallo.com/javascript/img-detect-loaded) How to detect when the images are loaded  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rostislavdugin.github.io/styleguide/jsguide.html) Google JavaScript руководство по стилю  
+
