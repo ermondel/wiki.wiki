@@ -7,4 +7,7 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://unminify.com/) Unminify (unpack, deobfuscate)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://infube.ru/kalendar/visokosnye-goda-spisok.html) Високосные года список с 1600 по 2400  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.mapbox.com/5-steps-for-creating-a-custom-map-78edec940e4f) 5 steps for creating a custom map - Points of interest  
+ 
  
