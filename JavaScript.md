@@ -144,4 +144,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/446682/) Ускоряем WebGL/Three.js с помощью OffscreenCanvas и веб-воркеров.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/skillbox/blog/446770/) Дюжина приёмов работы с JavaScript, которых нет в большинстве туториалов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/skillbox/blog/446770/) Дюжина приёмов работы с JavaScript, которых нет в большинстве туториалов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/quiz/js-basic) Тест JavaScript.  
