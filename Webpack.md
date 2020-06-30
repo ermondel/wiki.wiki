@@ -9,3 +9,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/yandex/blog/438022/) Как размер кода зависит от минификатора, сборщика и языка.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://itnext.io/webpack-and-less-a75e04aaf528) Webpack and LESS - ITNEXT  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://monsterlessons.com/project/lessons/sborshchik-moduliei-webpack-razbiraiemsia-s-css-chast-3) #3 Сборщик модулей webpack. Разбираемся с css. Часть 3.  
+
