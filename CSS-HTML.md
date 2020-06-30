@@ -112,6 +112,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jigsaw.w3.org/css-validator/) CSS validator  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/constanta/blog/428800/) Готовим идеальный CSS  
+
 ## Images
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
