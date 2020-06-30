@@ -157,3 +157,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rostislavdugin.github.io/styleguide/jsguide.html) Google JavaScript руководство по стилю  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Learn/JavaScript/Asynchronous) Асинхронный JavaScript  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/xhr-crossdomain) XMLHttpRequest: кросс-доменные запросы  
+
