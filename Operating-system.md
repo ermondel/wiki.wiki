@@ -90,7 +90,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://softhelp.org.ua/?p=4606) Утилита ncdu - анализатор дискового пространства.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.addictivetips.com/ubuntu-linux-tips/play-video-from-the-terminal-linux-mplayer/) How To Play Video From The Terminal In Linux With Mplayer. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.addictivetips.com/ubuntu-linux-tips/play-video-from-the-terminal-linux-mplayer/) How To Play Video From The Terminal In Linux With Mplayer.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.itdominator.com/mplayer-controls/) MPlayer Keyboard Controls and Shortcuts – ITDominator
 
 ## Windows
 
