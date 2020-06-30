@@ -86,3 +86,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sciter.com/) sciter – Multiplatform HTML/CSS UI Engine for Desktop and Mobile Application  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/goldbergyoni/nodebestpractices/blob/master/README.russian.md) Node.js Лучшие практики  
+
+
