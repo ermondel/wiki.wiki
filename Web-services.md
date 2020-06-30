@@ -14,4 +14,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jsonplaceholder.typicode.com/) JSONPlaceholder - Fake online REST API for developers  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://loading.io/) loading.io - Your SVG + GIF + PNG Ajax Loading Icons and Animation Generator  
+
+
  
