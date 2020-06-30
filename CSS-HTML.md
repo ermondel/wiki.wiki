@@ -182,7 +182,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://grid.malven.co/) GRID: A simple visual cheatsheet for CSS Grid Layout  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://cssgridgarden.com/#ru) Grid Garden
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://cssgridgarden.com/#ru) Grid Garden  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://1lib.eu/book/2702208/0872e8?regionChanged)  Grid Layout in CSS: Interface Layout for the Web  
 
 ## HTML
 
