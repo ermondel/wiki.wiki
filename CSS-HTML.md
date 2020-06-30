@@ -148,12 +148,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/the-complete-guide-to-scss-sass-30053c266b23/) Большой туториал по Sass и SCSS препроцессорам.  
 
-## Grid
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433320/) Grid Layout как основа современной раскладки  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-irl.info/solving-a-tricky-layout-problem/) Решение непростых задач раскладки на гридах. Мишель Баркер разбирает рабочую задачу
-
 ## Flexbox
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) A Complete Guide to Flexbox  
@@ -185,6 +179,10 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://cssgridgarden.com/#ru) Grid Garden  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://1lib.eu/book/2702208/0872e8?regionChanged)  Grid Layout in CSS: Interface Layout for the Web  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/433320/) Grid Layout как основа современной раскладки  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-irl.info/solving-a-tricky-layout-problem/) Решение непростых задач раскладки на гридах. Мишель Баркер разбирает рабочую задачу  
 
 ## HTML
 
