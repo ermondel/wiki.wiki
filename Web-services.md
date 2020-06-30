@@ -12,4 +12,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://docs.mapbox.com/) Documentation | Mapbox  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jsonplaceholder.typicode.com/) JSONPlaceholder - Fake online REST API for developers  
+
  
