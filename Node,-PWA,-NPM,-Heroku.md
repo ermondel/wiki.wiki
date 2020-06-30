@@ -82,4 +82,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=YHPWG23cS4c&feature=youtu.be) Пишем простой сервер с кластеризацией на Node.js.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/447074/) Пишем первый микросервис на Node.js с общением через RabbitMQ.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/447074/) Пишем первый микросервис на Node.js с общением через RabbitMQ.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sciter.com/) sciter – Multiplatform HTML/CSS UI Engine for Desktop and Mobile Application  
+
