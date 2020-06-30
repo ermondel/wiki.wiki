@@ -160,3 +160,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/xhr-crossdomain) XMLHttpRequest: кросс-доменные запросы  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@olgakozlova/javascript-interview-questions-part-i-arrays-e996f6433089) JavaScript — Interview Questions, Part I — Arrays  
+ 
+
