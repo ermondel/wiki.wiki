@@ -161,5 +161,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://learn.javascript.ru/xhr-crossdomain) XMLHttpRequest: кросс-доменные запросы  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@olgakozlova/javascript-interview-questions-part-i-arrays-e996f6433089) JavaScript — Interview Questions, Part I — Arrays  
- 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/p/446682/) Ускоряем WebGL/Three.js с помощью OffscreenCanvas и веб-воркеров: Андрей Ситник о практическом опыте оптимизации 3D-глобуса на своём сайте  
 
