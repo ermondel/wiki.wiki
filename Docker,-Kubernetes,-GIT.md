@@ -40,4 +40,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ohshitgit.com/) Сайт на котором разобраны распространенные ошибки с Git и их решения.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/448480/) Пользователь в Docker.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/448480/) Пользователь в Docker.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/448704/) Шпаргалки по безопасности: Docker.
