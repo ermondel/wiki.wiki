@@ -69,4 +69,7 @@ color picker с отличным дизайном и простым API. Раб�
 
 Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
 
+**Filepond** [Demo](https://pqina.nl/filepond) | [Github](https://github.com/pqina/filepond)  
+это небольшая JavaScript библиотека для загрузки файлов. Она предлагает несколько вариантов загрузки: drag'n'drop, CTRL+V, через файловую систему или с помощью API. Библиотека весит всего 21KB.
+
 
