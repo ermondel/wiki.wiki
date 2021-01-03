@@ -165,3 +165,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/javascript-sets/) Хватит использовать массивы! Как JavaScript Set ускоряет код.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/lukeed/dimport) dimport, полифилл ES-модулей с поддержкой динамических импортов, работающий даже в IE.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/447578/) Ускоряем JavaScript-код с использованием типа данных Set.  
