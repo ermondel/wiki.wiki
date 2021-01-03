@@ -86,4 +86,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/04/understanding-subresource-integrity/) Как защититься от подмены сторонних скриптов с помощью Subresource Integrity? Подробное объяснение от Дрю Маклиллана  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/galssoftware/blog/447512/) А кто это сделал? Автоматизируем аудит информационной безопасности.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/galssoftware/blog/447512/) А кто это сделал? Автоматизируем аудит информационной безопасности.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/lanit/blog/447580/) Threat Hunting, или Как защититься от 5% угроз.  
