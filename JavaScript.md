@@ -162,4 +162,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@olgakozlova/javascript-interview-questions-part-i-arrays-e996f6433089) JavaScript — Interview Questions, Part I — Arrays  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/javascript-sets/) Хватит использовать массивы! Как JavaScript Set ускоряет код 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/javascript-sets/) Хватит использовать массивы! Как JavaScript Set ускоряет код.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/lukeed/dimport) dimport, полифилл ES-модулей с поддержкой динамических импортов, работающий даже в IE.  
