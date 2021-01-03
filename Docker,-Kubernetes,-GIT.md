@@ -38,4 +38,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/monorepo/) Монорепозиторий: 7 фактов, которые должен знать каждый.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ohshitgit.com/) Сайт на котором разобраны распространенные ошибки с Git и их решения.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ohshitgit.com/) Сайт на котором разобраны распространенные ошибки с Git и их решения.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/448480/) Пользователь в Docker.
