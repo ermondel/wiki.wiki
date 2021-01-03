@@ -2,4 +2,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.freecodecamp.org/1ef49de3d491) Как замокать GraphQL-запросы для тестирования React-компонентов: инженеры Stripe о своём подходе.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/425041/) Что не так с GraphQL.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/425041/) Что не так с GraphQL.  
