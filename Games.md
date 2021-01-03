@@ -4,3 +4,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441312/) Нечёткий мир шума Перлина.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/BabylonJS/Babylon.js) Полноценный фреймворк для создания 3D игр с помощью HTML и WebGL.  
