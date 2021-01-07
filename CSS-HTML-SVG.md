@@ -206,5 +206,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codyhouse.co/blog/post/css-diagonal-containers) Как верстать блоки со скошенными краями с помощью CSS-свойства clip-path, статья и видеоурок.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/kkuchta/css-only-chat) CSS-only Chat: полноценный real-time чат без единой строчки JS на клиенте. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/kkuchta/css-only-chat) CSS-only Chat: полноценный real-time чат без единой строчки JS на клиенте.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/450924/) Все об SVG анимации. 
 
