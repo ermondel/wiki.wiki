@@ -192,8 +192,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/html) Справочник HTML  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/html) Справочник HTML 
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/why-isnt-it-style-src/) Почему есть ```<script src="">```, но вместо ```<style src="">``` мы пишем ```<link href="">```?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/animation) MDN animation  
