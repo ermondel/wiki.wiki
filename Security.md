@@ -90,4 +90,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/lanit/blog/447580/) Threat Hunting, или Как защититься от 5% угроз.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://telegra.ph/Obnaruzhenie-ugroz-bezopasnosti-v-Internete-cherez-API-04-10) Обнаружение угроз безопасности в Интернете через API. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://telegra.ph/Obnaruzhenie-ugroz-bezopasnosti-v-Internete-cherez-API-04-10) Обнаружение угроз безопасности в Интернете через API.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/449452/)  Веб-разработчики пишут небезопасный код по умолчанию. 
+
