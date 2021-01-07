@@ -45,6 +45,9 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/dns-basic/) Руководство по выживанию веб-девелопера: основы DNS.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/itsumma/blog/450846/) Чудеса упаковки от Microsoft: ядро Linux в Windows 10 и движок IE внутри Chromium Edge.  
+
+
 
 
 
