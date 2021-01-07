@@ -203,3 +203,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/) Анимируем SVG с помощью CSS.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-keep-your-footer-where-it-belongs-59c6aa05c59c/) How to keep your footer where it belongs?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codyhouse.co/blog/post/css-diagonal-containers) Как верстать блоки со скошенными краями с помощью CSS-свойства clip-path, статья и видеоурок.  
