@@ -35,4 +35,7 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441854/) REST? Возьмите тупой JSON-RPC.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/e-Legion/blog/440134/)  Перенос сайта на статику: мотивация, стоимость, работа.  
+
+
   
