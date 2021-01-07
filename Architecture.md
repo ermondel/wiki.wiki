@@ -6,4 +6,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449586/) Непростой принцип единственной ответственности.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/450316/) TDD: методология разработки, которая изменила мою жизнь. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/450316/) TDD: методология разработки, которая изменила мою жизнь.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.lucidchart.com/techblog/2017/03/15/package-management-stop-using-version-ranges/) Package Management: Stop Using Version Ranges.  
