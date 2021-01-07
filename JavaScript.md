@@ -174,4 +174,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449368/) Нужно ли чистить строки в JavaScript?  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-clone-an-array-in-javascript-1d3183468f6a/) How to clone an array in JavaScript.  
+
+
 
