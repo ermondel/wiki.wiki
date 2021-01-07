@@ -133,3 +133,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3316) Как развернуть React-приложение в Netlify.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tomchentw.github.io/react-google-maps/#introduction) React Google Maps Style Guide  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-create-a-timeline-component-with-react-1b216f23d3d4/) How to create a Timeline Component with React. 
