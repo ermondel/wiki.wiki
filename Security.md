@@ -92,5 +92,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://telegra.ph/Obnaruzhenie-ugroz-bezopasnosti-v-Internete-cherez-API-04-10) Обнаружение угроз безопасности в Интернете через API.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/449452/)  Веб-разработчики пишут небезопасный код по умолчанию. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/449452/)  Веб-разработчики пишут небезопасный код по умолчанию.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://unlikekinds.com/article/google-amp-page-speed)  Google AMP lowered our page speed, and there's no choice but to use it.  
+
 
