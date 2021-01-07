@@ -42,4 +42,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/448480/) Пользователь в Docker.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/448704/) Шпаргалки по безопасности: Docker.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/448704/) Шпаргалки по безопасности: Docker.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/449944/) Docker: вредные советы.  
+
