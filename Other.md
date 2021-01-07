@@ -53,9 +53,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://aws.amazon.com/ru/lambda/features/) Возможности AWS Lambda  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/dodopizzadev/blog/434470/)  Контроллер-луковка. Разбиваем экраны на части  
 
-
-
-
-
-  
