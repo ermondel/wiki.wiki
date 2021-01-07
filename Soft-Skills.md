@@ -21,3 +21,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://cvduck.pro/articles/kak-isportit-rezyume-vosem-prostyh-shagov.html) Как испортить резюме: восемь простых шагов  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441528/) Как моя жизнь превратилась в книгу Кафки  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441528/) Как моя жизнь превратилась в книгу Кафки
