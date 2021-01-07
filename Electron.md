@@ -6,5 +6,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/doyensec/electronegativity) Electronegativity, инструмент для поиска антипаттернов безопасности и конфигурации в приложениях на Electron  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/microsoft/react-native-windows) Microsoft представила React Native for Windows, который позволит разрабатывать приложения для ПК, планшетов и даже Xbox.  
+
+
 
   
