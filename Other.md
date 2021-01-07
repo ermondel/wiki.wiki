@@ -49,6 +49,10 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/450774/) Методы сжатия/хранения медиа данных в форматах WAVE и JPEG, часть 1.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://aws.amazon.com/ru/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc) Уровень бесплатного пользования AWS  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://aws.amazon.com/ru/lambda/features/) Возможности AWS Lambda  
+
 
 
 
