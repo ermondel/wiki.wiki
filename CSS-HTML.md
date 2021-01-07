@@ -122,9 +122,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3521/) Проблемы при использовании отзывчивого веб-дизайна.  
 
-
-## Images
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codetheweb.blog/2017/12/07/fullscreen-image-hero/) How to create a full-page hero image (HTML & CSS)  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://html5book.ru/svoystvo-background-blend-mode/) Свойство background-blend-mode  
@@ -139,8 +136,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/howto/howto_css_full_page.asp) How TO - Full Page Image   
 
-## Forms
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/study_html_forms/) Полное руководство по элементам HTML-формы  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://sarbbottam.github.io/blog/2016/09/29/keyboard-accessibility-and-lost-focus) Доступность с клавиатуры и потерянный фокус  
@@ -153,15 +148,11 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/E6kLaaQFctU) Как правильно сверстать кастомные чекбоксы? Показывает Вадим Макеев в 14 выпуске видеоблога  
 
-## Sass
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2768/) Преимущества использования препроцессора (Sass) при написании CSS  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/the-complete-guide-to-scss-sass-30053c266b23/) Большой туториал по Sass и SCSS препроцессорам.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3378/) Каждый верстальщик рано или поздно приходит к CSS препроцессорам. Если ваши таблицы стилей уже настолько громоздкие, что вы и сами в них путаетесь, тогда пора познакомиться с  Sass.  
-
-## Flexbox
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) A Complete Guide to Flexbox  
 
@@ -174,8 +165,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@stasonmars/%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-flex-shrink-%D0%B2-css-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-c41e40767194) Как работает flex-shrink в CSS  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tproger.ru/translations/how-css-flexbox-works/) Как работает CSS Flexbox  
-
-## Grid
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/-fDqBEjfzGo) CSS Grid: Новый взгляд на адаптивную верстку сайтов (video)  
 
@@ -197,8 +186,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-irl.info/solving-a-tricky-layout-problem/) Решение непростых задач раскладки на гридах. Мишель Баркер разбирает рабочую задачу  
 
-## HTML
-
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://html5doctor.com/element-index/) HTML 5 doctor  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.w3schools.com/TAgs/default.asp) HTML Element Reference  
@@ -208,8 +195,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webref.ru/html) Справочник HTML 
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/why-isnt-it-style-src/) Почему есть ```<script src="">```, но вместо ```<style src="">``` мы пишем ```<link href="">```?  
-
-## Animation
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/animation) MDN animation  
 
