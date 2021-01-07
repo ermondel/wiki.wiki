@@ -170,5 +170,8 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/447136/) Учебный курс по React. Часть двадцать седьмая: курсовой проект.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/447574/) Записки фрилансера: разработка первого приложения React Native.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/447574/) Записки фрилансера: разработка первого приложения React Native.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449368/) Нужно ли чистить строки в JavaScript?  
+
 
