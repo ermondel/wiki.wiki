@@ -5,3 +5,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://source-academy.github.io/sicp/) Structure and Interpretation of Computer Programs, JavaScript Adaptation  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449586/) Непростой принцип единственной ответственности.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/450316/) TDD: методология разработки, которая изменила мою жизнь. 
