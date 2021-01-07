@@ -70,6 +70,25 @@ color picker с отличным дизайном и простым API. Раб�
 Альтернативы Google-аналитике и Яндекс.Метрике [Matomo](https://matomo.org/) [Open Web Analytics](http://www.openwebanalytics.com/) [Fathom](https://usefathom.com/)  
 
 **Filepond** [Demo](https://pqina.nl/filepond) | [Github](https://github.com/pqina/filepond)  
-это небольшая JavaScript библиотека для загрузки файлов. Она предлагает несколько вариантов загрузки: drag'n'drop, CTRL+V, через файловую систему или с помощью API. Библиотека весит всего 21KB.
+это небольшая JavaScript библиотека для загрузки файлов. Она предлагает несколько вариантов загрузки: drag'n'drop, CTRL+V, через файловую систему или с помощью API. Библиотека весит всего 21KB.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.base64decode.org/) Decode from Base64 format  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://mailtrap.io/) Mailtrap - Safe Email Testing (fake SMTP server)  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developers.themoviedb.org/3/getting-started/introduction) The Movie Database  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://unminify.com/) Unminify (unpack, deobfuscate)  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://infube.ru/kalendar/visokosnye-goda-spisok.html) Високосные года список с 1600 по 2400  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.mapbox.com/5-steps-for-creating-a-custom-map-78edec940e4f) 5 steps for creating a custom map - Points of interest  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://docs.mapbox.com/) Documentation | Mapbox  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jsonplaceholder.typicode.com/) JSONPlaceholder - Fake online REST API for developers  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://loading.io/) loading.io - Your SVG + GIF + PNG Ajax Loading Icons and Animation Generator  
+
 
 
