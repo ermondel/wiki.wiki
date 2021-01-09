@@ -216,3 +216,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/oklai/koala/wiki/Unable-to-run-Koala-in-Linux) Unable to run Koala in Linux  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/css-8e79c18f9f8d) Увеличение изображений при наведении.
+
