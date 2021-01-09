@@ -59,3 +59,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/446072/) Эксплуатация подписанных загрузчиков для обхода защиты UEFI Secure Boot.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/450816/) HTTP-заголовки для ответственного разработчика. 
+
