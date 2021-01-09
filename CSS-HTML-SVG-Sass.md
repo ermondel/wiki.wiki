@@ -221,3 +221,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/css-cf025e14520a) Почему нельзя установить размер шрифта у посещенной ссылки.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.bitsrc.io/animating-css-grid-rows-and-columns-4b3b0997d06a) Анимируем колонки и строки в CSS Grid.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3679/) Основные различия между Flexbox и CSS Grid.  
+
