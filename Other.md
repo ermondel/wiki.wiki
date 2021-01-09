@@ -73,5 +73,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.lucidchart.com/techblog/2017/03/15/package-management-stop-using-version-ranges/) Package Management: Stop Using Version Ranges.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/451418/) Опыт создания позиционных карт для Википедии.  
 
 
