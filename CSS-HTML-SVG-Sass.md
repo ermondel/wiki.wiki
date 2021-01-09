@@ -226,3 +226,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/02/complex-web-tables/) Как спроектировать сложную таблицу.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adamlynch.com/flexible-data-tables-with-css-grid/) Гибкие таблицы с помощью CSS Grid.  
+
