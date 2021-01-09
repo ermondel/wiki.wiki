@@ -96,4 +96,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://unlikekinds.com/article/google-amp-page-speed)  Google AMP lowered our page speed, and there's no choice but to use it.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/jetinfosystems/blog/450780/) blind XSS — это довольно простая, но зачастую очень эффективная атака на веб-приложения. 
+
 
