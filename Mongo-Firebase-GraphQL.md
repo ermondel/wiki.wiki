@@ -8,7 +8,9 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/425041/) Что не так с GraphQL.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/open-graphql/graphqlifying-rest-5a95d57a04c2) Используем GraphQL для реализации REST.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/open-graphql/graphqlifying-rest-5a95d57a04c2) Используем GraphQL для реализации REST.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/oleg-bunin/blog/454748/) Руководство по выживанию с MongoDB.  
 
   
 
