@@ -22,4 +22,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441528/) Как моя жизнь превратилась в книгу Кафки  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441528/) Как моя жизнь превратилась в книгу Кафки
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/441528/) Как моя жизнь превратилась в книгу Кафки  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/what-to-ask/) 70 вопросов, которые следует задать в конце собеседования
