@@ -224,3 +224,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3679/) Основные различия между Flexbox и CSS Grid.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/02/complex-web-tables/) Как спроектировать сложную таблицу.  
+
