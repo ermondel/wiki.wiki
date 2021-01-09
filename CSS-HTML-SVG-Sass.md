@@ -218,5 +218,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/css-8e79c18f9f8d) Увеличение изображений при наведении.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/css-cf025e14520a) Почему нельзя установить размер шрифта у посещенной ссылки.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/webbdev/css-cf025e14520a) Почему нельзя установить размер шрифта у посещенной ссылки.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.bitsrc.io/animating-css-grid-rows-and-columns-4b3b0997d06a) Анимируем колонки и строки в CSS Grid.  
