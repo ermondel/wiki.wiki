@@ -94,5 +94,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/ehmicky/cross-platform-node-guide) cross platform node guide, руководство по нюансам адаптации Node.js-приложений к работе на разных платформах вроде Windows или Linux.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/453614/) Локальный (offline) npm репозиторий.  
+
 
 
