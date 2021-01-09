@@ -96,5 +96,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/453614/) Локальный (offline) npm репозиторий.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/454476/) Лучшие практики Node.js: советы по структуре проектов.
+
 
 
