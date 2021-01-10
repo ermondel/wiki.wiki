@@ -136,4 +136,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-create-a-timeline-component-with-react-1b216f23d3d4/) How to create a Timeline Component with React.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-optimize-react-applications-with-lazy-loading-232183e02768/) Реализуем медленную подгрузку изображений в React приложении. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-optimize-react-applications-with-lazy-loading-232183e02768/) Реализуем медленную подгрузку изображений в React приложении.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/455505/) История четырёхкратного ускорения React-приложения. 
