@@ -100,5 +100,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/454522/)  Node.js: управление памятью, доступной приложениям, выполняемым в контейнерах.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456036/) 6 небольших советов, чтобы подготовить NodeJS к высоким нагрузкам.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456036/) 6 небольших советов, чтобы подготовить NodeJS к высоким нагрузкам.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/scraping-the-web-with-node-js-f7da67d2f734) Парсим сайты с помощью Node.js.
 
