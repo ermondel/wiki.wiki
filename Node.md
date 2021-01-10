@@ -98,5 +98,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/454476/) Лучшие практики Node.js: советы по структуре проектов.
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/454522/)  Node.js: управление памятью, доступной приложениям, выполняемым в контейнерах.
 
