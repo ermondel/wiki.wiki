@@ -144,4 +144,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-why-you-should-use-an-object-not-an-array-for-lists-bee4a1fbc8bd) Почему вы должны использовать объекты, а не массивы для списков в Redux.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/how-i-made-my-react-app-4-times-faster-7b929479cac4) Как сделать React приложение быстрее в несколько раз, расскажет автор этой статьи.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/how-i-made-my-react-app-4-times-faster-7b929479cac4) Как сделать React приложение быстрее в несколько раз, расскажет автор этой статьи.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://charles-stover.medium.com/cache-your-react-event-listeners-to-improve-performance-769bf74d3a4f) Используем кэш во фреймворке React для увеличения производительности.
