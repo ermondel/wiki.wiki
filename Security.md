@@ -98,4 +98,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/jetinfosystems/blog/450780/) blind XSS — это довольно простая, но зачастую очень эффективная атака на веб-приложения.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/453384/) Шпаргалки по безопасности: REST.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/453384/) Шпаргалки по безопасности: REST.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/457090/)  Шпаргалки по безопасности: JWT.
