@@ -180,4 +180,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456344/) Почему ['1', '7', '11'].map(parseInt) возвращает [1, NaN, 3] в Javascript?  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/lydiahallie/javascript-questions) Список вопросов на знание JavaScript для собеседований.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/lydiahallie/javascript-questions) Список вопросов на знание JavaScript для собеседований.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@toastui/handling-time-zone-in-javascript-547e67aa842d) Как работать с часовыми поясами в JavaScript: подробный разбор с примерами, рекомендациями и важными тонкостям.
