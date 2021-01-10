@@ -12,4 +12,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/437464/) Цена TypeScript.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3301/) Как создать простую браузерную игру с помощью Phaser 3 и TypeScript. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3301/) Как создать простую браузерную игру с помощью Phaser 3 и TypeScript.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/456124/) Использование Typescript с React – руководство для новичков. 
