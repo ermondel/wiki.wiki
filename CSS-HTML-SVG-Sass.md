@@ -228,3 +228,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adamlynch.com/flexible-data-tables-with-css-grid/) Гибкие таблицы с помощью CSS Grid.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/454900/) Как сделать веб-формы на сайте удобными и безопасными: инструменты разработки и конструкторы.  
+
+
