@@ -230,4 +230,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/netologyru/blog/454900/) Как сделать веб-формы на сайте удобными и безопасными: инструменты разработки и конструкторы.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456248/) Как я отлавливал стили :before для фокус-элемента. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456248/) Как я отлавливал стили :before для фокус-элемента.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456302/) Почему мы предпочитаем CSS(--variable) переменным SASS($variable)?  
