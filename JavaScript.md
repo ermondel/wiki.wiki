@@ -178,4 +178,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/454520/) Рекомендации по написанию чистого кода на JavaScript.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456344/) Почему ['1', '7', '11'].map(parseInt) возвращает [1, NaN, 3] в Javascript?
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456344/) Почему ['1', '7', '11'].map(parseInt) возвращает [1, NaN, 3] в Javascript?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/lydiahallie/javascript-questions) Список вопросов на знание JavaScript для собеседований.
