@@ -148,4 +148,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://charles-stover.medium.com/cache-your-react-event-listeners-to-improve-performance-769bf74d3a4f) Используем кэш во фреймворке React для увеличения производительности.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/better-programming/build-a-modern-customized-file-uploading-user-interface-in-react-with-plain-css-8a78bc92963a) Создаем красивую форму загрузку файлов на React с использованием чистого CSS.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/better-programming/build-a-modern-customized-file-uploading-user-interface-in-react-with-plain-css-8a78bc92963a) Создаем красивую форму загрузку файлов на React с использованием чистого CSS.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/skillbox/blog/456972/) 5 способов анимировать React-приложения в 2019 году.
