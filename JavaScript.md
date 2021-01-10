@@ -176,5 +176,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-clone-an-array-in-javascript-1d3183468f6a/) How to clone an array in JavaScript.   
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/454520/) Рекомендации по написанию чистого кода на JavaScript.
 
