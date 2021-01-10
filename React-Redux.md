@@ -138,4 +138,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.freecodecamp.org/news/how-to-optimize-react-applications-with-lazy-loading-232183e02768/) Реализуем медленную подгрузку изображений в React приложении.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/455505/) История четырёхкратного ускорения React-приложения. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/455505/) История четырёхкратного ускорения React-приложения.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/456336/) 11 советов для тех, кто использует Redux при разработке React-приложений. 
