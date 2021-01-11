@@ -43,3 +43,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.nngroup.com/articles/top-10-application-design-mistakes/) Топ-10 распространённых ошибок дизайна и UX веб-приложений.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uxwing.com/server-close-icon/#) Server Close icon PNG and SVG Free Download  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/458996/) User Inyerface — как не надо мучать пользователя.  
+
