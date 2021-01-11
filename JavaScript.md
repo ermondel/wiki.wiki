@@ -187,3 +187,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/458030/)  Функциональный JavaScript: пять способов нахождения среднего арифметического элементов массива и метод .reduce().  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.richsnapp.com/article/2019/06-09-reduce-spread-anti-pattern) Антипаттерн reduce ({...spread}): Рич Снэп подробно объясненяет вред этого подхода и призывает избегать его.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/miro/blog/458624/) Как в Miro учились рисовать тексты на Canvas. 
