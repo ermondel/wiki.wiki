@@ -188,4 +188,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.richsnapp.com/article/2019/06-09-reduce-spread-anti-pattern) Антипаттерн reduce ({...spread}): Рич Снэп подробно объясненяет вред этого подхода и призывает избегать его.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/miro/blog/458624/) Как в Miro учились рисовать тексты на Canvas. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/miro/blog/458624/) Как в Miro учились рисовать тексты на Canvas.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/czgxE_UQnDQ) Траспиляция из async/await в генераторы.
