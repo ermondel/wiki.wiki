@@ -153,3 +153,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/skillbox/blog/456972/) 5 способов анимировать React-приложения в 2019 году.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/458496/) Практические рекомендации по разработке масштабных React-приложений.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/458916/) Под капотом у React. Пишем свою реализацию с нуля.  
+
