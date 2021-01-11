@@ -160,5 +160,5 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/460083/) Создание Redux-подобного глобального хранилища, используя React Hook.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/alfa/blog/460155/) ReactiveX Redux.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/alfa/blog/460155/) ReactiveX Redux, концепция Observable и как применять её на практике в связке с Redux.
 
