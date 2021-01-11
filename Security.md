@@ -104,3 +104,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/458022/) Фингерпринтинг через рекламные баннеры? Теперь это обычное дело.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/459254/) щё лучшая ZIP-бомба. В статье показано, как создать нерекурсивную ZIP-бомбу, которая обеспечивает высокую степень сжатия путём перекрытия файлов внутри ZIP-контейнера.  
+
+
