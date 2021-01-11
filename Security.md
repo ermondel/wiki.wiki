@@ -100,4 +100,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/453384/) Шпаргалки по безопасности: REST.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/457090/)  Шпаргалки по безопасности: JWT.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/acribia/blog/457090/)  Шпаргалки по безопасности: JWT.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/globalsign/blog/458022/) Фингерпринтинг через рекламные баннеры? Теперь это обычное дело.  
+
