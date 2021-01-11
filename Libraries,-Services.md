@@ -90,5 +90,5 @@ color picker с отличным дизайном и простым API. Раб�
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://loading.io/) loading.io - Your SVG + GIF + PNG Ajax Loading Icons and Animation Generator  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/457946/) Десять лучших JavaScript-библиотек для визуализации данных на графиках и диаграммах.  
 
