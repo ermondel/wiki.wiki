@@ -22,14 +22,18 @@
   
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://exercism.io/tracks/javascript/exercises/triangle/solutions/4629e141473a5ebc4886d773) Triangle on the JavaScript  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teachyourselfcs.com/) Teach Yourself Computer Science  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teachyourselfcs.com/) Teach Yourself Computer Science.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/what-you-should-know-about-algorithms/) Разбираемся в алгоритмах и структурах данных. Доступно и понятно  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/what-you-should-know-about-algorithms/) Разбираемся в алгоритмах и структурах данных. Доступно и понятно.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=fNk_zzaMoSs) Vectors, what even are they? | Essence of linear algebra, chapter 1  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=fNk_zzaMoSs) Vectors, what even are they? | Essence of linear algebra, chapter 1.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/472040/) Балансировка красно-чёрных деревьев  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/472040/) Балансировка красно-чёрных деревьев.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449616/) Фибоначчи на собеседовании  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/449616/) Фибоначчи на собеседовании.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/fourier-transform) Преобразование Фурье: самый подробный разбор.  
+
+
 
 
