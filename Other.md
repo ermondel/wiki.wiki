@@ -77,4 +77,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/451674/) Software Defined Radio — как это работает? Часть 1.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/455874/) Процедура нотаризации Electron приложения для macOS 10.14.5.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/455874/) Процедура нотаризации Electron приложения для macOS 10.14.5.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/440550/) У цветового треугольника не два, а один угол. Поговорим о математике и геометрии цвета, а также о том, какие абстрактные структуры заложены в этом слове.
