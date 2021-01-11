@@ -233,3 +233,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456248/) Как я отлавливал стили :before для фокус-элемента.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456302/) Почему мы предпочитаем CSS(--variable) переменным SASS($variable)?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-houdini.rocks/js-in-css/) JS-in-CSS.
