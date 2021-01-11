@@ -92,3 +92,6 @@ color picker с отличным дизайном и простым API. Раб�
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/457946/) Десять лучших JavaScript-библиотек для визуализации данных на графиках и диаграммах.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/) Библиотеки для рисования финансовых графиков от TradingView: бесплатная и опенсорсная для простых графиков и проприетарная для теханализа.  
+
+
