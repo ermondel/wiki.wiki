@@ -85,3 +85,4 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hermesengine.dev) Hermes, новый JS-движок для Android-приложений на React Native.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rjzaworski.com/2019/04/the-web-developers-guide-to-dns) The Web Developer's Guide to DNS.  
