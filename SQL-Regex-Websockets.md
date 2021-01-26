@@ -24,4 +24,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/mysql-queries/) Видеокурс по работе с MySQL.  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/ziishaned/learn-regex) Learn regex the easy way, краткое руководство по регулярным выражениям.
