@@ -34,6 +34,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/fourier-transform) Преобразование Фурье: самый подробный разбор.  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://overreacted.io/algebraic-effects-for-the-rest-of-us/) Алгебраические эффекты для простых смертных.  
 
 
