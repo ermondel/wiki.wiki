@@ -94,4 +94,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/452584/) Заблуждения программистов о Unix-времени.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/459550/) Резервное копирование, часть 5: Тестирование Bacula и Veeam Backup for Linux. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/459550/) Резервное копирование, часть 5: Тестирование Bacula и Veeam Backup for Linux.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/461033/) Откуда этот конфиг? (Debian/Ubuntu).  
+
