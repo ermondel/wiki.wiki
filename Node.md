@@ -109,3 +109,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/460018/) Создание динамических PDF-файлов с использованием React и Node.js.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/drweb/blog/460255/) Бэкдор на Node.js: зачем, почему и как это работает.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/funcorp/blog/461881/) Руководство по логированию в Node.js.
