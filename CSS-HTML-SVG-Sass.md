@@ -236,4 +236,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-houdini.rocks/js-in-css/) JS-in-CSS.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uglyduck.ca/responsive-tables/) Делаем таблицы адаптивными с минимумом CSS: руководство Брэдли Тонта.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uglyduck.ca/responsive-tables/) Делаем таблицы адаптивными с минимумом CSS: руководство Брэдли Тонта.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/) Почему флексбокс для раскладки страницы нужно использовать с осторожностью: Джейк Арчибальд с объяснением и демо.
