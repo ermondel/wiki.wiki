@@ -104,4 +104,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://hackernoon.com/scraping-the-web-with-node-js-f7da67d2f734) Парсим сайты с помощью Node.js.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/458504/) Тринадцать приёмов работы с npm, которые помогают экономить время.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/458504/) Тринадцать приёмов работы с npm, которые помогают экономить время.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/460018/) Создание динамических PDF-файлов с использованием React и Node.js.
