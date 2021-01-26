@@ -106,4 +106,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/458504/) Тринадцать приёмов работы с npm, которые помогают экономить время.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/460018/) Создание динамических PDF-файлов с использованием React и Node.js.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/460018/) Создание динамических PDF-файлов с использованием React и Node.js.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/drweb/blog/460255/) Бэкдор на Node.js: зачем, почему и как это работает.
