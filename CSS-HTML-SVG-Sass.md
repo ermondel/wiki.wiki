@@ -234,4 +234,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/456302/) Почему мы предпочитаем CSS(--variable) переменным SASS($variable)?  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-houdini.rocks/js-in-css/) JS-in-CSS.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-houdini.rocks/js-in-css/) JS-in-CSS.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uglyduck.ca/responsive-tables/) Делаем таблицы адаптивными с минимумом CSS: руководство Брэдли Тонта.
