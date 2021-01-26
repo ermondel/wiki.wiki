@@ -162,3 +162,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/alfa/blog/460155/) ReactiveX Redux, концепция Observable и как применять её на практике в связке с Redux.
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/selbekk/the-10-component-commandments-2a7f) 10 заповедей React компонентов.
