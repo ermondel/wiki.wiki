@@ -110,4 +110,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429662/) Прорываемся сквозь защиту от ботов.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/470996/) Как простой img тэг может стать высоким риском для бизнеса?
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/470996/) Как простой img тэг может стать высоким риском для бизнеса?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/471746/) Полное руководство по настройке HTTP-заголовков для безопасности?  
+
