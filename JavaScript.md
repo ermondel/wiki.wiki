@@ -190,4 +190,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/miro/blog/458624/) Как в Miro учились рисовать тексты на Canvas.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/czgxE_UQnDQ) Траспиляция из async/await в генераторы.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/czgxE_UQnDQ) Траспиляция из async/await в генераторы.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=eD3TtGoGS9U) Раскрывающееся дерево (список) на JavaScript.  
+
