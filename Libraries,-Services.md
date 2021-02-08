@@ -94,4 +94,6 @@ color picker с отличным дизайном и простым API. Раб�
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/) Библиотеки для рисования финансовых графиков от TradingView: бесплатная и опенсорсная для простых графиков и проприетарная для теханализа.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/francisrstokes/arcsecond) arcsecond, легковесная библиотека для разработки комбинаторных парсеров, вдохновлённая Parsec из Haskell. 
+
 
