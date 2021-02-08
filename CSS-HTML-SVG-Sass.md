@@ -244,4 +244,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adrianroselli.com/2019/08/basic-custom-control-requirements.html) Базовые требования к кастомным контролам.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/464127/) Разработка анимированных фавиконов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/464127/) Разработка анимированных фавиконов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/09/overflow-data-loss-css/) Переполнение в CSS.
