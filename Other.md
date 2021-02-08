@@ -88,3 +88,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://rjzaworski.com/2019/04/the-web-developers-guide-to-dns) The Web Developer's Guide to DNS.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tus.io) tus, открытый протокол (и его готовые реализации) загрузки файлов на сервер, стойкий к обрывам связи и плохому интернету.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/osnovy-kompjuternyx-setej.69234/) 2. Основы компьютерных сетей.
