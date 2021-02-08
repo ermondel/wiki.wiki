@@ -194,3 +194,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=eD3TtGoGS9U) Раскрывающееся дерево (список) на JavaScript.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/470718/) «Алгебраические эффекты» человеческим языком.  
