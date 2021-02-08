@@ -106,4 +106,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/459254/) ZIP-бомба. В статье показано, как создать нерекурсивную ZIP-бомбу, которая обеспечивает высокую степень сжатия путём перекрытия файлов внутри ZIP-контейнера.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/460101/) Эксплуатация cookie-based XSS | $2300 Bug Bounty story.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/460101/) Эксплуатация cookie-based XSS | $2300 Bug Bounty story.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/429662/) Прорываемся сквозь защиту от ботов.
