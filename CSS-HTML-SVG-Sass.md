@@ -254,4 +254,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/ne-pasi-zadnih-ispolzuy-dom-kak-professional-2019-09-11) Манипуляции с DOM.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://betterwebtype.com/articles/2019/06/16/5-keys-to-accessible-web-typography/) Пять ключей к доступной типографике в вебе.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://betterwebtype.com/articles/2019/06/16/5-keys-to-accessible-web-typography/) Пять ключей к доступной типографике в вебе.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/468405/) Заходят как-то два браузера в скроллбар… 
