@@ -110,4 +110,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/drweb/blog/460255/) Бэкдор на Node.js: зачем, почему и как это работает.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/funcorp/blog/461881/) Руководство по логированию в Node.js.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/funcorp/blog/461881/) Руководство по логированию в Node.js.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/466745/) Первое рабочее место или как начать разработку API на Node.js.  
+
