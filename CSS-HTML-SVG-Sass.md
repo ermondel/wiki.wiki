@@ -253,4 +253,4 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=8n8_liL3kkU&feature=youtu.be) Стилизация форм на HTML и CSS.
 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](hhttps://proglib.io/p/ne-pasi-zadnih-ispolzuy-dom-kak-professional-2019-09-11) Манипуляции с DOM.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/ne-pasi-zadnih-ispolzuy-dom-kak-professional-2019-09-11) Манипуляции с DOM.
