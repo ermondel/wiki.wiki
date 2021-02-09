@@ -267,3 +267,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/476292/) SVG или canvas?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/476974/) Изучить отзывчивый веб-дизайн за 5 минут.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/unusual-use-cases-pseudo-elements/) Необычные способы применения псевдоэлементов.  
