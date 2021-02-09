@@ -196,4 +196,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/470718/) «Алгебраические эффекты» человеческим языком.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/edison/blog/474374/)  Как заставить ваши веб-приложения работать в автономном режиме.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/edison/blog/474374/) Как заставить ваши веб-приложения работать в автономном режиме.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/475248/) Использование полифиллов при написании кросс-браузерных приложений.  
