@@ -98,3 +98,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.discord.com/how-discord-achieves-native-ios-performance-with-react-native-390c84dcd502) How Discord achieves native iOS performance with React Native.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/478652/) Структура DNS пакета.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/479492/) Бессерверные вычисления на основе OpenWhisk, часть 3.
