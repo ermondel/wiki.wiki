@@ -202,4 +202,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.debugbear.com/blog/how-does-browser-support-impact-bundle-size) Как поддерживаемые браузеры влияют на размер бандла? Исследование и практические рекомендации по оптимизации. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.logrocket.com/building-a-progressive-web-app-pwa-no-react-no-angular-no-vue-aefdded3b5e/) PWA без React, Angular и Vue. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.logrocket.com/building-a-progressive-web-app-pwa-no-react-no-angular-no-vue-aefdded3b5e/) PWA без React, Angular и Vue.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/478326/) Продуманные запросы: стратегии кэширования в век PWA. 
