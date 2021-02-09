@@ -208,3 +208,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/479496/) Разбираем WTF задачки в JavaScript.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/479266/) Анализ нагрузки на процессор, создаваемой отдельными JavaScript-компонентами.  
