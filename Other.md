@@ -91,4 +91,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/osnovy-kompjuternyx-setej.69234/) 2. Основы компьютерных сетей.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70) Веб-компоненты для энтерпрайза: как Salesforce, Oracle и SAP используют веб-компоненты и почему они сделали на них ставку.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70) Веб-компоненты для энтерпрайза: как Salesforce, Oracle и SAP используют веб-компоненты и почему они сделали на них ставку.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.heartinternet.uk/blog/best-practices-for-optimising-video-streams-on-the-web/) Адаптивная потоковая передача видео в вебе.
