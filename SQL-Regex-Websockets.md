@@ -28,3 +28,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/465975/) Руководство по SQL: Как лучше писать запросы (Часть 2).
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/kak-poluchit-nagruzku-v-bd-na-pustom-meste-2019-11-23) Как получить нагрузку в БД на пустом месте?
