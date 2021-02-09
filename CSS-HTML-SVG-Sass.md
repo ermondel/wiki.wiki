@@ -269,3 +269,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/476974/) Изучить отзывчивый веб-дизайн за 5 минут.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/unusual-use-cases-pseudo-elements/) Необычные способы применения псевдоэлементов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tobiasahlin.com/blog/common-flexbox-patterns/) Распространённые паттерны раскладки на флексбоксе с кодом и примерами: от стандартных трёх колонок до masonry-раскладки.  
