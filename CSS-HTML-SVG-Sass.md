@@ -260,4 +260,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/weaving-one-element-over-and-under-another-element/) Эффект переплетения элементов на CSS.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/474400/) Мифы о доступности цветового контраста.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/474400/) Мифы о доступности цветового контраста.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/edison/blog/475730/) Как проектировать большие и сложные веб-таблицы.  
+
