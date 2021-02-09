@@ -274,4 +274,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3536/) Создание эффектов при прокрутке.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=amrIqeOXQW0&feature=youtu.be) JS-фичи #4 | Круглый прогрессбар на JavaScript | Circle progress bar. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=amrIqeOXQW0&feature=youtu.be) JS-фичи #4 | Круглый прогрессбар на JavaScript | Circle progress bar.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/479580/) Golden canon grid: страшилка для фронтендеров. 
