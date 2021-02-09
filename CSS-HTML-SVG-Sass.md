@@ -271,3 +271,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/unusual-use-cases-pseudo-elements/) Необычные способы применения псевдоэлементов.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tobiasahlin.com/blog/common-flexbox-patterns/) Распространённые паттерны раскладки на флексбоксе с кодом и примерами: от стандартных трёх колонок до masonry-раскладки.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/3536/) Создание эффектов при прокрутке.  
+
