@@ -168,4 +168,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/467255/) Три типовых ошибки в сфере безопасности, о которых должен знать каждый React-разработчик.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.betomorrow.com/replacing-redux-with-observables-and-react-hooks-acdbbaf5ba80) Replacing Redux with observables and React Hooks. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.betomorrow.com/replacing-redux-with-observables-and-react-hooks-acdbbaf5ba80) Replacing Redux with observables and React Hooks.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.sitepoint.com/react-components-styling-options/) Style React Components: 7 Ways Compared.
