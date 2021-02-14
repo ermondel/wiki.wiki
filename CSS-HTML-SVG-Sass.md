@@ -296,4 +296,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/01/22/svg-filter-effects-outline-text-with-femorphology/) SVG Filter Effects: Outline Text with feMorphology.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/01/29/svg-filter-effects-poster-image-effect-with-fecomponenttransfer/) SVG Filter Effects: Poster Image Effect with feComponentTransfer.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/01/29/svg-filter-effects-poster-image-effect-with-fecomponenttransfer/) SVG Filter Effects: Poster Image Effect with feComponentTransfer.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/02/05/svg-filter-effects-duotone-images-with-fecomponenttransfer/) SVG Filter Effects: Duotone Images with feComponentTransfer.
