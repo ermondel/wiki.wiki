@@ -216,4 +216,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://philipwalton.com/articles/smaller-html-payloads-with-service-workers/) Передаём меньше HTML с сервис-воркерами.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/485012/) Как использовать Инверсию Управления в JavaScript и в Reactjs для упрощения работы с кодом.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/485012/) Как использовать Инверсию Управления в JavaScript и в Reactjs для упрощения работы с кодом.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/486820/) 70 вопросов по JavaScript для подготовки к собеседованию.
