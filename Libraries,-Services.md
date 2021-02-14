@@ -96,4 +96,6 @@ color picker с отличным дизайном и простым API. Раб�
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/francisrstokes/arcsecond) arcsecond, легковесная библиотека для разработки комбинаторных парсеров, вдохновлённая Parsec из Haskell. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/public-apis/public-apis) A collective list of free APIs for use in software and web development. - public-apis/public-apis. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/public-apis/public-apis) A collective list of free APIs for use in software and web development. - public-apis/public-apis.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/terkelg/exifer) Exifer, легковесный изоморфный инструмент для извлечения метаданных из изображений. 
