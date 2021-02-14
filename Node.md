@@ -114,3 +114,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/466745/) Первое рабочее место или как начать разработку API на Node.js.  
 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/483688/) О 30-кратном увеличении параллелизма в Node.js.  
