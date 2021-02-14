@@ -16,4 +16,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/456124/) Использование Typescript с React – руководство для новичков. 
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/462585/) Быстрое создание CRUD с nest, nestjsx/crud и TestMace. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/462585/) Быстрое создание CRUD с nest, nestjsx/crud и TestMace.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/485644/) Разработка WebGPU-приложений . 
