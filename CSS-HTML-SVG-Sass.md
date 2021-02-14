@@ -288,4 +288,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.twilio.com/blog/html-attributes-two-factor-authentication-autocomplete) Как с помощью нескольких HTML-атрибутов улучшить UX двухфакторной аутентификации.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://victorzhou.com/blog/properly-size-images/) Используйте изображения подходящего размера. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://victorzhou.com/blog/properly-size-images/) Используйте изображения подходящего размера.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/486454/) Знакомимся с Web Animations API. 
