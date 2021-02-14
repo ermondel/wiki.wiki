@@ -18,4 +18,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/462585/) Быстрое создание CRUD с nest, nestjsx/crud и TestMace.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/485644/) Разработка WebGPU-приложений . 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/485644/) Разработка WebGPU-приложений.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/nyIpDs2DJ_c) TypeScript 2020. Быстрый Курс за 70 минут. 
