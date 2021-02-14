@@ -30,4 +30,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/kak-poluchit-nagruzku-v-bd-na-pustom-meste-2019-11-23) Как получить нагрузку в БД на пустом месте?  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/tensor/blog/484670/) PostgreSQL Antipatterns: редкая запись долетит до середины JOIN.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/tensor/blog/484670/) PostgreSQL Antipatterns: редкая запись долетит до середины JOIN.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/487654/) Как работают реляционные базы данных (Часть 1).
