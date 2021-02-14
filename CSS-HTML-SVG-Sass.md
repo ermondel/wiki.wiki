@@ -282,4 +282,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.24a11y.com/2019/pixels-vs-relative-units-in-css-why-its-still-a-big-deal/) Pixels vs. Relative Units in CSS: why it’s still a big deal.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://alain.xyz/blog/raw-webgl) Raw WebGL, практическое руководство по основным концепциям WebGL для быстрого старта. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://alain.xyz/blog/raw-webgl) Raw WebGL, практическое руководство по основным концепциям WebGL для быстрого старта.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.24a11y.com/2019/select-your-poison/) Как реализовать кастомный селект. 
