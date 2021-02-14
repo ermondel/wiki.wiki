@@ -101,4 +101,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/479492/) Бессерверные вычисления на основе OpenWhisk, часть 3.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/christiankohler/one-bite-at-a-time-how-to-introduce-new-lint-rules-in-a-large-codebase-37ph) Как внедрять новые правила линтинга в большой кодовой базе?
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/christiankohler/one-bite-at-a-time-how-to-introduce-new-lint-rules-in-a-large-codebase-37ph) Как внедрять новые правила линтинга в большой кодовой базе?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/adresacija-i-peredacha-dannyx-v-seti.70838/) Адресация и передача данных в сети.
