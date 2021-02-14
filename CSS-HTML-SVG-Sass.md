@@ -286,4 +286,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.24a11y.com/2019/select-your-poison/) Как реализовать кастомный селект.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.twilio.com/blog/html-attributes-two-factor-authentication-autocomplete) Как с помощью нескольких HTML-атрибутов улучшить UX двухфакторной аутентификации. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.twilio.com/blog/html-attributes-two-factor-authentication-autocomplete) Как с помощью нескольких HTML-атрибутов улучшить UX двухфакторной аутентификации.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://victorzhou.com/blog/properly-size-images/) Используйте изображения подходящего размера. 
