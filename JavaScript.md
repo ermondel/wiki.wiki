@@ -214,4 +214,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/483726/) Ванильный JavaScript и HTML. Никаких фреймворков. Никаких библиотек. Никаких проблем.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://philipwalton.com/articles/smaller-html-payloads-with-service-workers/) Передаём меньше HTML с сервис-воркерами. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://philipwalton.com/articles/smaller-html-payloads-with-service-workers/) Передаём меньше HTML с сервис-воркерами.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/485012/) Как использовать Инверсию Управления в JavaScript и в Reactjs для упрощения работы с кодом.
