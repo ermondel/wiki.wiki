@@ -20,4 +20,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/485644/) Разработка WebGPU-приложений.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/nyIpDs2DJ_c) TypeScript 2020. Быстрый Курс за 70 минут. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/nyIpDs2DJ_c) TypeScript 2020. Быстрый Курс.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/7NU6K4170As) Продвинутый TypeScript. Декораторы, Компилятор, Generic Types, Namespaces. 
