@@ -290,4 +290,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://victorzhou.com/blog/properly-size-images/) Используйте изображения подходящего размера.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/486454/) Знакомимся с Web Animations API. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/486454/) Знакомимся с Web Animations API.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/01/15/svg-filters-101/) SVG Filters 101. 
