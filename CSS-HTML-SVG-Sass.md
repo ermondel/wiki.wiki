@@ -308,4 +308,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2020/01/html5-article-section/) Why You Should Choose HTML5 article Over section.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/same-html-different-css/) Same HTML, Different CSS - Ahmad Shadeed.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/same-html-different-css/) Same HTML, Different CSS - Ahmad Shadeed.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489820/) Стилизация старого доброго элемента button.
