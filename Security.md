@@ -115,4 +115,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/southbridge/blog/471746/) Полное руководство по настройке HTTP-заголовков для безопасности?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://egghead.io/courses/web-security-essentials-mitm-csrf-and-xss) Web Security Essentials, видеокурс Майка Шерова по основам защиты веб-приложений от MITM, CSRF и XSS-атак.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jvns.ca/blog/how-tracking-pixels-work/) Как работают трекинг-пиксели?
  
