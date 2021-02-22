@@ -224,4 +224,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/487962/) Работаем с двумерной графикой в JavaScript.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/488762/) Элегантное асинхронное программирование с помощью промисов.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/488762/) Элегантное асинхронное программирование с помощью промисов.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489826/) Об изменчивых методах объекта Math в JavaScript.  
