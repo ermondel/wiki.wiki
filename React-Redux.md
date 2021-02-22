@@ -174,4 +174,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439104/) Redux. Простой как грабли.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/488666/) 10 React-компонентов на все случаи жизни.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/488666/) 10 React-компонентов на все случаи жизни.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/ingeniouslysimple/building-a-virtualized-list-from-scratch-9225e8bec120) Пишем виртуализированный список с нуля.
