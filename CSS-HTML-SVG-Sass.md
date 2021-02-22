@@ -312,4 +312,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489820/) Стилизация старого доброго элемента button.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/vdsina/blog/490366/) Стоит ли хранить Google Fonts на своём сервере?
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/vdsina/blog/490366/) Стоит ли хранить Google Fonts на своём сервере?  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/490626/) Полное руководство по HTML-атрибутам data-* 
