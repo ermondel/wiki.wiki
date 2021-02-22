@@ -170,4 +170,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.betomorrow.com/replacing-redux-with-observables-and-react-hooks-acdbbaf5ba80) Replacing Redux with observables and React Hooks.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.sitepoint.com/react-components-styling-options/) Style React Components: 7 Ways Compared.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.sitepoint.com/react-components-styling-options/) Style React Components: 7 Ways Compared.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/439104/) Redux. Простой как грабли.
