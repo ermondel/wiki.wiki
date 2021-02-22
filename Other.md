@@ -103,4 +103,6 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/christiankohler/one-bite-at-a-time-how-to-introduce-new-lint-rules-in-a-large-codebase-37ph) Как внедрять новые правила линтинга в большой кодовой базе?  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/adresacija-i-peredacha-dannyx-v-seti.70838/) Адресация и передача данных в сети.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/adresacija-i-peredacha-dannyx-v-seti.70838/) Адресация и передача данных в сети.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/491540/) Сети для начинающего IT-специалиста. Обязательная база.  
