@@ -12,9 +12,7 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/sql-practice-sites/) 5 сайтов для оттачивания навыков написания SQL-запросов.    
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/mysql-queries/) Видеокурс по работе с MySQL.  
-
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/ziishaned/learn-regex) Learn regex the easy way, краткое руководство по регулярным выражениям.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/mysql-queries/) Видеокурс по работе с MySQL.   
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/465975/) Руководство по SQL: Как лучше писать запросы (Часть 2).
 
