@@ -310,4 +310,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/same-html-different-css/) Same HTML, Different CSS - Ahmad Shadeed.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489820/) Стилизация старого доброго элемента button.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489820/) Стилизация старого доброго элемента button.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/vdsina/blog/490366/) Стоит ли хранить Google Fonts на своём сервере?
