@@ -32,4 +32,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/tensor/blog/484670/) PostgreSQL Antipatterns: редкая запись долетит до середины JOIN.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/487654/) Как работают реляционные базы данных (Часть 1).
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/487654/) Как работают реляционные базы данных (Часть 1).  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/488968/) Простое обнаружение проблем производительности в PostgreSQL.
