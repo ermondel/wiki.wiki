@@ -227,3 +227,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/488762/) Элегантное асинхронное программирование с помощью промисов.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489826/) Об изменчивых методах объекта Math в JavaScript.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://soshace.com/ultimate-list-of-javascript-interview-questions/) Ultimate List of JavaScript Interview Questions.  
