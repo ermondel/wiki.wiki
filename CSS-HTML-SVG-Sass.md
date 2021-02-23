@@ -325,3 +325,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/auto-css/) Всё об auto в CSS.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/494716/) Всё о ключевом слове auto в CSS.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLHKH6Uj0Seea4gnA8A80PvW9XAQkT37bD) Прокачайте навыки CSS-анимации: видеокурс по применению CSS-анимаций в повседневных задачах.
