@@ -40,4 +40,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nolanlawson.com/2020/02/19/fixing-memory-leaks-in-web-applications/) Fixing memory leaks in web applications.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/490622/) Борьба с утечками памяти в веб-приложениях.  
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/490622/) Борьба с утечками памяти в веб-приложениях.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.scottlogic.com/2019/12/17/performant-large-scale-web-applications.html) Быстродействие масштабных веб-приложений. 
