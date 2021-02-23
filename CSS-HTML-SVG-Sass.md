@@ -319,3 +319,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/492760/) CSS Grid: Верстаем адаптивный журнальный макет в 20 строк.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/493660/) CSS: полное руководство по функции calc()
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.cat-in-web.ru/8-css-filters/) 8 CSS фильтров для изображений.
