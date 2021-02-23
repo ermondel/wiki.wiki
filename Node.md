@@ -119,3 +119,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/489828/) Работа с GeoJSON в среде Node.js: практическое знакомство.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/cikl-sobytiy-kak-vypolnyaetsya-asinhronnyy-javascript-kod-v-node-js-2020-02-26) Цикл событий: как выполняется асинхронный JavaScript-код в Node.js.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/492742/) Визуализируем данные Node JS приложения с помощью Prometheus + Grafana.
