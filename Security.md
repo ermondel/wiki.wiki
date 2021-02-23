@@ -121,4 +121,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/autentifikacija-i-avtorizacija-v-mikroservisnyx-prilozhenijax-chast-1.67678/) Аутентификация и авторизация в микросервисных приложениях [Часть 1]
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/493706/) Знай своего врага: Node.js-бэкдор.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.stanford.edu/class/cs253/) Stanford CS 253: исчерпывающий курс по безопасности в вебе от одного из лучших университетов мира.
  
