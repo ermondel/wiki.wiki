@@ -231,3 +231,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://soshace.com/ultimate-list-of-javascript-interview-questions/) Ultimate List of JavaScript Interview Questions.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://js.plainenglish.io/physical-simulation-with-javascript-in-the-html5-canvas-27dc6ea121cf) Physical Simulation with JavaScript in the HTML5 Canvas.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/razbiraem-na-primerah-kak-izbezhat-mutaciy-v-javascript-2020-04-01) Разбираем на примерах: как избежать мутаций в JavaScript.
