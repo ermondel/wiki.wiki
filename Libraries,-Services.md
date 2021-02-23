@@ -101,3 +101,5 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/terkelg/exifer) Exifer, легковесный изоморфный инструмент для извлечения метаданных из изображений.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://miragejs.com) Mirage, библиотека для подмены ответов сервера, работающая прямо в браузере и позволяющая разрабатывать и тестировать UI без бэкенда.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/browser-based-svg-editors/) Бесплатные браузерные SVG-редакторы: обзор Криса Койера.
