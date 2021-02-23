@@ -8,4 +8,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/2929/) Поговорим о плюсах и минусах использования вебсокетов, а также попробуем собственноручно написать достойный кейс под наш конкретный случай.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/ziishaned/learn-regex) Learn regex the easy way, краткое руководство по регулярным выражениям. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/ziishaned/learn-regex) Learn regex the easy way, краткое руководство по регулярным выражениям.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/websocketstream/) Введение в WebSocketStream API, объединяющий вебсокет и стримы для адаптивной обработки данных в высоконагруженных приложениях.
