@@ -323,3 +323,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.cat-in-web.ru/8-css-filters/) 8 CSS фильтров для изображений.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://ishadeed.com/article/auto-css/) Всё об auto в CSS.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/494716/) Всё о ключевом слове auto в CSS.
