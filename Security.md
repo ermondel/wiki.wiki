@@ -119,4 +119,6 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jvns.ca/blog/how-tracking-pixels-work/) Как работают трекинг-пиксели?  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codeby.net/threads/autentifikacija-i-avtorizacija-v-mikroservisnyx-prilozhenijax-chast-1.67678/) Аутентификация и авторизация в микросервисных приложениях [Часть 1]
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/493706/) Знай своего врага: Node.js-бэкдор.
  
