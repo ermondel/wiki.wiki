@@ -317,3 +317,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/490626/) Полное руководство по HTML-атрибутам data-*
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/492760/) CSS Grid: Верстаем адаптивный журнальный макет в 20 строк.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/493660/) CSS: полное руководство по функции calc()
