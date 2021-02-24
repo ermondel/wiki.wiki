@@ -333,3 +333,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://cloudfour.com/thinks/staggered-animations-with-css-custom-properties/) Поочерёдная анимация на CSS.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uxdesign.cc/button-design-user-interface-components-series-85243b6736c7) Всё, что нужно знать о дизайне кнопок.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp) Адаптивные графики, работающие без JavaScript: Рич Харрис из The New York Times делится новой техникой.
