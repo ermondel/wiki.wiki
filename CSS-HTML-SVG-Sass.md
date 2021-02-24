@@ -329,3 +329,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLHKH6Uj0Seea4gnA8A80PvW9XAQkT37bD) Прокачайте навыки CSS-анимации: видеокурс по применению CSS-анимаций в повседневных задачах.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://htmlacademy.ru/blog/boost/tutorial/svg-chart) Как сделать интерактивную SVG-диаграмму.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://cloudfour.com/thinks/staggered-animations-with-css-custom-properties/) Поочерёдная анимация на CSS.
