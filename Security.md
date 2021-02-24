@@ -123,4 +123,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/493706/) Знай своего врага: Node.js-бэкдор.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.stanford.edu/class/cs253/) Stanford CS 253: исчерпывающий курс по безопасности в вебе от одного из лучших университетов мира.
- 
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=vfAHa5GBLio&feature=youtu.be) CORS, CORB, CORP, COEP: Джейк Арчибальд и Александр Сурма о новых механизмах контроля доступа к межсайтовым ресурсам.
