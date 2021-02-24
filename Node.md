@@ -125,3 +125,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/495898/) Практическое руководство по борьбе с утечками памяти в Node.js.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2020/04/nodejs-internals/) Изучаем внутренности Node.js: что такое Node.js и как она работает под капотом.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://plaid.com/blog/how-we-parallelized-our-node-service-by-30x) Как инженеры Plaid сэкономили $300 тысяч в год, распараллелив сервис на Node.js, и какие проблемы попутно пришлось решить.
