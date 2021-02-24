@@ -123,3 +123,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/492742/) Визуализируем данные Node JS приложения с помощью Prometheus + Grafana.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/495898/) Практическое руководство по борьбе с утечками памяти в Node.js.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2020/04/nodejs-internals/) Изучаем внутренности Node.js: что такое Node.js и как она работает под капотом.
