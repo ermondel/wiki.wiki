@@ -335,3 +335,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://uxdesign.cc/button-design-user-interface-components-series-85243b6736c7) Всё, что нужно знать о дизайне кнопок.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp) Адаптивные графики, работающие без JavaScript: Рич Харрис из The New York Times делится новой техникой.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/05/svg-design-tools-practical-guide/) Практическое руководство по SVG и дизайн-инструментам.
