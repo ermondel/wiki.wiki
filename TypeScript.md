@@ -22,4 +22,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/nyIpDs2DJ_c) TypeScript 2020. Быстрый Курс.  
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/7NU6K4170As) Продвинутый TypeScript. Декораторы, Компилятор, Generic Types, Namespaces. 
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://youtu.be/7NU6K4170As) Продвинутый TypeScript. Декораторы, Компилятор, Generic Types, Namespaces.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/499664/) Портирование API на TypeScript как способ решения проблем. 
