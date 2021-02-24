@@ -337,3 +337,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp) Адаптивные графики, работающие без JavaScript: Рич Харрис из The New York Times делится новой техникой.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2019/05/svg-design-tools-practical-guide/) Практическое руководство по SVG и дизайн-инструментам.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/497876/) Работа с изображениями в веб.
