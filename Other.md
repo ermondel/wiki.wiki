@@ -112,3 +112,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/addyosmani/loading-web-pages-fast-on-a-20-feature-phone-8h6) Быстрые сайты для фичефонов за 20$.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.cloudflare.com/moving-from-recaptcha-to-hcaptcha/) Почему инженеры Cloudflare отказались от reCAPTCHA (Google) в пользу hCaptcha: приватность, доступность и быстродействие.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://mikeozornin.ru/blog/all/search-ui-tricks/) На что обратить внимание, когда делаешь поиск.
