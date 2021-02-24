@@ -103,3 +103,5 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://miragejs.com) Mirage, библиотека для подмены ответов сервера, работающая прямо в браузере и позволяющая разрабатывать и тестировать UI без бэкенда.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/browser-based-svg-editors/) Бесплатные браузерные SVG-редакторы: обзор Криса Койера.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/tesseract-js-izvlekaem-tekst-iz-kartinok-s-pomoshchyu-javascript-2020-04-22) Tesseract.js: извлекаем текст из картинок с помощью JavaScript.
