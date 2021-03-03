@@ -127,3 +127,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=vfAHa5GBLio&feature=youtu.be) CORS, CORB, CORP, COEP: Джейк Арчибальд и Александр Сурма о новых механизмах контроля доступа к межсайтовым ресурсам.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/484872/) Восстановление стертой информации во Flash памяти на физическом уровне.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/502702/) О хранении JWT токенов в браузерах.
