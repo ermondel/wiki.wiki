@@ -243,3 +243,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://forweb.dev/ru/blog/js-timing) Считаем время в JavaScript.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/trekhleb/javascript-algorithms) JavaScript Algorithms and Data Structures.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://davidflanagan.com/2020/05/12/javascript-to-forget.html) Возможности JavaScript, которые пора забыть.
