@@ -48,4 +48,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/459246/) Почему снижается конверсия сайтов: примеры ошибок в дизайне и юзабилити.
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/kak-pravilno-ispolzovat-animaciyu-v-dizayne-interfeysov-2020-04-29) Как правильно использовать анимацию в дизайне интерфейсов.
