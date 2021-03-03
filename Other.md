@@ -114,3 +114,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.cloudflare.com/moving-from-recaptcha-to-hcaptcha/) Почему инженеры Cloudflare отказались от reCAPTCHA (Google) в пользу hCaptcha: приватность, доступность и быстродействие.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://mikeozornin.ru/blog/all/search-ui-tricks/) На что обратить внимание, когда делаешь поиск.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/itsumma/blog/500828/) Single sign-on для SSH своими руками.
