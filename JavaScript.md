@@ -239,3 +239,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adamsilver.io/blog/building-an-accessible-autocomplete-control/) Реализуем автодополнение с нуля: пошаговое руководство Адама Силвера по разработке одного из сложнейших UI-контролов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://forweb.dev/ru/blog/2020-04-29-data-state) Состояние загружаемых данных.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://forweb.dev/ru/blog/js-timing) Считаем время в JavaScript.
