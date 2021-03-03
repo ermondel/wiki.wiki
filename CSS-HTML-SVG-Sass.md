@@ -348,4 +348,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/logical-operations-with-css-variables/) Логические операции с CSS-переменными.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/501644/) Анализ производительности CSS-анимаций..
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/501644/) Анализ производительности CSS-анимаций.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/playing-with-particles-using-the-web-animations-api/) Примененяем Web Animations API для создания эффекта фейерверка при нажатии на кнопку.
