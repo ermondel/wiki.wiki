@@ -105,3 +105,5 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/browser-based-svg-editors/) Бесплатные браузерные SVG-редакторы: обзор Криса Койера.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/tesseract-js-izvlekaem-tekst-iz-kartinok-s-pomoshchyu-javascript-2020-04-22) Tesseract.js: извлекаем текст из картинок с помощью JavaScript.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://csstriggers.com) Большая табличка, в которой собраны почти все CCS-свойства и информация об изменениях, которые они вызывают в разных браузерах.
