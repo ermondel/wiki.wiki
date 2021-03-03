@@ -341,3 +341,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/497876/) Работа с изображениями в веб.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://cloudfour.com/thinks/responsive-images-the-simple-way/) Отзывчивые изображения по-простому.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/500290/) Выделение и CSS.
