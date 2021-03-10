@@ -131,3 +131,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/502702/) О хранении JWT токенов в браузерах.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/503284/) Безопасность REST API от А до ПИ.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/dataline/blog/505274/) Смертные грехи безопасности сайта: что мы узнали из статистики сканера уязвимостей за год.
