@@ -247,3 +247,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://davidflanagan.com/2020/05/12/javascript-to-forget.html) Возможности JavaScript, которые пора забыть.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/4553/) Как работает JavaScript.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jem-space.ru/riealizatsiia-bystroi-sortirovki-v-javascript/) Реализация быстрой сортировки на JavaScript.
