@@ -189,3 +189,9 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/@prestonwallace/3-ways-improve-react-seo-without-isomorphic-app-a6354595e400) 3 Essential Tools to Boost your React App’s SEO.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/497988/)  Профилирование производительности React-приложений.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.sapegin.me/all/react-testing-1-best-practices/) (test) Modern React testing, part 1: best practices.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.sapegin.me/all/react-testing-2-jest-and-enzyme/) (test) Modern React testing, part 2: Jest and Enzyme.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.sapegin.me/all/react-testing-3-jest-and-react-testing-library/) (test) Modern React testing, part 3: Jest and React Testing Library.
