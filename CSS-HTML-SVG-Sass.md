@@ -361,3 +361,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.tunetheweb.com/blog/should-you-self-host-google-fonts/) Нужно ли хранить Google шрифты на своем домене?
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=ngT6ZiInXDY) 13 способов вертикального центрирования в 2020.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://moderncss.dev) Современные решения старых задач на CSS.
