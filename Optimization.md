@@ -49,3 +49,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.matuzo.at/blog/beauty-of-progressive-enhancement/) The beauty of progressive enhancement.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/pixelpoint/best-practices-for-cache-control-settings-for-your-website-ff262b38c5a2) Лучшие практики управления кэшем.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codelabs.developers.google.com/codelabs/making-a-single-page-app-search-friendly/#0) Оптимизация вашего SPA для Google Search.
