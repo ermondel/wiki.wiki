@@ -249,3 +249,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/4553/) Как работает JavaScript.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jem-space.ru/riealizatsiia-bystroi-sortirovki-v-javascript/) Реализация быстрой сортировки на JavaScript.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/438286/) Работа с часовыми поясами в JavaScript.
