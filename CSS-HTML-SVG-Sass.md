@@ -357,3 +357,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/505758/) Кнопки «Закрыть»: паттерны и антипаттерны.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/506774/) Использование Grid для макетов страниц, а Flexbox — для макетов компонентов.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.tunetheweb.com/blog/should-you-self-host-google-fonts/) Нужно ли хранить Google шрифты на своем домене?
