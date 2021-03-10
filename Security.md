@@ -129,3 +129,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/484872/) Восстановление стертой информации во Flash памяти на физическом уровне.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/502702/) О хранении JWT токенов в браузерах.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/503284/) Безопасность REST API от А до ПИ.
