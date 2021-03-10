@@ -245,3 +245,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/trekhleb/javascript-algorithms) JavaScript Algorithms and Data Structures.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://davidflanagan.com/2020/05/12/javascript-to-forget.html) Возможности JavaScript, которые пора забыть.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nuancesprog.ru/p/4553/) Как работает JavaScript.
