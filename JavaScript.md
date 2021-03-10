@@ -251,3 +251,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://jem-space.ru/riealizatsiia-bystroi-sortirovki-v-javascript/) Реализация быстрой сортировки на JavaScript.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/mailru/blog/438286/) Работа с часовыми поясами в JavaScript.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/10/21/how-to-create-motion-hover-effects-with-image-distortions-using-three-js/) How to Create Motion Hover Effects with Image Distortions using Three.js.
