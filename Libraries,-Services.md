@@ -107,3 +107,15 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/tesseract-js-izvlekaem-tekst-iz-kartinok-s-pomoshchyu-javascript-2020-04-22) Tesseract.js: извлекаем текст из картинок с помощью JavaScript.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://csstriggers.com) Большая табличка, в которой собраны почти все CCS-свойства и информация об изменениях, которые они вызывают в разных браузерах.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://cloudflare.design/color) составление палитры цветов
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://patternizer.com/xka7) генерация собственного паттерна из полосок разных цветов
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://flatuicolors.com/) готовые палитры в стиле flat design от дизайнеров со всего мира
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.css-gradient.com/) генератор css-градиентов
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.toptal.com/designers/subtlepatterns/) коллекция бесшовных паттернов
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://evankarageorgos.github.io/hue/grid.html) коллекция градиентов HUE.CSS
