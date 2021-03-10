@@ -101,3 +101,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/otus/blog/461929/) Мониторинг и проверка состояния SSD в Linux.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/502734/) Ack лучше grep.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=oanbIqkS9LM) (youtube) Веб-сервер на Ubuntu с нуля: nginx, HTTP/2, brotli и HTTPS.
