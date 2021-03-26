@@ -371,3 +371,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://css.yoksel.ru/inaccessibility/) Недоступность в картинках.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/518514/) Проектирование заголовочных частей сайтов с использованием CSS Flexbox.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/499370/) Мои любимые вопросы о CSS с ответами.
