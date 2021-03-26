@@ -51,3 +51,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://docker-curriculum.com) Docker curriculum, практическое руководство по основам Docker.  
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/491710/) Докеризация приложения, построенного на базе React, Express и MongoDB.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/519138/) Как убрать из Git-репозитория файлы с конфиденциальной информацией.
