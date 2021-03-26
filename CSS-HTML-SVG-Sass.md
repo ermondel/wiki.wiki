@@ -367,3 +367,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/512864/) CSS и множественный фон.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/Thibaut/pen/ouKvy) Анимированный прогресс-бар.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://css.yoksel.ru/inaccessibility/) Недоступность в картинках.
