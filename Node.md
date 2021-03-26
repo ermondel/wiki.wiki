@@ -128,4 +128,6 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://plaid.com/blog/how-we-parallelized-our-node-service-by-30x) Как инженеры Plaid сэкономили $300 тысяч в год, распараллелив сервис на Node.js, и какие проблемы попутно пришлось решить.
 
-[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://npkill.js.org) npkill, утилита для поиска и удаления неиспользуемых node_modules: позволяет освободить значительное количество места на диске.
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://npkill.js.org) npkill, утилита для поиска и удаления неиспользуемых node_modules: позволяет освободить значительное количество места на диске.  
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/513224/) Пишем свой dependency free WebSocket сервер на Node.js.
