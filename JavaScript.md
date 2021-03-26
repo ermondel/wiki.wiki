@@ -259,3 +259,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/518512/) Готовимся к собеседованию по фронтенду: 15 вопросов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/js-numbers/) Работа с числами и математическими методами в JavaScript.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://elijahmanor.com/blog/format-js-numbers) Нативное форматирование чисел в JavaScript.
