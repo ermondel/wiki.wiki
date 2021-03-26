@@ -119,3 +119,5 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.toptal.com/designers/subtlepatterns/) (design) Коллекция бесшовных паттернов
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](http://evankarageorgos.github.io/hue/grid.html) (design) Коллекция градиентов HUE.CSS
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.embla-carousel.com) Embla Carousel, современная карусель с анимацией и поддержкой свайпов
