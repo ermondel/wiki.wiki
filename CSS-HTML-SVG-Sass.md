@@ -375,3 +375,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/499370/) Мои любимые вопросы о CSS с ответами.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web-padawan.github.io/vanilla-hamburger/) Vanilla Hamburger, легковесные анимированные кнопки для гамбургер-меню, готовые к использованию с любыми фреймворками.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/amit_sheen/full/WNweryv) Крутой эффект перелистывания страниц на CSS.
