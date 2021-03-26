@@ -255,3 +255,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://tympanus.net/codrops/2019/10/21/how-to-create-motion-hover-effects-with-image-distortions-using-three-js/) How to Create Motion Hover Effects with Image Distortions using Three.js.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/lydiahallie/cs-visualized-cors-5b8h) Как работает CORS.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/518512/) Готовимся к собеседованию по фронтенду: 15 вопросов.
