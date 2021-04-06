@@ -383,3 +383,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/building-a-sidenav-component/) Руководство по разработке адаптивной и доступной боковой навигации на современных технологиях вроде CSS-гридов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://simonhearne.com/2021/layout-shifts-webfonts) Как избежать сдвигов раскладки из-за веб-шрифтов.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/aspect-ratio/) Больше никаких хаков с padding-bottom: 100%. Новое CSS-свойство aspect-ratio скоро заработает во всех основных браузерах.
