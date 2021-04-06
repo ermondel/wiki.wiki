@@ -55,3 +55,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/vdsina/blog/522932/) Не лайтхаусом единым: как проверить свой сайт со всех сторон.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=FFA-v-CIxJQ) (video) Сокращаем расходы на вычисление геометрии страницы браузерами: объяснение принципа работы CSS-свойства content-visibility на примере ускорения отрисовки спецификации HTML (с 50 секунд до 400 миллисекунд).
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/publish-modern-javascript/) Публикуем, устанавливаем и доставляем современный JavaScript: решаем проблему раздутых из-за полифилов и транспилированного кода бандлов.
