@@ -393,3 +393,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://melanie-richards.com/blog/css-grid-sticky/) Можно ли заставить sticky-элементы работать как нужно в grid-раскладке?
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/539096/) В чём разница между узлом и элементом DOM?
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.zachleat.com/web/fluid-images/) Базовый CSS для адаптивных изображений.
