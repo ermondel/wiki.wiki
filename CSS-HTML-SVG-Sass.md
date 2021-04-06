@@ -379,3 +379,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/amit_sheen/full/WNweryv) Крутой эффект перелистывания страниц на CSS.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/534106/) Практика использования спецификации CSS Scroll Snap.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/building-a-sidenav-component/) Руководство по разработке адаптивной и доступной боковой навигации на современных технологиях вроде CSS-гридов.
