@@ -263,3 +263,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://elijahmanor.com/blog/format-js-numbers) Нативное форматирование чисел в JavaScript.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://observablehq.com/@mourner/simple-web-map) Создание географической карты с нуля.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://felixgerschau.com/javascript-memory-management/) Как устроено управление памятью в JavaScript: от выделения памяти и сборки мусора до утечек.
