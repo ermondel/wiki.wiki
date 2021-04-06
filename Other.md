@@ -122,3 +122,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://adayinthelifeof.nl/2020/05/20/aws.html) Обзор Amazon Web Services: список всех сервисов AWS с кратким и доступным описанием их предназначения.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://quik.dev) Интересная идея для избавления от поддержки Internet Explorer, не теряя пользователей: запуск сайта в современном headless-браузере и трансляция его работы в IE.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teletype.in/@gnykka/d3-maps) Карты в визуализациях.
