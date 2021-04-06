@@ -265,3 +265,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://observablehq.com/@mourner/simple-web-map) Создание географической карты с нуля.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://felixgerschau.com/javascript-memory-management/) Как устроено управление памятью в JavaScript: от выделения памяти и сборки мусора до утечек.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=9UNwHmagedE) (video) Синхронизируем вкладки браузера.
