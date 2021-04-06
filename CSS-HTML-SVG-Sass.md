@@ -385,3 +385,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://simonhearne.com/2021/layout-shifts-webfonts) Как избежать сдвигов раскладки из-за веб-шрифтов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/aspect-ratio/) Больше никаких хаков с padding-bottom: 100%. Новое CSS-свойство aspect-ratio скоро заработает во всех основных браузерах.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webformyself.com/dinamicheskie-razmery-lipkoj-bokovoj-paneli-s-html-i-css/) Динамические размеры липкой боковой панели с HTML и CSS.
