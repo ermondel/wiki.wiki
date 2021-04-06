@@ -36,4 +36,4 @@
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://overreacted.io/algebraic-effects-for-the-rest-of-us/) Алгебраические эффекты для простых смертных.  
 
-
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLvWwA9iDlhHB1qp22la3mn01JuVOwyuqw) Алгоритмы на JavaScript: от бинарного поиска до связных списков на примере LRU-кеша. 
