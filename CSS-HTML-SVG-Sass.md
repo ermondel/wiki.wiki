@@ -389,3 +389,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webformyself.com/dinamicheskie-razmery-lipkoj-bokovoj-paneli-s-html-i-css/) Динамические размеры липкой боковой панели с HTML и CSS.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://webformyself.com/kak-zagruzit-adaptivnye-izobrazheniya-s-imagesize-i-imagesrcset/) Как загрузить адаптивные изображения с imagesize и imagesrcset.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://melanie-richards.com/blog/css-grid-sticky/) Можно ли заставить sticky-элементы работать как нужно в grid-раскладке?
