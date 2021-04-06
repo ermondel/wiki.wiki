@@ -267,3 +267,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://felixgerschau.com/javascript-memory-management/) Как устроено управление памятью в JavaScript: от выделения памяти и сборки мусора до утечек.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=9UNwHmagedE) (video) Синхронизируем вкладки браузера.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/playlist?list=PLz_dGYmQRrr8rWKkoB3BtxF7JpCzUKny_) (video) Объяснение принципов SOLID на примере реальных фронтенд-задач в пяти коротких видео.
