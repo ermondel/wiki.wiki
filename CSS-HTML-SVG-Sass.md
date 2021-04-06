@@ -377,3 +377,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web-padawan.github.io/vanilla-hamburger/) Vanilla Hamburger, легковесные анимированные кнопки для гамбургер-меню, готовые к использованию с любыми фреймворками.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/amit_sheen/full/WNweryv) Крутой эффект перелистывания страниц на CSS.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/534106/) Практика использования спецификации CSS Scroll Snap.
