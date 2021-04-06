@@ -381,3 +381,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/534106/) Практика использования спецификации CSS Scroll Snap.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/building-a-sidenav-component/) Руководство по разработке адаптивной и доступной боковой навигации на современных технологиях вроде CSS-гридов.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://simonhearne.com/2021/layout-shifts-webfonts) Как избежать сдвигов раскладки из-за веб-шрифтов.
