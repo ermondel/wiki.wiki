@@ -55,3 +55,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/519138/) Как убрать из Git-репозитория файлы с конфиденциальной информацией.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/536590/) Использование GitHub в обучении. Примеры. Часть III.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/flant/blog/536698/) Поддержание аккуратной истории в Git с помощью интерактивного rebase.
