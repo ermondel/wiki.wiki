@@ -395,3 +395,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/ruvds/blog/539096/) В чём разница между узлом и элементом DOM?
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.zachleat.com/web/fluid-images/) Базовый CSS для адаптивных изображений.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/playing-with-particles-using-the-web-animations-api/) Playing With Particles Using the Web Animations API | CSS-Tricks.
