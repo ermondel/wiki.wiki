@@ -59,3 +59,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://web.dev/publish-modern-javascript/) Публикуем, устанавливаем и доставляем современный JavaScript: решаем проблему раздутых из-за полифилов и транспилированного кода бандлов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2021/02/optimizing-video-size-quality/) Оптимизируем видео в вебе: от исходных файлов до вставки на страницу.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://nolanlawson.com/2021/02/23/javascript-performance-beyond-bundle-size/) JavaScript performance beyond bundle size.
