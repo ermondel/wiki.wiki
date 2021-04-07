@@ -133,3 +133,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/513224/) Пишем свой dependency free WebSocket сервер на Node.js.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/domclick/blog/521584/)  Мониторинг Node.js-приложения.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://thomashunter.name/posts/2021-03-08-the-death-of-a-nodejs-process) Смерть Node.js-процесса: Томас Хантер с исчерпывающим обзором причин, по которым процесс может быть остановлен.
