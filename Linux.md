@@ -109,3 +109,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/) How to Uninstall Programs from your Ubuntu System.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/) How to Install Node.js and npm on Ubuntu 18.04.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1036806/how-to-remove-npm-and-reinstall-npm-completely-in-18-04) How to remove npm and reinstall npm completely in 18.04?
