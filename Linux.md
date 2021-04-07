@@ -113,3 +113,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1036806/how-to-remove-npm-and-reinstall-npm-completely-in-18-04) How to remove npm and reinstall npm completely in 18.04?
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/49748307/how-to-reinstall-broken-npm) How to Reinstall Broken npm.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/30421986/why-does-npm-list-g-lead-to-npm-err-missing-error) Why does npm list -g lead to npm ERR! missing error?
