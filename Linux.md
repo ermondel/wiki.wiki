@@ -107,3 +107,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/lanit/blog/516330/)  Как устроена графика в Linux: обзор различных сред оформления рабочего стола.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/) How to Uninstall Programs from your Ubuntu System.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/) How to Install Node.js and npm on Ubuntu 18.04.
