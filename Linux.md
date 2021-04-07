@@ -105,3 +105,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.youtube.com/watch?v=oanbIqkS9LM) (youtube) Веб-сервер на Ubuntu с нуля: nginx, HTTP/2, brotli и HTTPS.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/lanit/blog/516330/)  Как устроена графика в Linux: обзор различных сред оформления рабочего стола.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://vitux.com/how-to-uninstall-programs-from-your-ubuntu-system/) How to Uninstall Programs from your Ubuntu System.
