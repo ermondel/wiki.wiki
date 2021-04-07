@@ -123,3 +123,5 @@ color picker с отличным дизайном и простым API. Раб�
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.embla-carousel.com) Embla Carousel, современная карусель с анимацией и поддержкой свайпов
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.npmjs.com/package/imagemin-cli) imagemin-cli
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://compressjpeg.com) Compress JPEG Images Online
