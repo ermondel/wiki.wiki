@@ -51,3 +51,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://proglib.io/p/kak-pravilno-ispolzovat-animaciyu-v-dizayne-interfeysov-2020-04-29) Как правильно использовать анимацию в дизайне интерфейсов.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2020/09/figma-developers-guide/) Руководство по Figma для разработчиков.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.smashingmagazine.com/2021/02/material-design-text-fields/) Material Design Text Fields Are Badly Designed — Smashing Magazine.
