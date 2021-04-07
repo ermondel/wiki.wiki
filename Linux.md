@@ -111,3 +111,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/) How to Install Node.js and npm on Ubuntu 18.04.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://askubuntu.com/questions/1036806/how-to-remove-npm-and-reinstall-npm-completely-in-18-04) How to remove npm and reinstall npm completely in 18.04?
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/49748307/how-to-reinstall-broken-npm) How to Reinstall Broken npm.
