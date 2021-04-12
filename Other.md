@@ -126,3 +126,5 @@ HTTP Status Codes. httpstatuses.com is an easy to reference database of HTTP Sta
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://teletype.in/@gnykka/d3-maps) Карты в визуализациях.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://github.com/kettanaito/naming-cheatsheet) Naming cheatsheet.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/539736/) Настраиваем домашний почтовый сервер и уходим с «бесплатной» почты.
