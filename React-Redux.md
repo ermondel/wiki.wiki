@@ -197,3 +197,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://blog.sapegin.me/all/react-testing-3-jest-and-react-testing-library/) (test) Modern React testing, part 3: Jest and React Testing Library.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://javascript.plainenglish.io/8-powerful-react-libraries-to-try-in-2021-8ede57b422bf) 8 Powerful React Libraries To Try In 2021
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.robinwieruch.de/react-hooks-fetch-data) How to fetch data with React Hooks?
