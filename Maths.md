@@ -41,3 +41,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/518006/) Математика верстальщику не нужна, или Временные функции и траектории для покадровых 2D анимаций на сайтах.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/520078/) Математика верстальщику не нужна 2: Матрицы, базовые трансформации, построение 3D и фильтры для картинок.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://binarysearch.com) Learn Algorithms Together.
