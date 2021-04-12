@@ -287,3 +287,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/ste-vg/pen/ppLQNW) (game) Tower Blocks
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/API/Element/insertAdjacentHTML) insertAdjacentHTML
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dou.ua/lenta/articles/interview-questions-javascript-developer/) Співбесіда з JavaScript. 300+ запитань для Junior, Middle, Senior
