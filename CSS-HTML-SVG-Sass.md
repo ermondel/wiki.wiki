@@ -399,3 +399,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/playing-with-particles-using-the-web-animations-api/) Playing With Particles Using the Web Animations API | CSS-Tricks.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/getting-deep-into-shadows/) Погружаемся в тени: теория и практика применения теней в веб-дизайне.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/overflow-wrap) overflow-wrap переносы.
