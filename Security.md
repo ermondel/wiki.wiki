@@ -135,3 +135,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/dataline/blog/505274/) Смертные грехи безопасности сайта: что мы узнали из статистики сканера уязвимостей за год.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://dev.to/nilanth/how-to-secure-jwt-in-a-single-page-application-cko) How to Secure JWT in a Single-Page Application.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/itsumma/blog/542734/) Эффективный фингерпринтинг через кэш фавиконов в браузере.
