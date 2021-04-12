@@ -283,3 +283,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) Clipboard.writeText()
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://stackoverflow.com/questions/56360225/how-to-detect-microsoft-chromium-edge-chredge-edgium-in-javascript/56361977) How to detect Microsoft Chromium Edge (chredge , edgium) in Javascript
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://codepen.io/ste-vg/pen/ppLQNW) (game) Tower Blocks
