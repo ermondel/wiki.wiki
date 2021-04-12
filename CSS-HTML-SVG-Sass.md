@@ -401,3 +401,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://css-tricks.com/getting-deep-into-shadows/) Погружаемся в тени: теория и практика применения теней в веб-дизайне.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://developer.mozilla.org/ru/docs/Web/CSS/overflow-wrap) overflow-wrap переносы.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://medium.com/devschacht/daan-8-tricks-for-web-developers-you-can-put-into-practice-immediately-58f8e34c015c) 8 tricks for web developers.
