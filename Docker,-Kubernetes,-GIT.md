@@ -57,3 +57,5 @@
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/post/536590/) Использование GitHub в обучении. Примеры. Часть III.
 
 [![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://habr.com/ru/company/flant/blog/536698/) Поддержание аккуратной истории в Git с помощью интерактивного rebase.
+
+[![Link](https://github.com/ermondel/tsttmp/blob/master/files/git-btn-link-smll.png)](https://www.git-tower.com/learn/git/faq/undo-last-commit/) How can I undo the last commit?
